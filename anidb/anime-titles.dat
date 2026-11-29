@@ -1,4 +1,4 @@
-# created: Sat Nov 28 03:00:02 2026
+# created: Sun Nov 29 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -2526,6 +2526,7 @@
 5569|2|sv|Allison och Lillia
 5569|1|x-jat|Allison to Lillia
 11580|3|x-jat|allout
+20576|4|en|Allure of the Warring Goddess
 19116|1|x-jat|Alma-chan wa Kazoku ni Naritai
 19116|4|en|Alma-chan Wants to Be a Family!
 19116|2|en|Alma-chan Wants to Have a Family!
@@ -3253,6 +3254,7 @@
 16358|4|fr|Ao Ashi - Playmaker
 19318|2|x-jat|Ao Ashi S2
 19318|1|x-jat|Ao Ashi Season 2
+20576|1|x-zht|Ao Feng
 826|2|vi|Áo Giáp Vàng
 10385|1|x-jat|Ao Haru Ride
 10626|1|x-jat|Ao Haru Ride OAD
@@ -10705,6 +10707,7 @@
 2758|2|pl|Czterodniowy weekend
 9115|2|pl|Cztery pory roku
 2707|2|pl|Czworonożni Muszkieterowie
+17611|2|pl|Czy serio jestem najsilniejszy?
 5276|2|pl|Czysty róż
 17266|4|zh-Hans|C团地
 17266|4|ja|C団地
@@ -48339,6 +48342,7 @@
 1542|4|it|Samurai 7
 1542|1|x-jat|Samurai 7
 1542|4|en|Samurai 7
+19522|2|x-unk|Samurai Ballerina - L’étoile de Paris en fleur -
 9398|4|en|Samurai Bride
 1543|4|pt-BR|Samurai Champloo
 1543|4|de|Samurai Champloo
@@ -85953,6 +85957,7 @@
 18370|4|zh-Hans|傲世九重天
 18049|4|zh-Hans|傲娇好色
 17075|4|zh-Hans|傲娇恶役大小姐莉泽洛特与实况转播远藤君和解说员小林
+20576|4|zh-Hans|傲风
 7315|2|zh-Hant|傳說的勇者的傳說
 15206|2|zh-Hant|傳頌之物 二人的白皇
 19442|4|ja|傷だらけ聖女より報復をこめて
@@ -98489,6 +98494,7 @@
 14794|4|zh-Hans|荒野的寿飞行队外传 天空的春风飞行队
 9359|4|zh-Hans|荔枝DE光之俱乐部
 17870|4|zh-Hans|药屋少女的呢喃
+19444|4|zh-Hans|药屋少女的呢喃 第三季
 18562|4|zh-Hans|药屋少女的呢喃 第二季
 5631|2|zh-Hans|药师寺凉子的奇怪事件簿
 13491|4|zh-Hans|莉兹与青鸟
