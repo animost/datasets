@@ -1,4 +1,4 @@
-# created: Sun Nov 29 03:00:01 2026
+# created: Mon Nov 30 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -3254,7 +3254,7 @@
 16358|4|fr|Ao Ashi - Playmaker
 19318|2|x-jat|Ao Ashi S2
 19318|1|x-jat|Ao Ashi Season 2
-20576|1|x-zht|Ao Feng
+20576|2|x-zht|Ao Feng
 826|2|vi|Áo Giáp Vàng
 10385|1|x-jat|Ao Haru Ride
 10626|1|x-jat|Ao Haru Ride OAD
@@ -3303,6 +3303,7 @@
 14519|3|x-jat|aochan
 910|3|en|aod
 8148|3|x-jat|AoEx
+20576|1|x-zht|Aofeng
 10385|3|x-jat|aoha
 10626|3|x-jat|aoha ova
 10385|2|x-jat|Aoharaido
@@ -36467,6 +36468,7 @@
 4599|2|en|Mikan`s Picture Diary
 6929|1|x-jat|Mikanbune
 6929|2|x-jat|Mikansen
+18731|3|x-unk|MikaShimai
 13252|3|x-jat|mikata
 19231|1|x-jat|Mikata ga Yowasugite Hojo Mahou ni Tesshite Ita Kyuutei Mahoushi, Tsuihou Sarete Saikyou o Mezasu
 7533|1|x-jat|Mikeneko Holmes no Yuurei Joushu
@@ -59487,7 +59489,9 @@
 6402|3|x-jat|umimono
 6051|3|x-jat|umineko
 6051|1|x-jat|Umineko no Naku Koro ni
+20577|1|x-jat|Umineko no Naku Koro ni (Shinsaku Animation)
 6051|4|en|Umineko: When They Cry
+20577|2|en|Umineko: When They Cry (New Animation)
 5147|3|x-jat|Umisho
 5147|2|en|Umisho High School Naked Swimming Club
 5147|3|x-jat|Umishou
@@ -76928,6 +76932,7 @@
 6200|4|ja|ウミガメと少年
 335|3|ja|うみきこ
 6051|4|ja|うみねこのなく頃に
+20577|4|ja|うみねこのなく頃に (新作アニメーション)
 6402|4|ja|うみものがたり ~あなたがいてくれたコト~
 4958|4|ja|ウメ星デンカ
 4959|4|ja|ウメ星デンカ 宇宙の果てからパンパロパン!
