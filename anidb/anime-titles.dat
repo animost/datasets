@@ -1,4 +1,4 @@
-# created: Mon Nov 30 03:00:01 2026
+# created: Tue Dec  1 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -916,7 +916,7 @@
 10888|2|en|A Boring World Where the Concept of Dirty Jokes Doesn`t Exist
 2107|2|hu|A Bosco léghajó kalandjai
 8262|2|en|A Boy and His Mistress! Hikaru and Ayana`s Secret Collection
-20056|2|en|A Boy with Gundam
+20056|4|en|A Boy with Gundam
 3674|4|pt|A Branca de Neve
 11082|4|pt|A Branca de Neve com Cabelos Ruivos
 11348|4|pt|A Branca de Neve com Cabelos Ruivos (2016)
@@ -8526,6 +8526,9 @@
 11895|1|x-jat|Celebration and Chorale
 8966|2|x-jat|Celebrity Kano
 19430|2|en|Celestial Above All
+20578|2|en|Celestial Above All 2
+20578|2|en|Celestial Above All 2nd Season
+20578|2|en|Celestial Above All Season 2
 19393|4|en|Celestial Bonds
 17548|2|en|Celestial Destroyer
 17548|2|en|Celestial Destroyer - Scroll of White Silk Cloud
@@ -15986,7 +15989,6 @@
 6171|2|en|Evangelion 2.22 You Can (Not) Advance
 7565|2|ja|Evangelion 3.0
 8895|2|pl|Evangelion 3.0+1.01 Od-Nowa
-7565|4|de|Evangelion 3.33: You can (not) redo
 19910|2|en|Evangelion 30th Anniversary Special
 9200|1|x-jat|Evangelion 3D
 9200|4|ja|Evangelion 3D
@@ -16034,6 +16036,7 @@
 8895|4|fr|Evangelion: 3.0+1.01 Thrice Upon a Time
 8895|2|x-jat|Evangelion: 3.0+1.11 Thrice Upon a Time
 8895|4|de|Evangelion: 3.0+1.11 Thrice Upon a Time
+7565|4|de|Evangelion: 3.33 - You can (not) redo
 7565|4|pl|Evangelion: 3.33 (Nie) możesz powtórzyć.
 7565|2|en|Evangelion: 3.33 You Can (Not) Redo
 7565|2|en|Evangelion: 3.333 You Can (Not) Redo
@@ -32399,6 +32402,7 @@
 13503|2|x-zht|Ling Qi 2
 13503|1|x-zht|Ling Qi: Huangquan Zhi Qi
 19430|1|x-zht|Ling Tian Du Zun
+20578|1|x-zht|Ling Tian Du Zun Di Er Ji
 18850|1|x-zht|Ling Wu Dalu
 14816|1|x-zht|Ling Xie Ji
 13787|1|x-zht|Ling Yu
@@ -37456,8 +37460,8 @@
 7|3|x-jat|mononoke (1997)
 11478|1|x-jat|Mononoke Dance
 7|2|en|Mononoke Princess
-17466|4|en|Mononoke The Movie
 17466|4|fi|Mononoke The Movie: The Phantom in the Rain
+17466|4|en|Mononoke The Movie: The Phantom in the Rain
 17466|4|my|Mononoke The Movie: The Phantom in the Rain
 17466|4|no|Mononoke The Movie: The Phantom in the Rain
 17466|4|da|Mononoke The Movie: The Phantom in the Rain
@@ -38662,7 +38666,7 @@
 520|2|en|Nadja of Tomorrow
 40|2|cs|Nadja z tajemných moří
 14607|1|x-kot|Nae Ireumeun Dokgotak
-15022|1|x-jat|Naedoko Demon`s Ground
+15022|1|x-jat|Naedoko Demon`s Ground: Naraku no Harami Hime
 13747|1|x-kot|Naengjanggo Nara Cocomong
 14095|1|x-kot|Naengjanggo Nara Cocomong (2011)
 14096|1|x-kot|Naengjanggo Nara Cocomong (2015)
@@ -41894,7 +41898,7 @@
 15329|1|x-jat|Ore o Suki na no wa Omae dake ka yo: Oretachi no Game Set
 19949|1|x-jat|Ore to Yuu-nii!
 7334|1|x-jat|Ore wa Chokkaku
-7998|1|x-jat|Ore wa Kanojo o Shinjiteru!
+7998|1|x-jat|Ore wa Kanojo o Shinjiteru! Second Virgin
 18939|1|x-jat|Ore wa Seikan Kokka no Akutoku Ryoushu!
 18266|1|x-jat|Ore wa Subete o "Parry" Suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai
 19487|1|x-jat|Ore wa Subete o "Parry" Suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai 2
@@ -45175,6 +45179,7 @@
 4401|4|cs|První oddíl
 6646|2|pl|Przedszkole Hanamaru
 7008|2|pl|Przewodnicząca jest Pokojówką!
+17878|2|pl|Przeżyję dzięki miksturom!
 6229|4|pl|Przygoda na Biegunie Północnym
 2107|2|pl|Przygody Bosco
 2227|4|pl|Przygody Calineczki
@@ -86545,6 +86550,7 @@
 7221|4|zh-Hans|凉宫春日的消失
 3203|2|zh-Hans|凉风
 19430|4|zh-Hans|凌天独尊
+20578|4|zh-Hans|凌天独尊 第二季
 9697|4|ja|凌成敗! ~学園美少女制裁秘録~
 5725|4|ja|凌辱ゲリラ狩り3
 1944|4|ja|凌辱の連鎖
@@ -98385,7 +98391,7 @@
 9091|4|zh-Hans|苍蓝世界的中心
 9905|4|zh-Hans|苍蓝钢铁战舰
 9905|2|zh-Hans|苍蓝钢铁的琶音
-15022|4|ja|苗床デモンズグラウンド
+15022|4|ja|苗床デモンズグラウンド～奈落の孕姫～
 13875|4|ja|若おかみは小学生!
 11139|4|zh-Hans|若叶女孩
 9251|2|ja|若手アニメーター育成プロジェクト 2013 1
