@@ -1,4 +1,4 @@
-# created: Tue Dec  1 03:00:01 2026
+# created: Wed Dec  2 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -5146,7 +5146,6 @@
 17981|1|x-jat|Bang Dream! It`s MyGo!!!!!
 17981|4|en|Bang Dream! It`s MyGo!!!!!
 17981|4|de|Bang Dream! It`s MyGo!!!!!
-19733|1|en|BanG Dream! It`s MyGO!!!!! Movie
 17438|1|x-jat|Bang Dream! Morfonication
 17438|4|ja|BanG Dream! Morfonication
 19918|1|x-jat|Bang Dream! MyGo!!!!! // Ave Mujica
@@ -7167,7 +7166,7 @@
 2344|4|it|Born Free - Il Risveglio Dei Dinosauri
 15136|4|fr|Born to be on Air
 264|2|en|Born to Cook
-12474|2|en|Boro the Caterpillar
+12474|4|en|Boro the Caterpillar
 6909|2|en|Borrowed Hat
 12661|3|en|Boruto
 13334|1|x-jat|Boruto
@@ -8528,6 +8527,7 @@
 19430|2|en|Celestial Above All
 20578|2|en|Celestial Above All 2
 20578|2|en|Celestial Above All 2nd Season
+20578|2|en|Celestial Above All S2
 20578|2|en|Celestial Above All Season 2
 19393|4|en|Celestial Bonds
 17548|2|en|Celestial Destroyer
@@ -12297,6 +12297,7 @@
 6650|2|en|Detective Conan: The Stranger of 10 Years
 3598|2|en|Detective Conan: The Target is Kogoro! The Detective Boys` Secret Investigation
 304|2|en|Detective Conan: The Timed Skyscraper
+20579|2|en|Detective Conan: The Two Great Detectives
 13605|2|en|Detective Conan: Zero the Enforcer
 13605|2|en|Detective Conan: Zero`s Executioner
 16842|4|en|Detective Conan: Zero`s Tea Time
@@ -16953,7 +16954,7 @@
 14297|2|en|Fighter of Destiny Season 4
 13466|2|en|Fighter of the Destiny
 19868|2|en|Fighter of the Destiny 3D
-13466|2|en|Fighter of the Destiny SS1
+13466|2|en|Fighter of the Destiny S1
 3953|4|en|Fighting Beauty Wulong
 3953|4|fr|Fighting Beauty Wulong
 4406|4|en|Fighting Beauty Wulong Rebirth
@@ -18853,6 +18854,7 @@
 15977|1|x-jat|Gekijouban Argonavis: Axia
 16287|1|x-jat|Gekijouban Argonavis: Ryuusei no Obligato
 15516|1|x-jat|Gekijouban Bang Dream! Episode of Roselia
+19733|1|x-jat|Gekijouban Bang Dream! It`s MyGo!!!!!
 15517|1|x-jat|Gekijouban Bang Dream! Poppin` Dream!
 15585|1|x-jat|Gekijouban Bem: Become Human
 17343|1|x-jat|Gekijouban Bishoujo Senshi Sailor Moon Cosmos
@@ -24697,7 +24699,7 @@
 430|2|ja|I`ll / Crazy KOUZO Basketball Club
 1274|4|en|I`ll Be Number 1!
 11351|2|en|I`ll be Your Slave and Have Sex with You
-18154|2|en|I`ll Become a Villainess Who Goes Down in History
+18154|4|en|I`ll Become a Villainess Who Goes Down in History
 18174|2|en|I`ll do my best to humiliate my sister
 9571|4|en|I`ll give you a healing kiss ~The intruding lady`s shameful sexual cure~
 10420|2|en|I`ll Have Your Semen
@@ -27307,6 +27309,7 @@
 6931|1|x-jat|Kaeru wa Kaeru
 1405|1|x-jat|Kaette Kita Court no Naka no Tenshi-tachi
 2692|1|x-jat|Kaette Kita Doraemon
+20580|1|x-jat|Kaette Kita Gegege no Kitarou: Hyaku Ichi Monogatari
 11587|1|x-jat|Kaette Kite yoo Toyama kara
 1210|2|tr|Kafa Dağı
 5001|1|x-jat|Kafka Inaka Isha
@@ -33232,6 +33235,7 @@
 14829|1|x-zht|Luo Xiao Hei Zhanji
 15253|1|x-zht|Luo Xiao Hei Zhanji (2019)
 16687|1|x-zht|Luo Xiao Hei Zhanji (2021)
+20516|2|x-zht|Luo Xiao Hei Zhanji (2026)
 19721|1|x-zht|Luo Xiao Hei Zhanji 2
 20516|1|x-zht|Luo Xiaohei Zhanji (2026)
 20516|2|x-jat|Luo Xiaohei Zhanji: Xueqian Pian
@@ -35891,6 +35895,7 @@
 12644|1|x-jat|Meitantei Conan: Episode One - Chiisaku Natta Meitantei
 9152|1|x-jat|Meitantei Conan: Excalibur no Kiseki
 4504|2|en|Meitantei Conan: Follow the Vanished Diamond! Conan & Heiji vs. Kid!
+20579|1|x-jat|Meitantei Conan: Futari no Sherlock
 2328|1|x-jat|Meitantei Conan: Gin`yoku no Magician
 10953|1|x-jat|Meitantei Conan: Gouka no Himawari
 17755|1|x-jat|Meitantei Conan: Haibara Ai Monogatari - Kurogane no Mystery Train
@@ -46721,6 +46726,7 @@
 13636|4|vi|Retsuko hung hăng
 17364|2|en|Return of Gods
 2216|4|en|Return of Pero
+20580|2|en|Return of Spooky Kitarou: The 101st Tale
 19689|2|en|Return of the Divine Emperor
 19689|2|en|Return of the Immortal Emperor
 876|2|en|Return of the Overfiend
@@ -46924,8 +46930,8 @@
 10122|1|x-jat|Rinkaku
 11476|1|x-jat|Rinkan Biyaku Chuudoku: Nigeba Nashi! 1428-nin no Seito Zen`in ni Sex Sareru Reijou Sayaka
 8361|1|x-jat|Rinkan Club
-3525|1|x-jat|Rinkan Gakuen
 3525|6|x-jat|Rinkan Gakuen: "Yamete! ...Okaasan, Minaide!"
+3525|1|x-jat|Rinkan Gakuen: Shojo to Jukuzuma no Misao o Fuminijire!
 10936|4|fr|Rinne
 11591|4|fr|Rinne 2
 8583|1|x-jat|Rinne no Lagrange
@@ -53585,6 +53591,8 @@
 16397|2|en|Supreme God Emperor Season 2
 17258|4|en|Supreme Lord of Galaxy
 17333|4|en|Supreme Lord of Galaxy 2
+20476|4|en|Supreme of All Realms
+20477|4|en|Supreme of All Realms (2023)
 19430|2|en|Supreme Over the Sky
 3602|2|en|Supreme Ruler of the Hot Sands Gandahara
 18530|2|en|Supreme Senior Brother
@@ -56187,6 +56195,7 @@
 14677|2|en|The Legend of Huainanzi 2nd Season
 19539|1|en|The Legend of Korra
 16778|2|en|The Legend of Liu Yi
+20516|2|en|The Legend of Luoxiaohei Preschool Arc
 18382|4|en|The Legend of Magic Outfit
 3446|2|en|The Legend of Mahjong: Akagi
 2020|2|en|The Legend of Manxmouse
@@ -84791,6 +84800,7 @@
 16741|2|zh-Hans|万界神主 第三季
 16740|2|zh-Hans|万界神主 第二季
 20476|4|zh-Hans|万界至尊
+20477|2|zh-Hans|万界至尊 第三季
 20477|4|zh-Hans|万界至尊 第二季
 15576|4|ja|万聖街
 19302|4|zh-Hans|万能恋爱杂货店
@@ -86898,6 +86908,7 @@
 8311|4|ja|劇場リミックス版 APPLESEED XIII
 1667|4|ja|劇場版 AIR
 15516|4|ja|劇場版 BanG Dream! Episode of Roselia
+19733|4|ja|劇場版 BanG Dream! It`s MyGO!!!!!
 15517|4|ja|劇場版 BanG Dream! ぽっぴん`どりーむ!
 15585|4|ja|劇場版 BEM ~BECOME HUMAN~
 6041|4|ja|劇場版 BLEACH Fade to Black 君の名を呼ぶ
@@ -86991,7 +87002,6 @@
 12149|4|ja|劇場版 はいからさんが通る
 8130|6|ja|劇場版 ハヤテのごとく! Hayate the combat butler HEAVEN IS A PLACE ON EARTH
 8130|4|ja|劇場版 ハヤテのごとく! HEAVEN IS A PLACE ON EARTH
-19733|4|ja|劇場版 バンドリ！It`s MyGO!!!!!
 13563|4|ja|劇場版 ひらがな男子 ~序~
 10353|4|ja|劇場版 プリティーリズム・オールスターセレクション プリズムショー☆ベストテン
 13847|4|ja|劇場版 プリパラ&キラッとプリ☆チャン ~きらきらメモリアルライブ~
@@ -87814,6 +87824,7 @@
 16842|4|ja|名探偵コナン ゼロの日常
 19551|4|ja|名探偵コナン ハイウェイの堕天使
 17009|4|ja|名探偵コナン ハロウィンの花嫁
+20579|4|ja|名探偵コナン ふたりの名探偵
 867|4|ja|名探偵コナン ベイカー街[ストリート]の亡霊
 867|2|ja|名探偵コナン ベイカー街の亡霊
 8501|2|ja|名探偵コナン ロンドンからのマル秘指令
@@ -90745,6 +90756,7 @@
 13004|4|zh-Hans|带着智能手机闯荡异世界。
 17317|4|zh-Hans|带着智能手机闯荡异世界。 第二季
 11112|4|ja|師匠シリーズ
+20580|4|ja|帰ってきたゲゲゲの鬼太郎 百壱物語
 1405|4|ja|帰ってきたコートの中の天使達
 1405|2|ja|帰ってきたコートの天使達
 2692|4|ja|帰ってきたドラえもん
@@ -99609,8 +99621,8 @@
 15806|4|zh-Hant|輝夜姬想讓人告白ー超級浪漫ー
 9515|4|zh-Hant|輝耀姬物語
 8421|4|ja|輪るピングドラム
-3525|4|ja|輪奸学園
 3525|6|ja|輪奸学園 「やめてっ! ...お母さん, 見ないで!」
+3525|4|ja|輪奸学園 処女と熟妻の操を踏みにじれ!
 11476|4|ja|輪姦媚薬中毒 ~逃げ場無し! 1428人の生徒全員にSEXされる令嬢沙也香~
 8583|4|ja|輪廻のラグランジェ
 8583|6|ja|輪廻のラグランジェ Flower declaration of your heart
