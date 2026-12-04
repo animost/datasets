@@ -1,4 +1,4 @@
-# created: Wed Dec  2 03:00:01 2026
+# created: Thu Dec  3 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -10865,7 +10865,6 @@
 12247|2|x-zht|Dabing Jinbao Lixian Ji
 12986|4|cs|Ďáblův chlapec
 837|3|x-jat|dacapo
-7904|3|x-jat|dacapo (2010)
 6313|3|x-jat|dacapo ova
 7986|3|x-jat|dacapo ova 2
 2832|3|x-jat|dacapo s2
@@ -15246,6 +15245,7 @@
 4729|1|x-jat|Eikoku Koi Monogatari Emma: Molders Hen
 6359|1|x-jat|Eikou e no Spur: Igaya Chiharu Monogatari
 2777|1|x-jat|Eikyuu Kazoku
+20582|1|x-jat|Eikyuu Shimei Onegaishimasu!
 17262|2|x-jat|Eikyuu Shounen
 333|4|fi|Eilisen kuiskaus
 15127|1|x-jat|Eily wa Ousama!
@@ -18949,7 +18949,7 @@
 10566|1|x-jat|Gekijouban Kara no Kyoukai: Mirai Fukuin - The Garden of Sinners Recalled Out Summer - Extra Chorus
 4932|1|x-jat|Gekijouban Kara no Kyoukai: The Garden of Sinners
 16560|1|x-jat|Gekijouban Karakai Jouzu no Takagi-san
-13479|1|x-jat|Gekijouban Katsugeki/Touken Ranbu
+13479|1|x-jat|Gekijouban Katsugeki: Touken Ranbu
 7408|2|x-jat|Gekijouban Kidou Senshi Gundam 00: A Wakening of the Trailblazer
 15113|1|x-jat|Gekijouban Kimetsu no Yaiba: Mugen Ressha Hen
 18699|1|x-jat|Gekijouban Kimetsu no Yaiba: Mugen-jou Hen
@@ -20210,7 +20210,7 @@
 2423|3|x-jat|Goemon
 2423|2|en|Goemon - Legend of the Mystical Ninja
 14613|1|x-kot|Goesu Daejeonjaeng
-9331|1|x-jat|Gogo no Kouchou: Junai Mellow yori
+9331|1|x-jat|Gogo no Kouchou: Jun`ai Mellow yori
 9932|4|zh-Hans|GOGO佑都
 6606|4|ja|GoGo虎エ門
 11663|1|x-kot|Gogulyeoui Jeolm-eun Musadeul
@@ -24056,7 +24056,7 @@
 527|1|x-jat|Houma Hunter Lime
 1953|2|en|Hourglass of Summer
 7949|1|x-jat|Hourou Musuko
-4103|2|en|House Hunting
+4103|4|en|House Hunting
 2028|4|en|House of 100 Tongues
 7248|2|en|House of 5 Leaves
 7139|4|en|House of 5 Lusts
@@ -26595,7 +26595,7 @@
 12538|1|x-zht|Jinxiu Shenzhou: Qi You Ji
 14581|1|x-zht|Jinxiu Shenzhou: Xingshi Wangguo
 18399|1|x-zht|Jinyi Shen Jiang
-4756|1|x-jat|Jinzou Konchuu Kabutoborg VxV
+4756|1|x-jat|Jinzou Konchuu Kabutoborg Victory x Victory
 4250|2|x-jat|Jinzou Ningen Aria (1)
 4108|2|x-jat|Jinzou Ningen Aria (2)
 980|1|x-jat|Jinzou Ningen Kikaider The Animation
@@ -29752,6 +29752,7 @@
 285|1|x-jat|Kodomo no Omocha (1996)
 7625|4|en|Koe de Oshigoto!
 7625|1|x-jat|Koe de Oshigoto! The Animation
+20583|1|x-jat|Koe ga Dasenai Shoujo wa "Kanojo ga Yasashi Sugiru" to Omotte Iru
 10937|2|en|Koe no Katachi
 10104|1|x-jat|Koe o Kikasete
 14823|1|x-jat|Koeda-chan
@@ -34731,6 +34732,7 @@
 18460|4|es|Make a Girl, Un Amor Artificial
 18317|1|x-jat|Make Heroine ga Oosugiru!
 19275|1|x-jat|Make Heroine ga Oosugiru! 2
+20582|2|en|Make It an Eternity
 16378|1|x-jat|Make My Day
 16378|4|ja|Make My Day
 16378|4|en|Make My Day
@@ -52168,7 +52170,7 @@
 11785|1|x-jat|Sousei no Onmyouji
 1531|1|x-jat|Sousei Seiki Devadasy
 3477|1|x-jat|Souseiki
-9511|1|x-jat|Soushi Souai: Junai Mellow yori
+9511|1|x-jat|Soushi Souai: Jun`ai Mellow yori
 12273|1|x-jat|Soushin Shoujo Matoi
 9532|1|x-jat|Soushisouai Note The Animation
 2748|1|x-jat|Soushitsukyou
@@ -55071,8 +55073,7 @@
 5881|2|x-jat|Tetsukuzu Monogatari
 19768|1|x-jat|Tetsunabe no Jan!
 4188|1|x-jat|Tetsuro no Kanata
-19632|1|x-jat|Tetsuryo! Meet with Tetsudou Musume
-19632|2|x-jat|Tetsuryou! Meet with Tetsudou Musume
+19632|1|x-jat|Tetsuryou! Meet with Tetsudou Musume
 1440|1|x-jat|Tetsuwan Atom
 1446|1|x-jat|Tetsuwan Atom (1980)
 807|1|x-jat|Tetsuwan Atom (2003)
@@ -55515,7 +55516,7 @@
 5671|2|en|The Daughter of Twenty Faces
 16280|4|en|The Dawn of the Witch
 15559|4|en|The Day I Became a God
-4104|2|en|The Day I Bought a Star
+4104|4|en|The Day I Bought a Star
 4104|2|en|The Day I Cropped a Star
 15586|2|en|The Day That Guy Embraced Her
 2532|4|en|The Day the Earth Moved
@@ -56863,7 +56864,6 @@
 4933|2|en|The Sparrow in the Empty Pumpkin
 6733|2|en|The Sparrows` Lodge
 250|4|en|The Special Duty Combat Unit Shinesman
-20335|2|en|The Spirealm Voyager
 1952|4|ja|The Spirit of Wonder チャイナさんの憂鬱
 1952|1|x-jat|The Spirit of Wonder: China-san no Yuuutsu
 14370|4|en|The Sprites of Floria
@@ -58531,7 +58531,7 @@
 2733|3|x-jat|trc
 4046|2|x-jat|trc2
 6629|1|x-jat|Treasure Gaust
-9378|2|en|Treasure Hunting
+9378|4|en|Treasure Hunting
 2038|4|en|Treasure Island
 10513|4|en|Treasure Island (1987)
 2778|4|en|Treasure Town
@@ -61097,6 +61097,7 @@
 8325|2|en|Weekly Shimakou
 16533|4|pl|Wehikuł Tatami
 20226|1|x-zht|Wei Jiang
+20581|1|x-zht|Wei Jiang: Xiangfu Qi Xin
 19715|1|x-zht|Wei Miao Rensheng
 14830|2|x-zht|Wei Qi Shao Nian
 16585|1|x-zht|Wei Wo Du Shen
@@ -62330,7 +62331,6 @@
 735|1|x-jat|Yakin Byoutou
 2268|2|x-jat|Yakin Byoutou 2
 3415|2|x-jat|Yakin Byoutou 3
-18322|1|x-jat|Yakin Byoutou Kranke
 2268|1|x-jat|Yakin Byoutou Ni
 3415|1|x-jat|Yakin Byoutou San
 13531|1|x-jat|Yakiniku-ten Sengoku
@@ -63230,8 +63230,8 @@
 13719|1|x-zht|Youtai Nuhai Zai Shanghai 2: Xiang Lian Mi Ma
 10385|2|en|Youth Ride
 15466|2|en|Youths and Golden Coffin
-17032|2|en|Youths and Golden Coffin 2
 16636|2|en|Youths and Golden Coffin 2 Part 1
+17032|2|en|Youths and Golden Coffin 2 Part 2
 18348|2|en|Youths and Golden Coffin 3
 19100|2|en|Youths and Golden Coffin 4
 11558|2|en|YouTube Space Tokyo
@@ -85452,7 +85452,7 @@
 4108|2|ja|人造人間アリア~ミスランディアの復讐~ (2)
 980|4|ja|人造人間キカイダーTHE ANIMATION
 4756|4|zh-Hans|人造昆虫KABUTOBORG V×V
-4756|4|ja|人造昆虫カブトボーグ VxV
+4756|4|ja|人造昆虫カブトボーグ V×V
 16538|4|ja|人間不信の冒険者たちが世界を救うようです
 656|4|ja|人間交差点
 4479|4|ja|人間動物園
@@ -88618,6 +88618,7 @@
 2827|2|zh-Hans|增田幸助剧场 搞笑漫画日和
 4558|2|zh-Hans|增田幸助剧场 搞笑漫画日和2
 3214|2|zh-Hans|增血鬼果林
+20583|4|ja|声がだせない少女は『彼女が優しすぎる』と思っている
 10104|4|ja|声をきかせて
 10937|4|zh-Hans|声之形
 7625|4|zh-Hans|声优初体验! The ANIMATION
@@ -88760,7 +88761,6 @@
 16246|4|zh-Hant|夜之國
 10897|4|zh-Hans|夜之小双侠
 735|4|ja|夜勤病棟
-18322|4|ja|夜勤病棟 Ｋｒａｎｋｅ
 4581|2|ja|夜勤病棟 Kranke 1
 4580|2|ja|夜勤病棟 Kranke 2
 4875|2|ja|夜勤病棟 Kranke 七瀬恋
@@ -94721,6 +94721,7 @@
 17262|6|ja|永久少年 Eternal Boys
 17927|6|ja|永久少年 Eternal Boys NEXT STAGE
 17927|4|ja|永久少年 NEXT STAGE
+20582|4|ja|永久指名おねがいします!
 389|4|zh-Hans|永恒传说
 19109|4|zh|永恒剑祖
 17161|4|zh-Hans|永生
@@ -97816,6 +97817,8 @@
 9284|4|zh-Hans|绯色的欠片 第二章
 11194|4|zh-Hans|维多利亚女仆 玛丽亚的奉仕
 20226|4|zh-Hans|维将
+20581|2|zh-Hans|维将 第2季
+20581|4|zh-Hans|维将-降伏其心
 17427|4|zh-Hans|绽放的阿尔斯诺特利亚
 7464|4|zh-Hans|绿山高校 甲子园篇
 9894|4|zh|绿林大冒险
@@ -102020,7 +102023,7 @@
 16350|2|zh-Hant|魯邦三世 PART6
 9031|4|zh-Hant|魯邦三世～名為峰不二子的女人～
 17634|4|zh-Hant|魯邦三世VS貓眼
-17772|4|zh-Hans|鯉氏偵探事務所
+17772|4|zh-Hant|鯉氏偵探事務所
 6838|4|ja|鯨
 20503|4|ja|鯨を夢む
 8315|4|zh-Hans|鱼
