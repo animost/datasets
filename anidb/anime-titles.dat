@@ -1,4 +1,4 @@
-# created: Thu Dec  3 03:00:01 2026
+# created: Sat Dec  5 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -4717,7 +4717,6 @@
 19082|2|x-zht|Bai She III: Fusheng
 20299|1|zh-Hans|Bai She Zhuan: Bai Suzhen
 19082|1|x-zht|Bai She: Fu Sheng
-18983|1|x-zht|Bai She: Fusheng
 14876|1|x-zht|Bai She: Yuanqi
 15966|1|x-zht|Bai Yao Pu
 15967|2|x-zht|Bai Yao Pu 2
@@ -13317,6 +13316,7 @@
 9710|2|en|Dooly, the Little Dinosaur (1988)
 9713|2|en|Dooly, the Little Dinosaur (2008)
 9711|2|en|Dooly`s Backpacking
+20590|2|en|Doom Breaker
 1505|4|fi|Doomed Megalopolis
 1505|4|de|Doomed Megalopolis
 1505|4|en|Doomed Megalopolis
@@ -15864,6 +15864,7 @@
 321|2|lt|Eskaflonė: Mergina iš Gajos
 4020|1|x-jat|Esper Bishoujo Manami
 2684|1|x-jat|Esper Mami
+20588|1|x-jat|Esper Mami (2027)
 6273|1|x-jat|Esper Mami: Hoshizora no Dancing Doll
 129|4|es-419|Espíritu de Lucha
 15067|4|it|Esplorazioni Pokémon
@@ -16096,6 +16097,7 @@
 19650|4|en|Even Though I`m a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiance
 19650|4|de|Even Though I`m a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé
 20024|4|en|Ever Night
+20584|1|x-jat|Evergreen
 7056|2|en|Evergreen Literature
 8783|2|en|Everlasting Bond
 16957|4|en|Everlasting God Of Sword
@@ -22853,10 +22855,8 @@
 3296|4|it|Hellsing Ultimate
 3296|4|es-419|Hellsing Ultimate
 3296|4|es|Hellsing Ultimate
-18431|1|x-jat|Hellsing Ultimate Abridged
 3296|4|de|Hellsing Ultimate OVA
 3296|2|en|Hellsing Ultimate Series
-18430|1|x-jat|Hellsing: The Dawn
 32|3|en|hellsingtv
 32|4|lt|Helsingas
 3296|2|lt|Helsingas OVA
@@ -24233,11 +24233,12 @@
 16723|1|x-zht|Huang Feihong Zhi Yong Chuang Tianxia
 14959|2|x-unk|Huang Li Shi
 20355|1|x-zht|Huang Li Shi
+19370|1|x-zht|Huang Shen Lu Zhi Linglong Shan
+20586|1|x-zht|Huang Shen Lu Zhi Sheng Long Yan
 17349|1|x-zht|Huang Yan
 19655|1|x-zht|Huanggu En Chou Lu: Po Feng Pian
 17876|1|x-zht|Huangjin Tingyuan: Dongri Li de Xinnian Yuanwang
 14959|2|x-zht|Huangli Shi
-19370|1|x-zht|Huangshen Lu Zhi Linglong Shan
 16724|1|x-zht|Huanji 45 Miao
 17048|1|x-zht|Huanmeng Shan Hai Yao
 3388|4|en|Huckleberry Finn
@@ -30187,6 +30188,7 @@
 4998|1|x-jat|Kouchuu Ouja Mushiking Super Battle Movie: Yami no Kaizou Kouchuu
 4131|1|x-jat|Kouchuu Ouja Mushiking: Greatest Champion e no Michi Gekijouban
 2816|1|x-jat|Kouchuu Ouja Mushiking: Mori no Tami no Densetsu
+20587|1|x-jat|Koudo ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai
 10684|1|x-jat|Koufuku Graffiti
 10684|3|x-jat|Kougra
 7692|1|x-jat|Kougyou Aika Volley Boys
@@ -30947,6 +30949,7 @@
 17303|4|fr|L`Attaque des Titans - Saison Finale Dernière Partie
 16177|4|fr|L`Attaque des Titans - Saison Finale Partie 2
 18820|4|fr|L`Attaque des Titans : LA DERNIÈRE ATTAQUE
+9826|4|fr|L`Attaque des Titans (OAD)
 11468|4|fr|L`Attaque Des Titans Junior High-School
 10944|4|fr|L`attaque des Titans saison 2
 114|4|fr|L`autre monde
@@ -34861,6 +34864,7 @@
 12364|2|x-jat|Mameshiba x Henna Ojisan
 7496|1|x-jat|Mameushi-kun
 521|3|x-jat|Mami
+20588|2|en|Mami the Psychic
 3633|2|x-jat|Mami, Emi, Pelsia: Adesugata Mahou no Sannin Musume
 4094|1|x-jat|Mamimume Mogacho
 1295|3|x-jat|mamo
@@ -37379,6 +37383,7 @@
 3511|4|de|Mon Colle Knights
 10918|4|fr|Mon histoire
 17637|4|fr|Mon histoire d`amour avec Yamada à Lv999
+4105|4|en|Mon Mon the Water Spider
 18538|4|fr|Mon oni à moi
 303|4|fr|Mon voisin Totoro
 20104|3|x-jat|mona lisa
@@ -51227,7 +51232,6 @@
 1098|4|de|Sisters
 5559|2|en|Sisters of Wellber Zwei
 9019|4|de|Sisters of Wellber: Elegy for a Sad Warrior
-18601|1|en|sisters the last day of summer haruka
 1424|1|x-zht|Siu Sin
 10417|3|x-jat|siw
 15468|2|x-jat|siw alt
@@ -52012,6 +52016,7 @@
 6202|4|sv|Sötnoskaninerna
 213|3|en|SOTR
 15384|1|x-jat|Sotsugyou ****** Densha
+20589|1|x-jat|Sotsugyou Album no Kanojo-tachi
 15384|2|x-jat|Sotsugyou Chikan Densha
 1362|2|x-jat|Sotsugyou M: Ore-tachi no Carnival
 1362|1|x-jat|Sotsugyou M: Oretachi no Carnival
@@ -55941,6 +55946,7 @@
 10910|4|en|The Heroic Legend of Arslan (2015)
 11699|4|en|The Heroic Legend of Arslan: Dust Storm Dance
 13397|2|en|The Heroic Legend of Confucius
+20589|2|en|The Heroines in My Graduation Albums
 929|2|en|The Hex Files
 15557|4|en|The Hidden Dungeon Only I Can Enter
 18568|2|en|The Hidden Sect Leader
@@ -56078,6 +56084,7 @@
 71|4|en|The Irresponsible Captain Tylor: An Exceptional Episode
 8733|4|en|The Irresponsible Captain Tylor: From Here to Eternity
 13224|4|en|The Irresponsible Galaxy Tylor
+20587|2|en|The Isekai Doctor
 15064|4|en|The Island of Giant Insects
 16391|2|en|The Island of Siliang
 17105|2|en|The Island of Siliang 2nd Season
@@ -56651,6 +56658,7 @@
 5133|2|en|The Rough and Ready Cowboy
 12485|4|en|The Royal Tutor
 14394|4|en|The Royal Tutor Movie
+19370|4|en|The Ruins of Kunlun Linglong
 15686|2|en|The Rule of Burning Sun Ⅰ
 16455|2|en|The Rule of Burning Sun II
 19853|1|en|The Run
@@ -58361,6 +58369,7 @@
 1420|4|en|Tournament of the Gods: Title Match
 12632|1|x-jat|Tousan no Tsukutta Uta
 1816|1|x-jat|Toushi Gordian
+20590|1|x-jat|Toushin Tenseiki
 1420|1|x-jat|Toushin Toshi 2
 1420|2|x-jat|Toushin Toshi II
 4205|1|x-jat|Toushindai My Lover: Minami Tai Mecha-Minami
@@ -59241,6 +59250,7 @@
 2811|1|x-jat|Uchuu Senkan Yamato: Aratanaru Tabidachi
 6680|1|x-jat|Uchuu Senkan Yamato: Fukkatsu Hen
 1956|1|x-jat|Uchuu Senkan Yamato: Kanketsuhen
+20585|1|x-jat|Uchuu Senkan Yamato: Kanketsuhen Zero - Mugen Kouro
 3123|1|x-jat|Uchuu Senshi Baldios
 4033|1|x-jat|Uchuu Senshi Baldios (1981)
 4033|2|x-jat|Uchuu Senshi Baldios Movie
@@ -77067,6 +77077,7 @@
 16794|4|ja|エスタブライフ グレイトエスケープ
 4020|4|ja|エスパー美少女まなみ
 2684|4|ja|エスパー魔美
+20588|4|ja|エスパー魔美 (2027)
 6273|4|ja|エスパー魔美 星空のダンシングドール
 17262|5|ja|エターナルボーイズ
 15630|4|ja|エタニティ ~深夜の濡恋ちゃんねる♡~
@@ -77090,6 +77101,7 @@
 11967|4|ja|えなじぃキョーカ!!
 13277|4|ja|えのしまんず
 17621|4|ja|えの素 The Animation
+20584|4|ja|エバーグリーン
 18852|3|ja|エパリダ
 15847|4|ja|エビシー修業日記
 8860|4|ja|えびてん 公立海老栖川高校天悶部
@@ -79161,6 +79173,7 @@
 1597|4|ja|シェンムー・ザ・ムービー
 19955|3|ja|しおあま
 4874|4|ja|ジオグラマトン
+19955|5|ja|しおたいおうのさとうさんがおれにだけあまい
 11199|4|ja|ジオニックフロント 機動戦士ガンダム0079 ジオンの悲憤
 15264|4|ja|しおひガールズ ボンゴレビアンコ
 8646|2|ja|しおふきマーメイド
@@ -87060,6 +87073,7 @@
 18505|4|ja|劇場版 忍たま乱太郎 ドクタケ忍者隊最強の軍師
 19776|4|ja|劇場版 怪獣8号
 9356|4|zh|劇場版 我們仍未知道那天所看見的花名
+18890|4|zh-Hant|劇場版 我內心的糟糕念頭
 18068|4|zh-Hant|劇場版 我與機器子
 8203|4|ja|劇場版 戦国BASARA The Last Party
 16271|4|ja|劇場版 抱かれたい男1位に脅されています. ~スペイン編~
@@ -87444,6 +87458,7 @@
 1241|4|ja|卒業~Graduation~
 15384|4|ja|卒業○○電車
 1362|4|ja|卒業M ~オレ達のカーニバル~
+20589|4|ja|卒業アルバムの彼女たち
 15384|2|ja|卒業痴漢電車
 6908|4|ja|協力防空戦
 18225|4|zh-Hans|单间、光照尚好、附带天使。
@@ -89965,6 +89980,7 @@
 648|4|ja|宇宙戦艦ヤマト
 2814|4|ja|宇宙戦艦ヤマト (1977)
 1956|4|ja|宇宙戦艦ヤマト 完結編
+20585|4|ja|宇宙戦艦ヤマト 完結編ゼロ 無限航路
 2811|4|ja|宇宙戦艦ヤマト 新たなる旅立ち
 6680|4|ja|宇宙戦艦ヤマト・復活篇
 18902|4|ja|宇宙戦艦ヤマト√2199
@@ -96482,7 +96498,6 @@
 19082|4|zh-Hans|白蛇: 浮生
 14876|4|zh-Hant|白蛇: 緣起
 14876|4|zh-Hans|白蛇: 缘起
-18983|4|zh-Hans|白蛇：浮生
 14876|4|ja|白蛇：縁起
 19082|2|zh-Hans|白蛇3：浮生
 16646|4|zh-Hans|白蛇Ⅱ: 青蛇劫起
@@ -98508,6 +98523,7 @@
 7238|4|zh-Hans|荒川爆笑团
 7899|4|zh-Hans|荒川爆笑团2
 7238|4|zh-Hant|荒川爆笑團
+20586|4|zh-Hans|荒神录之升龙宴
 19370|4|zh-Hans|荒神录之玲珑山
 14392|4|ja|荒野のコトブキ飛行隊
 14794|4|ja|荒野のコトブキ飛行隊 外伝 大空のハルカゼ飛行隊
@@ -100609,6 +100625,7 @@
 3446|4|ja|闘牌伝説アカギ 闇に舞い降りた天才
 1293|4|ja|闘神伝
 16848|4|ja|闘神機ジーズフレーム
+20590|4|ja|闘神転生記
 1420|4|ja|闘神都市II
 2554|4|ja|闘魔鬼神伝ONI
 17108|2|zh-Hant|關於我在無意間被隔壁的天使變成廢柴這件事
@@ -101363,6 +101380,7 @@
 10978|4|ja|高宮なすのです! てーきゅうスピンオフ
 18305|4|zh-Hans|高尔夫物语
 5582|4|zh-Hans|高岭的自行车
+20587|4|ja|高度に発達した医学は魔法と区別がつかない
 17990|4|ja|高手
 739|2|zh-Hans|高智能方程式
 19657|4|zh-Hant|高校！奇面組
