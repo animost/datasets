@@ -1,4 +1,4 @@
-# created: Sat Dec  5 03:00:02 2026
+# created: Sun Dec  6 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -11193,9 +11193,11 @@
 731|4|es-419|Dante el señor de los demonios
 731|4|fr|Dante, seigneur des démons
 5359|2|es|Danza Carnal
+20591|2|x-zht|Dao Guiyi Xian
 69|4|vi|Đảo hải tặc
 4087|2|x-zht|Dao Nao Tiangong
 19727|2|x-zht|Dao Nao Tiangong 3D
+20591|4|en|Dao of the Bizarre Immortal
 19921|1|x-zht|Dao Yao Xing
 16192|2|x-zht|Daomu Biji Zhi Qinling Shen Shu
 16192|1|x-zht|Daomu Biji: Qinling Shen Shu
@@ -24174,8 +24176,10 @@
 7382|3|x-jat|HSOTDTV
 13276|3|x-jat|htr
 1173|2|x-unk|https://en.wikipedia.org/wiki/Bakus%C5%8D_Ky%C5%8Ddai_Let`s_&_Go!!
+16357|2|x-unk|https://www.imdb.com/title/tt17079046/
 5133|2|x-unk|https://www.imdb.com/title/tt1804031/?ref_=fn_t_1
 14373|2|x-unk|https://www.imdb.com/title/tt35634364/?ref_=fn_t_1
+16357|2|x-unk|https://www.themoviedb.org/movie/1507294
 3296|3|en|HU
 18905|1|x-zht|Hu He Yao Shi Lu
 17102|1|x-zht|Hu Li Da Lieren
@@ -24349,12 +24353,14 @@
 18011|1|x-zht|Huo Feng Liao Yuan
 19127|1|x-zht|Huo Feng Liao Yuan 2
 19127|2|x-zht|Huo Feng Liao Yuan 2nd Season
+20591|1|x-zht|Huo Wang
 16726|1|x-zht|Huoli Shaonian Wang 3
 20356|1|x-zht|Huoli Shaonian Wang 3: Xuji
 20357|1|x-zht|Huoli Shaonian Wang: Chuanqi Zaixian
 20358|1|x-zht|Huoli Shaonian Wang: Chuanqi Zaixian: Xuji
 15184|1|x-zht|Huoli Shaonian Wang: You Quan Yingxiong
 18233|1|x-zht|Huoli Shaonian Wang: You Quan Yingxiong 2
+20591|2|x-zht|Huowang
 20327|1|x-zht|Huoxing Xi Lu 7 Hao
 13526|3|x-jat|hupc
 3472|4|et|Hüppamine
@@ -35812,7 +35818,7 @@
 5845|1|x-jat|Megumi
 17771|2|x-jat|Megumi no Daigo - Kyuukoku no Orange
 7348|1|x-jat|Meguriau Sekai
-3365|2|en|Mei and the Baby Cat Bus
+3365|4|en|Mei and the Baby Cat Bus
 3365|2|en|Mei and the Kitten Bus
 3365|2|en|Mei and the Kittenbus
 18372|4|ja|Mei Hou Wang
@@ -95291,6 +95297,7 @@
 4880|4|zh-Hant|火影忍者疾風傳
 4880|4|zh-Hans|火影忍者疾风传
 8312|4|zh-Hans|火影忍者疾风传 剧场版 血狱
+20591|4|zh-Hans|火旺
 10439|4|zh-Hans|火星异种
 11493|4|zh-Hans|火星异种 REVENGE
 20327|4|zh-Hans|火星西路7号
@@ -99988,6 +99995,7 @@
 5779|2|zh-Hans|道子与哈金
 6999|4|ja|道成寺
 17682|4|ja|道産子ギャルはなまらめんこい
+20591|2|zh-Hans|道诡异仙
 18646|4|zh-Hant|達爾文事變‬
 14476|4|zh-Hant|達爾文遊戲
 18610|4|ja|違国日記
