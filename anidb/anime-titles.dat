@@ -1,4 +1,4 @@
-# created: Sun Dec  6 03:00:02 2026
+# created: Mon Dec  7 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -9187,6 +9187,8 @@
 5303|1|x-kot|Chonnyonyeouu Yeouubi
 19813|4|ja|CHOPPER`S
 19813|1|x-jat|Chopper`s
+20593|1|x-jat|Chopper`s (Season 2)
+20593|4|ja|CHOPPER`S (シーズン2)
 2482|4|de|Choppy und die Prinzessin
 19489|1|x-jat|Choro Mesu Days
 2356|2|x-jat|Choro Q Dagram
@@ -24590,7 +24592,7 @@
 17203|2|en|I give my virginity to Soushi Sazanami. Now, let`s take our time to love her.
 17580|4|en|I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too
 18241|2|en|I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too (2026)
-19980|2|en|I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season
+19980|4|en|I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season
 18770|2|en|I Have a Crush at Work
 10594|2|en|I Have Been Treated Nicely
 10387|2|en|I just can`t stand not getting between them! ~I made a wish to the stars and they got this big!~
@@ -34741,7 +34743,7 @@
 18460|4|es|Make a Girl, Un Amor Artificial
 18317|1|x-jat|Make Heroine ga Oosugiru!
 19275|1|x-jat|Make Heroine ga Oosugiru! 2
-20582|2|en|Make It an Eternity
+20582|4|en|Make It an Eternity
 16378|1|x-jat|Make My Day
 16378|4|ja|Make My Day
 16378|4|en|Make My Day
@@ -35184,6 +35186,7 @@
 8452|2|en|Marin and Yamato: Mysterious Sunday
 8452|1|x-jat|Marin to Yamato: Fushigi na Nichiyoubi
 4006|2|en|Marina the Manga Artist Goes to Camelot
+2220|4|fr|Marina, la Petite Sirène
 995|4|en|Marine A Go-Go
 3576|4|fr|Marine Boy
 5481|4|en|Marine Boy
@@ -52572,7 +52575,7 @@
 18677|1|x-jat|Spy x Family (2025)
 18677|4|en|Spy x Family (2025)
 20535|1|x-jat|Spy x Family (2027)
-20535|2|en|Spy x Family (2027)
+20535|4|en|Spy x Family (2027)
 17784|2|x-jat|Spy x Family 2nd Season
 17785|4|en|Spy x Family Code: White
 17785|4|pl|Spy x Family Code: White
@@ -54134,6 +54137,7 @@
 8389|2|x-jat|Tako-chan
 19038|4|en|Takopi`s Original Sin
 19038|1|x-jat|Takopii no Genzai
+20594|1|x-jat|Takopii no Genzai:  Arigatou, Mata Ashita
 3578|2|x-jat|Takoyaki Mant-Man
 3578|1|x-jat|Takoyaki Mantman
 3578|2|x-jat|Takoyaki Mantoman
@@ -54846,7 +54850,7 @@
 10457|4|pt|Tenkai Knights
 10457|4|en|Tenkai Knights
 19286|1|x-jat|Tenkaichi: Nihon Saikyou Bugeisha Ketteisen
-19286|2|en|Tenkaichi: The Greatest Warrior Under the Rising Sun
+19286|4|en|Tenkaichi: The Greatest Warrior Under the Rising Sun
 15648|4|x-jat|Tenkan Shifuku
 16785|3|x-jat|tenken
 17789|3|x-jat|tenken s2
@@ -59607,8 +59611,8 @@
 17586|4|en|Undead Unluck
 17586|4|fr|Undead Unluck
 18789|2|en|Undead Unluck (2025)
-19793|1|x-jat|Undead Unluck 2
-19793|2|en|Undead Unluck 2
+19793|1|x-jat|Undead Unluck (2028)
+19793|2|en|Undead Unluck (2028)
 18789|1|x-jat|Undead Unluck: Winter Hen
 11233|4|en|Undefeated Bahamut Chronicle
 11233|4|de|Undefeated Bahamut Chronicle
@@ -76604,7 +76608,7 @@
 2648|2|ja|アンティーク・ハート
 3085|4|ja|アンデス少年 ペペロの冒険
 17586|4|ja|アンデッドアンラック
-19793|4|ja|アンデッドアンラック 2
+19793|4|ja|アンデッドアンラック (2028)
 18789|4|ja|アンデッドアンラック Winter編
 17924|4|ja|アンデッドガール・マーダーファルス
 2208|4|ja|アンデルセン物語
@@ -80118,6 +80122,7 @@
 13376|4|ja|たくのみ.
 11664|2|ja|タクミの下町合戦
 19038|4|ja|タコピーの原罪
+20594|4|ja|タコピーの原罪 -ありがとう, また明日-
 3578|4|ja|たこやきマントマン
 14343|4|ja|たすけあいの歴史 -生命保険のはじまり-
 12779|2|ja|ただいま
