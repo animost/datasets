@@ -1,4 +1,4 @@
-# created: Mon Dec  7 03:00:02 2026
+# created: Tue Dec  8 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -15428,6 +15428,7 @@
 15258|4|es-419|El Señor Lobo Quiere Ser Comido
 15085|4|es|El sol naciente
 1359|4|es|El sordido tren de medianoche
+1934|4|es-419|El Super Lasser
 3081|4|es|El Super Libro
 1981|4|es|El taxi del sexo
 14534|4|es-CA|El temps amb tu
@@ -32401,6 +32402,7 @@
 5629|4|en|Linebarrels of Iron
 19346|2|en|Ling Cage 2
 19346|2|en|Ling Cage Season 2
+20595|2|en|Ling Cage: No Regrets
 16850|1|x-zht|Ling Cao Xiao Zhanshi
 14646|1|x-zht|Ling Feng Zhe
 14639|1|x-zht|Ling Jian Zun
@@ -32413,6 +32415,7 @@
 15632|1|x-zht|Ling Long: Incarnation Shang Ban Ji
 15674|1|x-zht|Ling Long: Incarnation Xia Ban Ji
 16313|1|x-zht|Ling Long: Incarnation Zhong Zhang
+20595|1|x-zht|Ling Long: Luozi Wu Hui
 12656|1|x-zht|Ling Qi
 13503|2|x-zht|Ling Qi 2
 13503|1|x-zht|Ling Qi: Huangquan Zhi Qi
@@ -74019,6 +74022,7 @@
 4867|2|ko|성소녀완구 아리스 돌
 1399|2|ko|성소녀전대 레이커즈 EX
 1278|2|ko|성수전 트윈돌즈
+20333|2|ko|성실한 너에게 빠지는 육체
 18608|2|ko|성욕 불끈불끈
 899|2|ko|성전사 단바인
 4213|2|ko|성조노예
@@ -75051,6 +75055,7 @@
 370|4|ko|이웃집 야마다 군
 303|4|ko|이웃집 토토로
 13966|4|ko|이웃집 흡혈귀
+20409|2|ko|이웃집의 산제물
 15245|2|ko|이웃집의 아네트씨
 14053|4|ko|이윽고 네가 된다
 14969|4|ko|이종족 리뷰어스
@@ -75638,6 +75643,7 @@
 883|2|ko|타락
 1211|2|ko|타락 ~여교사 파괴~
 12990|2|ko|타락영양
+20321|2|ko|타락하는 알바 아내
 9525|4|ko|타마코 마켓
 9988|2|ko|타유타유
 8101|4|ko|타이거 앤 버니
@@ -80267,6 +80273,7 @@
 15515|4|ja|チェブラーシカ -ともだち, みつけた-
 6969|4|ja|チェブラーシカ あれれ?
 11371|4|ja|ちえりとチェリー
+18114|3|ja|チェリまほ
 10971|3|ja|チェンクロ
 949|5|ja|チェンジ!! ゲッターロボ せかいさいごのひ
 949|2|ja|チェンジ!! 真ゲッターロボ 世界最後の日
@@ -95355,6 +95362,7 @@
 1132|4|zh-Hans|灵猫
 19346|4|zh-Hans|灵笼 第二季
 15632|4|zh-Hans|灵笼: INCARNATION 上半季
+20595|4|zh-Hans|灵笼: 落子无悔
 15674|4|zh-Hans|灵笼:INCARNATION 下半季
 16329|4|zh-Hans|灵笼:INCARNATION 特别篇
 16313|4|zh-Hans|灵笼:INCARNATION 终章
