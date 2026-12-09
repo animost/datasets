@@ -1,4 +1,4 @@
-# created: Tue Dec  8 03:00:01 2026
+# created: Wed Dec  9 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -5172,6 +5172,7 @@
 12402|2|x-jat|Bang Dream!: Star Beat! Hoshi no Kodou
 11841|2|x-jat|Bang Dream!: Yes! Bang Dream!
 14077|2|zh-Hant|BanG Dream！Girls Band Party!☆PICO
+19566|4|zh-Hant|BanG Dream！YUME∞MITA
 12570|4|en|Bangable Girl
 16015|1|x-jat|Bangs
 15853|2|pt|Banido da Festa do Herói, Decidi Viver uma Vida Tranquila no Campo
@@ -9688,6 +9689,7 @@
 4579|4|en|Cleopatra: Queen of Sex
 18730|4|en|Clevatess
 19581|4|en|Clevatess II
+19581|4|zh-Hant|Clevatess Ⅱ－魔獸之王與虛假的勇者傳承－
 19581|1|x-jat|Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou
 19581|2|en|Clevatess S2
 19581|2|en|Clevatess Season 2
@@ -17522,8 +17524,8 @@
 2738|4|de|Frau Pfeffertopf
 12374|4|fr|Freaky Girls
 10415|3|x-jat|Free ES
-18626|4|ja|Free Fire Daybreak
-18626|1|x-jat|Free Fire Daybreak
+18626|4|ja|Free Fire: Daybreak
+18626|1|x-jat|Free Fire: Daybreak
 13621|2|en|Free Friends 2
 10718|2|en|Free Friends the Animation: The Uniform-Clad Fallen Angel`s Extracurricular Lessons
 3077|2|en|Free Kick Toward Tomorrow
@@ -18209,8 +18211,8 @@
 18686|1|x-jat|Gachiakuta
 18686|4|en|Gachiakuta
 18686|4|de|Gachiakuta
-19779|1|x-jat|Gachiakuta 2
-19779|4|en|Gachiakuta 2
+19779|1|x-jat|Gachiakuta (2027)
+19779|4|en|Gachiakuta (2027)
 692|1|x-jat|Gad Guard
 692|4|fr|Gad Guard
 692|4|en|Gad Guard
@@ -20581,6 +20583,7 @@
 18892|1|x-jat|Grand Blue Season 2
 19600|1|x-jat|Grand Blue Season 3
 20408|1|x-jat|Grand Blue Season 4
+19600|4|zh-Hant|GRAND BLUE 碧藍之海 3
 15483|4|en|Grand Blues!
 14975|2|fr|Grand frère, reste jusqu’au petit matin !
 1681|4|hu|Grand Prix
@@ -20815,6 +20818,7 @@
 444|2|en|Ground Defence Mao-chan
 444|2|en|Ground Defense Force! Mao-chan
 19473|2|x-jat|Grow Up Show - Himawari no Circus-dan
+19473|4|zh-Hant|Grow Up Show ～向日葵馬戲團～
 19473|1|x-jat|Grow Up Show: Himawari no Circus-dan
 19473|4|en|Grow Up Show: Sunflower Circus
 15844|2|en|Growing Up
@@ -33665,6 +33669,7 @@
 18247|3|ja|Lv2チート
 19534|1|x-jat|Lv999 no Murabito
 19534|4|ja|LV999の村人
+19534|4|zh-Hant|LV999的村民
 7009|3|x-jat|LvB
 7009|3|x-jat|LvsB
 9250|3|x-jat|LWA
@@ -37484,8 +37489,8 @@
 7|3|x-jat|mononoke (1997)
 11478|1|x-jat|Mononoke Dance
 7|2|en|Mononoke Princess
+17466|4|en|Mononoke The Movie
 17466|4|fi|Mononoke The Movie: The Phantom in the Rain
-17466|4|en|Mononoke The Movie: The Phantom in the Rain
 17466|4|my|Mononoke The Movie: The Phantom in the Rain
 17466|4|no|Mononoke The Movie: The Phantom in the Rain
 17466|4|da|Mononoke The Movie: The Phantom in the Rain
@@ -46275,6 +46280,7 @@
 20547|2|en|Re:Zero - Starting Life in Another World 5th Season
 17947|2|en|Re:Zero - Starting Life in Another World Season 3
 19242|2|en|Re:Zero - Starting Life in Another World Season 4
+13430|4|pl|Re:Zero - Życie w innym świecie od zera
 14792|4|de|Re:ZERO -Starting Life in Another World- 2
 15593|4|de|Re:ZERO -Starting Life in Another World- 2 Cour 2
 17947|4|de|Re:ZERO -Starting Life in Another World- 3
@@ -49303,6 +49309,7 @@
 9809|3|x-jat|Seki
 10386|2|en|Seki ova
 8945|1|x-jat|Sekiei Ayakashi Mangatan
+20596|1|x-jat|Sekigan, Sekiwan, Sekkyaku no Majutsushi
 8685|1|x-jat|Sekiranun Graffiti
 5786|1|x-jat|Sekirei
 5786|4|de|Sekirei
@@ -52085,6 +52092,7 @@
 1806|1|x-jat|Soukyuu no Fafner
 12701|2|en|Soukyuu no Fafner (2019)
 3323|2|x-jat|Soukyuu no Fafner 2
+17084|2|x-jat|Soukyuu no Fafner Dead Aggressor - Behind the Line
 17084|1|x-jat|Soukyuu no Fafner: Behind the Line
 9639|1|x-jat|Soukyuu no Fafner: Exodus
 11176|1|x-jat|Soukyuu no Fafner: Exodus (2015)
@@ -56473,6 +56481,7 @@
 18325|1|x-jat|The One Piece
 18325|4|en|The One Piece
 19360|2|en|The One Within the Villainess
+20596|2|en|The One-Eyed, One-Armed, One-Legged Sorcerer
 20560|2|en|The One. Later On...
 14100|4|en|The Ones Within
 15217|2|en|The Ones Within: Knots of Memories
@@ -57202,6 +57211,7 @@
 9553|4|en|The World God Only Knows: Goddesses
 9825|2|en|The World God Only Knows: Magical Star Kanon 100%
 19849|4|en|The World Is Dancing
+19849|4|zh-Hant|THE WORLD IS DANCING 世界在起舞
 10395|4|en|The World Is Still Beautiful
 10395|4|fr|The World is Still Beautiful
 13787|2|en|The World of Fantasy
@@ -72876,6 +72886,7 @@
 8729|4|ko|남자고교생의 일상
 12730|2|ko|남자의 코 ♂ 배달
 17865|2|ko|납작가슴 수호기사 엘피나 타락
+20340|2|ko|낯가림 심한 미망인 설녀와 저주의 반지
 9787|4|ko|내 뇌 속의 선택지가 학원 러브 코미디를 전력으로 방해하고 있다
 10208|2|ko|내 뇌 속의 선택지가 학원 러브 코미디를 전력으로 방해하고 있다 OVA
 9394|2|ko|내 마음의 비밀
@@ -77730,7 +77741,7 @@
 16387|4|ja|かたのあと
 3346|4|ja|ガタピシ
 18686|4|ja|ガチアクタ
-19779|4|ja|ガチアクタ 2
+19779|4|ja|ガチアクタ (2027)
 6916|4|ja|カチカチ山
 6939|4|ja|かちかち山 (1934)
 6864|4|ja|カチカチ山 (1940)
@@ -85303,6 +85314,7 @@
 9008|4|ja|二匹のサンマ
 11088|4|ja|二匹のサンマ (1967)
 10154|4|ja|二匹の猫と元気な家族
+14236|4|zh-Hant|二十世紀電氣目錄
 14236|4|ja|二十世紀電氣目録-ユーレカ・エヴリカ-
 3132|4|ja|二十四の瞳
 5671|4|ja|二十面相の娘
@@ -85599,6 +85611,7 @@
 19764|4|ja|令和のダラさん
 16381|4|ja|令和のデ・ジ・キャラット
 19764|4|zh-Hans|令和妖神斑小姐
+19764|4|zh-Hant|令和妖神斑小姐
 16381|4|zh-Hant|令和的鈴鐺貓娘
 16381|4|zh-Hans|令和的铃铛猫娘
 2379|2|ja|令嬢キャスター ~淫虐の罠~
@@ -89442,6 +89455,7 @@
 16966|4|zh-Hans|女忍者椿的心事
 17005|4|zh-Hans|女性向游戏世界对路人角色很不友好
 17005|4|zh-Hant|女性向遊戲世界對路人角色很不友好
+17796|4|zh-Hant|女性向遊戲世界對路人角色很不友好 第二季
 2790|4|zh-Hans|女战士艾菲拉和吉利欧拉 古德的纹章
 2790|4|ja|女戦士エフェ&ジーラ グーデの紋章
 1983|4|zh-Hans|女教师
@@ -92433,6 +92447,7 @@
 16559|2|zh-Hant|擅長捉弄人的高木同學 第三季
 17909|4|zh-Hant|擅長逃跑的殿下
 18903|4|zh-Hans|擅長逃跑的殿下 第二季
+18903|4|zh-Hant|擅長逃跑的殿下 第二季
 16559|2|zh-Hans|擅长捉弄人的高木同学 第三季
 13270|4|zh-Hans|擅长捉弄的高木同学
 16560|4|zh-Hans|擅长捉弄的高木同学 剧场版
@@ -93424,6 +93439,7 @@
 13589|4|zh-Hant|春原莊的管理員小姐
 19283|4|ja|春夏秋冬代行者 春の舞
 19283|4|zh-Hans|春夏秋冬代行者 春之舞
+19283|4|zh-Hant|春夏秋冬代行者 春之舞
 9029|4|zh-Hans|春天来了
 15884|4|ja|春子の冒険
 12647|4|zh-Hans|春宵苦短,少女前进吧!
@@ -93888,6 +93904,7 @@
 18482|2|zh-Hans|杖与剑的魔剑谭
 18889|4|zh-Hans|杖与剑的魔剑谭 第二季
 18482|4|zh-Hant|杖與劍的魔劍譚
+18889|4|zh-Hant|杖與劍的魔劍譚 Season 2
 7471|4|ja|杜子春
 7471|4|zh-Hant|杜子春
 19094|4|ja|杜子春 (1981)
@@ -95128,6 +95145,7 @@
 15212|2|zh-Hans|渔童
 18203|4|ja|渡くんの××が崩壊寸前
 18749|4|ja|渡り鳥とカタツムリ
+18203|4|zh-Hant|渡同學的××瀕臨崩壞
 18203|4|zh-Hans|渡君的××即将崩坏
 7261|4|zh-Hans|渣和无用改革
 11342|4|ja|温泉幼精ハコネちゃん
@@ -95511,6 +95529,7 @@
 15954|4|zh-Hant|無職轉生～到了異世界就拿出真本事～ (2021)
 17236|4|zh-Hant|無職轉生～到了異世界就拿出真本事～ 第二季
 18104|2|zh-Hant|無職轉生～到了異世界就拿出真本事～ 第二季 第二季度
+18727|4|zh-Hant|無職轉生～到了異世界就拿出真本事～第三季
 15492|4|ja|無能なナナ
 15492|4|zh-Hant|無能力者娜娜
 20146|4|ja|無自覚な幼馴染と興味本位でヤってみたら THE ANIMATION
@@ -96849,6 +96868,7 @@
 17846|4|zh-Hans|破灭的王国
 18781|2|zh-Hans|破烂千金被姐姐的原婚约者溺爱着
 18781|2|zh-Hans|破爛千金被姊姊的原婚約者溺愛著
+18781|4|zh-Hant|破爛千金被姊姊的原婚約者溺愛著
 18483|4|ja|破産富豪
 18483|2|ja|破産富豪 The Richest Man in GAME
 1562|4|ja|破裏拳ポリマー
@@ -98607,6 +98627,7 @@
 16758|4|zh-Hans|落凡尘
 19136|4|zh-Hans|落凡尘 (2024)
 19896|4|ja|落第賢者の学院無双 ~二度目の転生, Sランクチート魔術師冒険録~
+19896|4|zh-Hant|落第賢者的學院無雙～第二次轉生的 S 級開外掛魔術師冒險錄～
 11126|4|ja|落第騎士の英雄譚[キャバルリィ] A TALE OF WORST ONE
 11126|4|zh-Hans|落第骑士英雄谭
 16876|4|zh-Hans|落第魔女 风香与暗之魔女
@@ -99535,6 +99556,7 @@
 17906|4|zh-Hans|超超超超超喜欢你的100个女朋友
 18343|4|zh-Hans|超超超超超喜欢你的100个女朋友 第二季
 17906|4|zh-Hant|超超超超超喜歡你的100個女朋友
+19663|4|zh-Hant|超超超超超喜歡你的100個女朋友 第三季
 18343|4|zh-Hant|超超超超超喜歡你的100個女朋友 第二季
 14510|4|ja|超越世界
 19649|4|ja|超巡! 超条先輩
@@ -100819,6 +100841,7 @@
 608|2|ja|隷奴市場
 2379|4|ja|隷嬢キャスター ~淫虐の罠~
 1606|4|ja|隷従学園
+20596|4|ja|隻眼・隻腕・隻脚の魔術師
 20392|4|zh|难哄
 6733|4|ja|雀のお宿
 15924|3|zh-Hans|雀斑公主
@@ -101388,6 +101411,7 @@
 4925|2|zh-Hans|骷髅人
 13440|4|zh-Hans|骸骨书店员本田君
 16262|4|zh-Hant|骸骨騎士大人異世界冒險中
+19053|4|zh-Hant|骸骨騎士大人異世界冒險中 第二季
 16262|4|ja|骸骨騎士様, 只今異世界へお出掛け中
 19053|4|ja|骸骨騎士様, 只今異世界へお出掛け中II
 19053|3|ja|骸骨騎士様II
