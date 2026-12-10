@@ -1,4 +1,4 @@
-# created: Wed Dec  9 03:00:02 2026
+# created: Thu Dec 10 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -5932,6 +5932,8 @@
 20115|4|en|Beyond Time`s Gaze 2
 20115|2|en|Beyond Time`s Gaze 2nd Season
 20000|4|en|Beyond Twilight
+20597|2|en|Beyraiderz Shogun
+20597|1|x-jat|BeyWarriors: BeyRaiderz
 15032|1|x-jat|BeyWarriors: Cyborg
 14915|1|x-jat|BeyWheelz
 3573|2|lt|Bežiūrint į dylantį mėnulį
@@ -49003,6 +49005,7 @@
 20542|1|x-kot|Secret Jouju: Best Friends
 20540|1|x-kot|Secret Jouju: Byeol-ui Boseog
 20539|1|x-kot|Secret Jouju: Byeorui Yeosin
+20539|4|en|Secret Jouju: Guardians of Star
 20541|1|x-kot|Secret Jouju: Magical Harmony
 11759|1|x-jat|Secret Journey
 11759|4|ja|SECRET JOURNEY
@@ -82768,6 +82771,7 @@
 16316|4|ja|ヘアピンダブル
 14915|4|ja|ベイウィールズ
 15032|4|ja|ベイウォーリアーズ サイボーグ
+20597|4|ja|ベイウォーリアーズ ベイレイダーズ
 8171|2|ja|ベイビー・プリンセス 2Dぱらだいす0[ラブ]
 8171|4|ja|ベイビー・プリンセス 3Dぱらだいす0[ラブ]
 14533|4|ja|ベイビーアイラブユーだぜ
