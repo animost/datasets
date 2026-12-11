@@ -1,4 +1,4 @@
-# created: Thu Dec 10 03:00:01 2026
+# created: Fri Dec 11 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -3090,6 +3090,7 @@
 314|2|pt|Anjo da Vingança
 147|2|pt|Anjo de Combate: Alita
 1536|2|pt-BR|Anjo Explosivo
+20599|2|en|Anjo the Mischievous Gal
 300|4|pt|Anjos em Campo
 618|4|pt-BR|Anjos Guerreiros
 2200|2|en|Anju and Zushiomaru
@@ -24663,6 +24664,7 @@
 15258|4|en|I Want to Be His Prey!
 14752|2|en|I Want to be Squeezed by My Lewd Older Sister
 13285|4|en|I Want to Be Squeezed by My Sister Bitch
+12093|2|en|I Want to Deliver Your Voice
 13363|4|es-419|I Want to Eat Your Pancreas
 13363|4|en|I Want to Eat Your Pancreas
 13363|4|de|I want to eat your pancreas
@@ -35516,6 +35518,7 @@
 1351|4|en|Maya the Bee
 1120|4|de|Maya und der Sexdämon
 4604|2|en|Maybe You
+20600|1|x-jat|Maydare Tensei Monogatari
 16895|1|x-zht|Mayi Gongzhu
 8179|1|x-jat|Mayo Chiki!
 8179|4|en|Mayo Chiki!
@@ -41014,6 +41017,7 @@
 15990|3|en|OG3 OVA
 16678|1|x-jat|Ogaki Matsuri ni Ikou yo!
 5100|1|x-jat|Ogami Matsugorou
+20598|1|x-jat|Ogami Tsumiki to Ki Nichijou.
 1198|1|x-jat|Ogenki Clinic
 1198|4|en|Ogenki Clinic Adventures
 3408|4|pl|Ognistooka Shana
@@ -54226,6 +54230,7 @@
 1374|1|x-jat|Tales of Phantasia The Animation
 19040|1|x-jat|Tales of Puppet
 18949|2|en|Tales of Qin Mu
+20600|2|en|Tales of Reincarnation in Maydare
 1609|4|en|Tales of Seduction
 790|2|en|Tales of Sintillation
 4548|2|x-jat|Tales of Symphonia
@@ -58904,6 +58909,7 @@
 12239|1|x-jat|Tsumamigui 3 The Animation
 17911|4|en|TsumaSho
 6395|1|x-jat|Tsumiki no Ie
+20598|2|en|Tsumiki Ogami`s Not-So-Ordinary Life
 13761|1|x-jat|Tsun M! Gyutto Shibatte Shidoushite The Animation
 13761|2|fr|Tsun M! Resserrons nos liens
 9430|1|x-jat|Tsun Tsun Maid wa Ero Ero Desu
@@ -62541,6 +62547,7 @@
 8807|1|x-jat|Yanase Takashi Marchen Gekijou
 4045|2|en|Yanbo, Ninbo and Tonbo
 4045|1|x-jat|Yanbou Ninbou Tonbou
+20599|1|x-jat|Yancha Gal no Anjou-san
 18856|4|en|Yandere Dark Elf: She Chased Me All the Way from Another World!
 12205|1|x-jat|Yanesenondo
 17026|1|x-jat|Yaneura no Rudger
@@ -83594,6 +83601,7 @@
 2763|5|ja|めいたんていコナン すいへいせんじょうのストラテジー
 16842|5|ja|めいたんていコナン ゼロのティータイム
 10294|2|ja|めいたんていラスカル
+20600|4|ja|メイデーア転生物語
 20284|2|ja|メイデンブラッド
 2501|4|ja|メイド イン ドリーム
 12681|4|ja|メイドインアビス
@@ -83906,6 +83914,7 @@
 11226|4|ja|ヤング ブラック・ジャック
 11226|2|ja|ヤング ブラックジャック
 816|2|ja|ヤングハーロックを追え! コスモウォーリアー零
+20599|4|ja|やんちゃギャルの安城さん
 4045|4|ja|ヤンボウ ニンボウ トンボウ
 8368|4|ja|やんやんマチコ
 17923|4|ja|ユーチューニャー
@@ -90576,6 +90585,7 @@
 17214|4|zh-Hans|尼尔：自动人形 Ver1.1a
 18134|2|zh-Hans|尼尔：自动人形 Ver1.1a 第2部分
 10395|4|zh-Hans|尽管如此世界依然美丽
+20598|4|ja|尾守つみきと奇日常.
 13203|4|zh-Hans|屁屁侦探
 5668|4|ja|居候天国
 5668|4|zh-Hans|居候天国
@@ -95388,6 +95398,7 @@
 15674|4|zh-Hans|灵笼:INCARNATION 下半季
 16329|4|zh-Hans|灵笼:INCARNATION 特别篇
 16313|4|zh-Hans|灵笼:INCARNATION 终章
+20595|2|zh-Hans|灵笼:落子无悔
 19346|2|zh-Hans|灵笼2: INCARNATION
 2017|2|zh-Hans|灵能侦探
 11803|4|zh-Hans|灵能百分百
