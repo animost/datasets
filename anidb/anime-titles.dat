@@ -1,4 +1,4 @@
-# created: Fri Dec 11 03:00:01 2026
+# created: Sat Dec 12 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -1183,6 +1183,7 @@
 18265|2|en|A Record of Mortal`s Journey to Immortality: Speeding in the Sea of Stars
 19003|4|pt-BR|A Regra Secreta da Casa Compartilhada
 19003|4|pt|A Regra Secreta da Casa Compartilhada
+20606|2|en|A Reincarnated Witch Spells Doom
 17944|4|en|A Returner`s Magic Should Be Special
 18345|4|en|A Returner`s Magic Should Be Special (2026)
 18345|2|en|A Returner`s Magic Should be Special Season 2
@@ -4650,7 +4651,7 @@
 13121|2|en|Backkom Bear: Agent 008
 10322|2|x-kot|Backkom Meogeujan Yeohaeng
 18989|2|en|Backstabbed in a Backwater Dungeon: My Trusted Companions Tried to Kill Me, but Thanks to the Gift of an Unlimited Gacha I Got LVL 9999 Friends and Am Out for Revenge on My Former Party Members and the World
-20446|1|x-jat|Backstage at Oushun Academy
+20442|2|en|Backstage at Oushun Academy
 9431|1|x-jat|Backstage Idol Story
 9431|4|ja|BackstageIdolStory
 14698|2|en|Backwasher
@@ -5789,7 +5790,7 @@
 98|2|lt|Berserkas
 18781|4|id|Bertunangan dengan Mantan Tunangan Kakakku
 181|3|x-jat|berubara
-14373|3|en|Beryl and Sapphire
+14373|2|en|Beryl and Sapphire
 18925|2|en|Beryl and Sapphire IV
 18926|2|en|Beryl and Sapphire V
 18923|2|en|Beryl and Sapphire: Demon King Chapter
@@ -6106,11 +6107,13 @@
 6293|4|ja|BIOHAZARD 4D-EXECUTER
 8079|2|ja|biohazard DAMNATION
 6108|2|ja|biohazard DEGENERATION
+20602|4|ja|BIOHAZARD fragments
 6293|1|x-jat|Biohazard: 4D Executer
 8079|1|x-jat|Biohazard: Damnation
 17859|4|ja|BIOHAZARD: DEATH ISLAND
 17859|1|x-jat|Biohazard: Death Island
 6108|1|x-jat|Biohazard: Degeneration
+20602|1|x-jat|Biohazard: Fragments
 15744|1|x-jat|Biohazard: Infinite Darkness
 15744|4|ja|BIOHAZARD: INFINITE DARKNESS
 11709|4|ja|BIOHAZARD: VENDETTA
@@ -6376,6 +6379,8 @@
 578|1|x-jat|Black Magic M-66
 578|2|x-jat|Black Magic M66
 10201|2|en|Black Nest Chronus
+20605|1|x-jat|Black Night Parade
+20605|2|en|Black Night Parade
 1598|2|en|Black Princess: Mansion of the Fetters
 13008|4|en|Black Pupil
 11819|2|en|Black Relic
@@ -22386,6 +22391,7 @@
 9395|3|en|HDNA
 14810|3|en|HDNA (2019)
 15000|3|en|HDNA (2020)
+20603|4|en|He Does a Body Good
 2621|4|en|He Is My Master
 2621|4|fr|He is my master
 2621|4|de|He is my Master
@@ -23413,7 +23419,6 @@
 13106|1|x-jat|Himouto! Umaru-chan R
 13106|4|en|Himouto! Umaru-chan R
 11287|1|x-jat|Himouto! Umaru-chan: Umaru-chan Mou Ikkai!
-19023|1|en|Himouto! Umaru-chanS
 18567|1|x-jat|Hina
 12018|3|x-jat|hina logi
 12018|1|x-jat|Hina Logi: From Luck & Logic
@@ -24188,7 +24193,6 @@
 1173|2|x-unk|https://en.wikipedia.org/wiki/Bakus%C5%8D_Ky%C5%8Ddai_Let`s_&_Go!!
 16357|2|x-unk|https://www.imdb.com/title/tt17079046/
 5133|2|x-unk|https://www.imdb.com/title/tt1804031/?ref_=fn_t_1
-14373|2|x-unk|https://www.imdb.com/title/tt35634364/?ref_=fn_t_1
 16357|2|x-unk|https://www.themoviedb.org/movie/1507294
 3296|3|en|HU
 18905|1|x-zht|Hu He Yao Shi Lu
@@ -28031,6 +28035,7 @@
 12665|2|tr|Kara Yonca
 6263|3|x-jat|karaage
 16087|1|x-jat|Karada de Kaiketsu: Hyakkiya Tantei Jimusho - Hyakkiya Hikari no Youkai Jikenbo
+20603|1|x-jat|Karada ni Ii Otoko
 13145|1|x-jat|Karada Sagashi
 221|2|x-jat|Karafuru
 13270|1|x-jat|Karakai Jouzu no Takagi-san
@@ -28429,7 +28434,6 @@
 11216|4|ro|KENGAN ASHURA
 15110|1|x-jat|Kengan Ashura (2019)
 17274|1|x-jat|Kengan Ashura (2023)
-18762|1|x-jat|Kengan Ashura (2024)
 17274|2|x-unk|Kengan Ashura Season 2
 17274|2|x-jat|Kengan Ashura Season 2 Part 1
 17274|2|x-unk|Kengan Ashura Season 2 Part 2
@@ -31987,7 +31991,6 @@
 4193|4|sv|Legender Från Övärlden
 19570|1|en|Legends of Dawn: The Sacred Stone
 5802|4|en|Legends of the Dark King: A Fist of the North Star Story
-19495|1|en|Legends of the Three Realms
 1750|3|x-jat|Legendz
 1750|4|zh-Hans|LEGENDZ 苏生龙王传说
 1750|2|en|Legendz: Tale of the Dragon Kings
@@ -38726,9 +38729,9 @@
 11163|3|x-jat|nagatoyuki ova
 10815|3|x-jat|nagatoyukichan
 11163|3|x-jat|nagatoyukichan ova
-20094|1|x-jat|Nageki no aisukyandii
 18498|1|x-jat|Nageki no Bourei wa Intai Shitai
 19075|1|x-jat|Nageki no Bourei wa Intai Shitai (2025)
+20094|1|x-jat|Nageki no Ice Candy
 158|1|x-jat|Nageki no Kenkou Yuuryouji
 9387|1|x-jat|Nagi no Asukara
 9387|4|fr|Nagi no Asukara
@@ -42382,7 +42385,6 @@
 17560|1|x-jat|Ousama Ranking: Yuuki no Takarabako
 14270|1|x-jat|Ousama to Nightingale
 12485|1|x-jat|Oushitsu Kyoushi Heine
-20446|4|ja|Oushun Jogakuin no Danyuu
 20442|1|x-jat|Oushun Jogakuin no Danyuu
 8273|1|x-jat|Out of Sight
 8273|4|ja|Out of Sight
@@ -45966,8 +45968,10 @@
 12358|1|x-zht|Rakshasa Street
 15940|2|en|Rakshasa Street 2
 18139|2|en|Rakshasa Street 3
-19009|2|en|Rakshasa Street 4
+19009|4|en|Rakshasa Street 4
 19009|2|en|Rakshasa Street 4th Season
+20604|4|en|Rakshasa Street 5
+20604|2|en|Rakshasa Street 5th Season
 16372|2|en|Rakshasa Street II
 19009|2|en|Rakshasa Street Ⅳ
 19896|1|x-jat|Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku
@@ -52983,6 +52987,7 @@
 336|4|de|Stimme des Herzens - Whisper of the Heart
 104|2|de|Stimmen eines fernen Sterns
 16902|1|x-jat|Stinky Winky
+16662|4|en|Stitch & Ai
 9184|2|en|Stitch and the Planet of Sand
 9184|1|x-jat|Stitch to Suna no Wakusei
 9184|4|de|Stitch und der Sandplanet
@@ -53265,6 +53270,7 @@
 2300|2|it|Sui monti con Annette
 14864|1|x-zht|Sui Tang Ying Xiong Zhuan
 18098|4|en|Suicide Squad Isekai
+20601|1|x-jat|Suieibu Kanojo ha Kashidashicyuu.
 2145|1|x-jat|Suika
 2402|4|en|Suikoden Demon Century
 2402|4|fr|Suikoden Demon Century
@@ -54941,6 +54947,7 @@
 19070|1|x-jat|Tensei Kizoku, Kantei Skill de Nariagaru Dai 3 Ki
 18707|2|x-jat|Tensei Kizoku, Kantei Skill de Nariagaru Season 2
 18026|2|x-jat|Tensei Kizoku, Kantei Skill de Nariagaru: Jakushou Ryouchi wo Uketsuida node, Yuushuu na Jinzai wo Fuyashiteitara, Saikyou Ryouchi ni Natteta
+20606|1|x-jat|Tensei Majo wa Horobi o Tsugeru
 17569|1|x-jat|Tensei Oujo to Tensai Reijou no Mahou Kakumei
 19201|1|x-jat|Tensei Shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu
 17702|2|x-jat|Tensei Shitara Dai Nana Ōji Datta no de, Kimama ni Majutsu o Kiwamemasu
@@ -64121,13 +64128,17 @@
 12358|2|x-zht|Zhen Hun Jie
 19009|1|x-zht|Zhen Hun Jie 4
 19009|2|x-zht|Zhen Hun Jie 4th Season
+20604|2|x-zht|Zhen Hun Jie 5
+20604|2|x-zht|Zhen Hun Jie 5th Season
 18139|1|x-zht|Zhen Hun Jie Di San Ji
 19009|2|x-zht|Zhen Hun Jie Di Si Ji
+20604|1|x-zht|Zhen Hun Jie Di Wu Ji
 12358|2|x-zht|Zhen Hun Jie Di Yi Ji
 15940|1|x-zht|Zhen Hun Jie: Bei Luo Shi Men Pian
 16372|1|x-zht|Zhen Hun Jie: Bei Luo Shi Men Pian 2021
 15819|1|x-jat|Zhen Hun Jie: Bei Luo Shi Men Pian Shang
 15820|1|x-jat|Zhen Hun Jie: Bei Luo Shi Men Pian Xia
+20604|2|x-zht|Zhen Hun Jie: Wangguo Fenzheng Pian
 18340|1|x-zht|Zhen Wu Dianfeng
 18341|2|x-zht|Zhen Wu Dianfeng 2nd Season
 18342|2|x-zht|Zhen Wu Dianfeng 3rd Season
@@ -78634,7 +78645,6 @@
 12748|4|ja|ケンカのあとは
 11216|4|ja|ケンガンアシュラ
 17274|4|ja|ケンガンアシュラ (2023)
-18762|4|ja|ケンガンアシュラ (20243)
 15110|4|ja|ケンガンアシュラ パート2
 10170|4|ja|げんきげんきノンタン
 10171|4|ja|げんきげんきノンタン (2004)
@@ -82565,6 +82575,7 @@
 2672|2|ja|ブラックジャック スペシャル ~命をめぐる4つの奇跡~
 20009|4|ja|ブラックチャンネル
 19203|2|ja|ブラックトーチ
+20605|4|ja|ブラックナイトパレード
 13924|2|ja|ブラックフォックス
 1202|2|ja|ブラックホールへの道~異星人クルス&シスイ~
 578|4|ja|ブラックマジックM(マリオ)-66
@@ -94762,6 +94773,7 @@
 14988|4|zh-Hans|水果篮子 第二季
 14490|4|zh-Hans|水果篮子(2019)
 5154|4|ja|水棲 [すいせい]
+20601|4|ja|水泳部カノジョは貸出中。
 8|4|zh-Hans|水瓶新世纪
 6189|4|ja|水着彼女~THE ANIMATION~
 572|4|zh|水色时代
@@ -99688,6 +99700,7 @@
 19070|4|ja|転生貴族, 鑑定スキルで成り上がる 第3期
 17552|4|ja|転生貴族の異世界冒険録 ~自重を知らない神々の使徒~
 16030|4|ja|転生賢者の異世界ライフ~第二の職業を得て, 世界最強になりました~
+20606|4|ja|転生魔女は滅びを告げる
 4435|4|ja|軽井沢シンドローム
 12007|4|zh-Hant|輕拍翻轉小魔女
 9053|4|ja|輝け!友情のVサイン
@@ -100571,9 +100584,11 @@
 16372|4|zh-Hans|镇魂街 北落师门篇 2021
 15819|4|ja|镇魂街 北落师门篇 上
 15820|4|ja|镇魂街 北落师门篇 下
+20604|2|zh-Hans|镇魂街 王国纷争篇
 12358|2|zh-Hans|镇魂街 第一季
 18139|4|zh-Hans|镇魂街 第三季
 16372|2|zh-Hans|镇魂街 第二季 (2021)
+20604|4|zh-Hans|镇魂街 第五季
 19009|4|zh-Hans|镇魂街 第四季
 15940|2|zh-Hans|镇魂街第二季
 16355|4|zh-Hans|镖人
