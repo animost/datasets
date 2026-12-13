@@ -1,4 +1,4 @@
-# created: Sat Dec 12 03:00:02 2026
+# created: Sun Dec 13 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -5443,7 +5443,6 @@
 4251|2|en|Battle-Maiden Valkyrie True Chapter
 14309|4|en|BattleClaw
 10085|2|en|Battlefield Baseball
-17215|1|en|Battlefield of the Crazy Empresses (2020)
 2210|4|lt|Batuotas katinas
 2225|4|lt|Batuoto katino kelionė aplink Pasaulį
 2211|4|lt|Batuoto katino nuotykiai
@@ -10053,7 +10052,6 @@
 4252|4|en|Consenting Adultery
 335|2|pt|Consigo Ouvir o Oceano
 335|2|pt-BR|Consigo Ouvir o Oceano
-17216|1|en|Conspiracy of Love (2019)
 12892|4|ko|Contact
 12892|1|x-kot|Contact
 1868|4|ro|Contele de Monte Cristo
@@ -16816,7 +16814,6 @@
 6817|1|x-jat|Fault!!
 9549|2|x-jat|Fault!! S
 9549|1|x-jat|Fault!! Service: Aratanaru Rival
-17217|1|en|Favour (2020)
 34|3|x-jat|FB
 16410|3|x-jat|fb movie
 14490|3|x-jat|fb s1
@@ -16833,7 +16830,6 @@
 6162|4|en|Feast of the Fallen Angels
 13375|6|en|Feather
 10660|1|x-jat|Fechikano!
-17218|1|en|Feel the Fairies (2020)
 11939|2|en|Feeling from Mountain and Water
 20316|1|x-zht|Fei Ba! Lanqiu
 16607|1|x-zht|Fei Ren Zai
@@ -18056,6 +18052,7 @@
 20407|1|x-jat|Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den (2027)
 10404|1|x-jat|Futsuu no Joshikousei ga [Locodol] Yattemita.
 11286|1|x-jat|Futsuu no Joshikousei ga [Locodol] Yattemita. (2015)
+20607|1|x-jat|Futsuu no Keion Bu
 12899|4|en|Future Avengers
 13744|4|x-unk|Future Avengers 2nd Season
 13744|2|en|Future Avengers Inhumans
@@ -19824,6 +19821,7 @@
 7037|4|en|Girl in the Shell
 3072|2|en|Girl in the Wind: Blonde Jeanie
 3072|2|en|Girl in the Wind: Jeanie with the Light Brown Hair
+20607|4|en|Girl Meets Rock!
 659|4|en|Girl Next Door
 7037|2|en|Girl of the Shell
 15416|2|en|Girl School.: St. Girls Square Academy
@@ -19972,8 +19970,6 @@
 466|3|x-jat|gkm
 4036|2|en|Glacier Warrior Gaislugger
 13431|1|x-jat|Glamorous Heroes
-16464|4|ja|Glass
-16464|1|en|Glass
 4888|1|x-jat|Glass Eye
 4888|4|en|Glass Eye
 4265|4|en|Glass Fleet
@@ -22489,9 +22485,9 @@
 19769|1|x-jat|Hebi to Kumo
 2241|2|en|Hedgehog Harry
 13428|2|x-zht|Hei Bai Wu Shuang
-16721|1|x-zht|Hei Mao Jing Zhan Zhi Fei Cui Zhi Xing
 12692|1|x-zht|Hei Mao Jing Zhang
 17607|1|x-zht|Hei Mao Jing Zhang (2010)
+16721|1|x-zht|Hei Mao Jing Zhang: Zhi Fei Cui Zhi Xing
 16620|1|x-zht|Hei Men
 13008|2|x-zht|Hei Tong
 14306|4|ro|Hei, Urechile Ți Se Văd!
@@ -34359,13 +34355,13 @@
 2605|1|x-jat|Mahou Sensei Negima!
 4812|2|en|Mahou Sensei Negima! - Summer OVA
 8274|1|x-jat|Mahou Sensei Negima! Anime Final Gekijouban
+17269|1|x-jat|Mahou Sensei Negima! Introduction Film
 6489|1|x-jat|Mahou Sensei Negima! Mou Hitotsu no Sekai
 4812|2|x-jat|Mahou Sensei Negima! Natsu Ban
 4510|2|x-jat|Mahou Sensei Negima! OVA Haru
 5868|1|x-jat|Mahou Sensei Negima! Shiroki Tsubasa Ala Alba
 4510|2|en|Mahou Sensei Negima! Spring OVA
 4812|2|en|Mahou Sensei Negima! Summer OVA
-17269|1|x-jat|Mahou Sensei Negima!: Introduction Film
 607|1|x-jat|Mahou Senshi Louie
 607|2|x-jat|Mahou Senshi Riui
 2258|1|x-jat|Mahou Senshi Sweet Knights: Heroine Ryoujoku Shirei
@@ -39596,8 +39592,6 @@
 12819|4|en|New Game!!
 12819|4|zh-Hans|NEW GAME!!
 1838|4|en|New Getter Robo
-16465|1|en|New Glass
-16465|4|ja|New Glass
 16309|4|en|New Gods: Nezha Reborn
 17136|2|en|New Gods: Yang Jian
 1751|2|en|New Grimm Masterpiece Playhouse
@@ -40506,7 +40500,7 @@
 9457|1|x-jat|Nozoki Ana
 15114|1|x-jat|Nozoki Kanojo
 17320|1|x-jat|Nozomanu Fushi no Boukensha
-19052|1|x-jat|Nozomanu Fushi no Boukensha 2
+19052|1|x-jat|Nozomanu Fushi no Boukensha II
 3155|2|en|Nozomi in the Sun
 2704|1|x-jat|Nozomi Witches
 10672|2|x-jat|Nozomi x Kimio
@@ -49065,6 +49059,7 @@
 252|3|x-jat|Seed
 2186|3|x-jat|SEED2
 18016|2|en|Seeding With My Daddy Uncle
+20400|4|en|Seeing Double
 7008|2|ro|Şefa clasei e servitoare.
 15331|5|ja|Sefure Gakuen
 18569|2|x-jat|Sefure no Senpai
@@ -57122,7 +57117,7 @@
 11844|2|en|The Unresurrected Phoenix
 18071|2|en|The Unrivaled Tang Sect
 17320|4|en|The Unwanted Undead Adventurer
-19052|2|en|The Unwanted Undead Adventurer 2
+19052|2|en|The Unwanted Undead Adventurer II
 1691|4|ja|THE UROTSUKI
 1691|1|x-jat|The Urotsuki
 14803|2|en|The Vampire
@@ -61600,7 +61595,6 @@
 10187|1|x-zht|Wo Wei Ge Kuang
 15771|2|x-zht|Wo Wei Ge Kuang 2
 15771|1|x-zht|Wo Wei Ge Kuang: Xuanlu Chongqi
-20482|1|x-zht|Wo Yeye
 19626|1|x-zht|Wo Zai Tianting Shou Feipin
 18142|1|x-zht|Wo Zai Xianjie Zheng Jifen
 16688|1|x-zht|Wo Zhen Di Meiyong Mie?
@@ -82486,6 +82480,7 @@
 10135|4|ja|ぷちます!! プチプチ・アイドルマスター
 12228|4|ja|ぷちます!! プチプチ・アイドルマスター: ふゆ→こたつ←はる
 19530|4|ja|ブチ切れ令嬢は報復を誓いました. ~魔導書の力で祖国を叩き潰します~
+20607|4|ja|ふつうの軽音部
 19424|4|ja|プックラポッタと森の時間
 8755|4|ja|プッシーキャット
 3202|4|ja|プッシュ
@@ -90162,7 +90157,6 @@
 15792|2|ja|実娘の代わりに好きなだけ
 1997|4|ja|実習生
 12739|4|ja|実験品家族 -クリーチャーズ・ファミリー・デイズ-
-17217|4|zh|宠宠欲动 第1季
 230|2|zh-Hans|宠物小精灵
 8296|4|zh-Hans|宠物生活
 15580|4|zh|宠物联盟
@@ -91980,7 +91974,6 @@
 16630|4|zh-Hans|我气哭了百万修炼者
 19991|4|zh-Hans|我气哭了百万修炼者 第二季
 3389|2|zh-Hans|我永远的圣诞老人
-20482|4|zh-Hans|我爷爷
 17495|4|zh-Hans|我独自升级
 18576|4|zh-Hans|我独自升级 第二季 -起于暗影-
 17495|4|zh-Hant|我獨自升級
@@ -92157,7 +92150,6 @@
 13536|4|zh-Hans|战栗杀机
 5934|2|zh-Hans|战栗的乐谱
 16777|4|zh-Hans|战疫英雄
-17215|4|zh|战神狂妃：凤倾天下
 19148|4|zh-Hans|战神联盟
 15413|4|zh-Hans|战翼的希格德莉法
 17703|4|zh-Hans|战队大失格
@@ -93710,7 +93702,7 @@
 16948|4|zh-Hant|朋友遊戲
 20474|4|zh-Hans|朔风—破阵子
 17320|4|ja|望まぬ不死の冒険者
-19052|4|ja|望まぬ不死の冒険者 2
+19052|4|ja|望まぬ不死の冒険者II
 15769|4|ja|望古神话之天选者
 8416|2|ja|朝からずっしり ミルクポット
 8416|4|ja|朝からずっしり・ミルクポット
@@ -93720,7 +93712,6 @@
 8873|4|ja|朝まで授業 Chu!
 19228|4|ja|朝まで汁だく母娘丼!!
 19228|2|ja|朝まで汁だく母娘丼！！
-17218|4|zh|朝堂有妖气
 13262|4|zh-Hans|朝花夕誓——于离别之朝束起约定之花
 124|4|zh-Hans|朝雾的巫女
 124|4|ja|朝霧の巫女
@@ -97945,6 +97936,7 @@
 19721|4|zh-Hans|罗小黑战记2
 169|2|zh-Hans|罗德岛战记ova
 137|2|zh-Hans|罗德岛战记TV 英雄骑士传
+20400|4|zh-Hans|罗温的男人
 6751|2|zh-Hans|罪与罚与赎的少女
 12337|4|zh-Hans|罪人与龙共舞
 1026|2|ja|罪恶 VICIOUS -ウィシャス-
@@ -99253,7 +99245,6 @@
 9353|4|zh-Hans|谁来拯救草食系男子
 12694|4|zh-Hans|调教咖啡厅
 4681|2|zh-Hans|调酒师
-17216|4|zh|谋爱上瘾
 16182|4|zh-Hans|谎言游戏
 17349|4|zh-Hans|谎颜
 8853|4|zh-Hans|谜样女友X
