@@ -1,4 +1,4 @@
-# created: Sun Dec 13 03:00:01 2026
+# created: Mon Dec 14 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -12514,6 +12514,7 @@
 10860|4|zh-Hans|Di Gi Charat 夏季特别篇 2000
 769|4|zh-Hans|Di Gi Charat 星之旅
 4797|4|en|Di Gi Charat: Winter Garden
+20257|2|x-zht|Di Ling Ai 2nd Season
 19488|2|x-zht|Di Ling Ai Zhi Mo Shui Linglong
 19488|1|x-zht|Di Ling Ai: Mo Shui Linglong
 20257|1|x-zht|Di Ling Ai: Shui Xin Chan
@@ -12664,6 +12665,7 @@
 4194|2|de|Die Supermöpse
 17870|4|de|Die Tagebücher der Apothekerin
 18562|4|de|Die Tagebücher der Apothekerin Staffel 2
+19670|4|de|Die Tagebücher der Apothekerin: Der Schatz einer verstorbenen Dame
 505|4|de|Die tollen Fußball-Stars
 505|2|de|Die tollen Fußballstars
 3289|2|de|Die Tragödie der Belladonna
@@ -13028,6 +13030,7 @@
 862|2|en|Divine Love
 19488|2|en|Divine Love - Deep Blue
 20257|2|en|Divine Love 2
+20257|2|en|Divine Love 2nd Season
 19488|4|en|Divine Love: Deep Blue
 20257|2|en|Divine Love: Entwined Water Hearts
 20257|2|en|Divine Love: Water Heart Entwine
@@ -16200,6 +16203,7 @@
 1707|3|x-jat|Exkaizer
 9086|2|en|Exogenesis: Symphony Part 3 (Redemption)
 2450|4|es|Exorcismo carnal
+20609|1|x-jat|Exorcist no Kiyoshi-kun
 828|4|fr|Exorciste S.A. - Yugen Kaisha
 8148|4|ro|Exorcistul albastru
 9088|4|de|Expelled from Paradise
@@ -25180,6 +25184,7 @@
 17783|4|it|Il Mistero di Ron Kamonohashi
 17870|4|it|Il Monologo della Speziale
 18562|4|it|Il Monologo della Speziale Season 2
+19670|4|it|Il monologo della Speziale: Il tesoro della dama scomparsa
 17480|4|it|Il movimento della Terra
 2314|4|it|Il paese del c`era una volta
 1476|4|it|Il paradiso delle dee
@@ -32067,6 +32072,7 @@
 14791|4|fr|Les Brigades Immunitaires !!
 15502|4|fr|Les Brigades Immunitaires Black
 17870|4|fr|Les carnets de l`apothicaire
+19670|4|fr|Les Carnets de l`apothicaire : Le Trésor de la dame disparue
 18562|4|fr|Les Carnets de l`apothicaire (2025)
 3511|4|fr|Les chevaliers de l`outre-monde
 2546|4|fr|Les chevaliers du temps
@@ -32814,6 +32820,8 @@
 17870|4|es-419|Los diarios de la boticaria
 18562|4|es|Los diarios de la boticaria Temporada 2
 19444|4|es|Los diarios de la boticaria Temporada 3
+19670|4|es-419|Los diarios de la boticaria: El tesoro de la dama fallecida
+19670|4|es|Los diarios de la boticaria: El tesoro de la difunta dama
 26|4|es-419|Los Doce Reinos
 5310|4|es-419|Los Exploradores del Cielo
 2382|4|es|Los gatos samurái
@@ -55317,6 +55325,7 @@
 18562|2|en|The Apothecary Diaries S2
 18562|2|en|The Apothecary Diaries Season 2
 19670|2|en|The Apothecary Diaries the Movie: The Deceased Empress` Treasure
+19670|4|en|The Apothecary Diaries: The Late Lady`s Treasure
 16809|4|en|The Apple and the Girl
 15987|4|en|The Aquatope on White Sand
 785|2|en|The Arabian Nights: Adventures of Sinbad
@@ -59402,6 +59411,7 @@
 1016|4|pt|Ulisses 31
 710|3|x-jat|ulmani
 11028|4|nl|Ultieme Otaku Docent
+20609|4|en|Ultimate Exorcist Kiyoshi
 2602|2|x-jat|Ultimate Girls
 1930|4|es|Ultimate Muscle
 2130|4|en|Ultimate Muscle - The Kinnikuman Legacy
@@ -63945,6 +63955,7 @@
 18176|2|x-jat|Zegapain: Reminiscence Hen
 1879|3|x-jat|Zeguy
 1879|2|en|Zeguy: Cloudworld Labyrinth
+20608|1|x-jat|Zeikin de Katta Hon
 12744|1|x-jat|Zekkyou Gakkyuu
 12063|1|x-jat|Zekkyou Gakkyuu: Tensei
 4193|4|lt|Žemjūrės pasakos
@@ -91652,6 +91663,7 @@
 17937|4|ja|悪役令嬢レベル99 ~私は裏ボスですが魔王ではありません~
 18366|4|ja|悪役令嬢転生おじさん
 3126|4|ja|悪戯~いたずら~The Animation
+20609|4|ja|悪祓士のキヨシくん
 20427|4|ja|悪霊退散! おねが～い! 色神様
 18941|4|ja|悪食令嬢と狂血公爵
 3496|4|ja|悪魔[ディモス]の花嫁~蘭の組曲
@@ -97300,6 +97312,7 @@
 14895|4|zh-Hans|秦汉英雄传
 13751|4|zh-Hans|秩父福至
 18200|4|zh-Hans|积高侠与阿里巴巴
+20608|4|ja|税金で買った本
 252|3|ja|種
 18016|4|ja|種付おじさんとNTR人妻セックス The Animation
 18017|4|ja|種付おじさんとパパっ子JD催眠生活 The Animation
