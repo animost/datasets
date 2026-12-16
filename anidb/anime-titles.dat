@@ -1,4 +1,4 @@
-# created: Tue Dec 15 03:00:01 2026
+# created: Wed Dec 16 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -1412,6 +1412,7 @@
 8720|2|en|Abnormalities: Experimental Slave
 20101|4|en|Above Myriads
 19388|2|en|Above the Divine Kingdom
+20569|2|en|Above the Dome
 19388|2|en|Above the Kingdom of God
 7027|2|en|Absent Minded Penelope
 7035|2|en|Absent Minded Penelope (2009)
@@ -3557,12 +3558,13 @@
 726|2|en|Arcadia of My Youth: Infinite Course SSX
 8971|1|x-jat|Arcana Famiglia: La Storia della Arcana Famiglia
 8971|4|de|Arcana Famiglia: La storia della Arcana Famiglia
+19064|4|en|Arcanadea
 19064|1|x-jat|Arcanadea
 9287|2|en|Archenemy and Hero
 7000|2|en|Archer Without a Bow
 2010|1|x-jat|Archetypes Forces
 11303|1|x-jat|Are wa Dare?
-19791|2|en|Are You a Jirai Girl, Chihara-san?
+19791|4|en|Are You a Jirai Girl, Chihara-san?
 14710|4|en|Are You Lost?
 15681|2|en|Are You OK
 14442|2|en|Are You Really the Only One Who Likes Me
@@ -5607,7 +5609,7 @@
 219|3|x-jat|bebop movie
 23|3|x-jat|Bebop TV
 7978|4|en|Because I Don`t Like My Big Brother at All!
-20209|2|en|Because I, the True Saint, was Banished, that Country Is Done For!
+20209|4|en|Because I, the True Saint, was Banished, that Country Is Done For!
 2320|3|en|Beck
 2320|4|fr|Beck - Mongolian Chop Squad
 2320|4|it|Beck - Mongolian Chop Squad
@@ -6553,6 +6555,7 @@
 12694|2|en|Blend S
 12694|4|fr|BLEND-S
 12694|4|en|Blend-S
+19928|4|en|Bless
 19928|1|x-jat|Bless
 7280|4|en|Blessing of the Campanella
 8243|4|en|Blessing of the Campanella (2011)
@@ -12712,7 +12715,6 @@
 1148|4|hu|Digimon - Az igazi film
 1148|4|de|Digimon - Der Film
 464|4|cs|Digimon - hranice
-20237|1|x-jat|Digimon (2027)
 234|3|x-jat|Digimon 01
 561|4|cs|Digimon 02
 561|4|de|Digimon 02
@@ -12743,9 +12745,11 @@
 15393|1|x-jat|Digimon Adventure: 20th Memorial Story
 1149|1|x-jat|Digimon Adventure: Bokura no War Game!
 14240|1|x-jat|Digimon Adventure: Last Evolution Kizuna
+20237|1|x-jat|Digimon Ao no Akashi
 19230|4|en|Digimon Beatbreak
 19230|4|ja|DIGIMON BEATBREAK
 19230|1|x-jat|Digimon Beatbreak
+20237|4|en|Digimon Crest Azul
 7518|2|ja|Digimon Cross Wars
 4283|4|en|Digimon Data Squad
 4283|4|de|Digimon Data Squad
@@ -14535,6 +14539,7 @@
 13103|1|x-jat|Dreaming Pupa: Yumemiru Bokura
 17252|4|ja|DREAMLAND
 17252|1|x-jat|Dreamland
+20611|1|en|Dreamland (2026)
 6551|4|ja|DreamNote
 6551|1|x-jat|DreamNote
 11360|1|x-jat|Dreams
@@ -20955,7 +20960,7 @@
 13765|1|x-zht|Gui Bao: Baoxiao Chuang Yuzhou
 19540|1|x-zht|Gui Chuideng: Nanhai Gui Xu
 6466|4|vi|Gửi đến bạn hiền
-20572|1|x-zht|Gui Jia Zhongkui
+20572|1|x-zht|Gui Jia Zhong Kui
 16021|2|en|Guidance Rape: Day After The Animation
 17720|3|x-jat|guiguikuru
 18118|1|x-jat|Guild no Uketsukejou Desu ga, Zangyou wa Iya nano de Boss o Solo Toubatsu Shiyou to Omoimasu
@@ -22964,6 +22969,8 @@
 14472|1|x-jat|Hero Mask
 15021|1|x-jat|Hero Mask (2019)
 15021|4|ja|HERO MASK (2019)
+20613|1|en|Hero of Robots
+20614|1|en|Hero of Robots 2nd Season
 15785|2|en|Hero Return
 17689|4|fr|Hero Skill - Achats en ligne
 5314|3|x-jat|hero tales
@@ -24613,7 +24620,7 @@
 19417|2|en|I Left My A-Rank Party to Help My Former Students Reach the Dungeon Depths! 2
 2536|2|en|I like what I like, so it can`t be helped
 2536|2|en|I like what I like, so there!
-19810|2|en|I Lost My Adventurer`s License, but It`s Fine Because I Have an Adorable Daughter Now
+19810|4|en|I Lost My Adventurer`s License, but It`s Fine Because I Have an Adorable Daughter Now
 3171|4|vi|I Love Bubu Chacha
 13124|1|x-jat|I Love Koiking
 13124|4|en|I Love Magikarp
@@ -25471,7 +25478,7 @@
 13890|4|ja|INGRESS THE ANIMATION
 13890|1|x-jat|Ingress the Animation
 13890|4|pl|Ingress: Serial animowany
-19574|2|en|Inherit the Winds
+19574|4|en|Inherit the Winds
 135|3|x-jat|ini-d
 135|3|x-jat|inid
 135|1|x-jat|Initial D
@@ -26016,7 +26023,7 @@
 8586|3|x-jat|isova
 18098|3|x-jat|iss
 19661|1|x-jat|Isshiki-san wa Koi o Shiritai.
-19661|2|en|Isshiki-san Wants to Know About Love
+19661|4|en|Isshiki-san Wants to Know Love
 7220|1|x-jat|Issho ni Ecchi
 7226|1|x-jat|Issho ni H Shiyo!
 7295|1|x-jat|Issho ni Sleeping: Sleeping with Hinako
@@ -26474,7 +26481,7 @@
 18204|1|x-jat|Jidouhanbaiki ni Umarekawatta Ore wa Meikyuu o Samayou 2nd Season
 19580|1|x-jat|Jidouhanbaiki ni Umarekawatta Ore wa Meikyuu o Samayou 3rd Season
 20242|1|x-zht|Jie Men Zhi Xia
-20571|1|x-zht|Jie Mingdeng
+20571|1|x-zht|Jie Ming Deng
 12967|1|x-zht|Jie Mo Ren
 15354|1|x-zht|Jie Yao
 7260|1|x-jat|Jigazou
@@ -33942,7 +33949,6 @@
 13941|4|de|Made in Abyss (Movie)
 13941|4|en|Made in Abyss (Movies)
 15359|2|fi|Made in Abyss: Auringon paahtama kultainen kaupunki
-17824|2|en|Made in Abyss: Awakening Mystery
 13612|4|en|Made in Abyss: Dawn of the Deep Soul
 15359|4|de|Made in Abyss: Die Goldene Stadt der sengenden Sonne
 13612|4|es|Made in Abyss: El amanecer del Alma Profunda
@@ -35251,7 +35257,7 @@
 19625|1|x-jat|Marriage Toxin
 19625|4|en|Marriage Toxin
 20150|1|x-jat|Marriage Toxin (2027)
-20150|2|en|Marriage Toxin (2027)
+20150|4|en|Marriage Toxin (2027)
 19625|4|de|MARRIAGETOXIN
 19625|2|x-jat|Marriagetoxin
 18033|4|en|Married Couple Swap
@@ -35730,7 +35736,7 @@
 9272|4|en|Medaka Box Abnormal
 9272|1|x-jat|Medaka Box: Abnormal
 18627|4|en|Medaka Kuroiwa Is Impervious to My Charms
-19238|2|en|Medaka Kuroiwa Is Impervious to My Charms Season 2
+19238|4|en|Medaka Kuroiwa Is Impervious to My Charms Season 2
 2259|1|x-jat|Medaka no Gakkou
 9272|3|x-jat|medaka s2
 9272|3|x-jat|medakaabn
@@ -36135,7 +36141,7 @@
 13768|2|ja|Merc Storia – Mukiryoku Shounen to Bin no Naka no Shoujo
 13768|1|x-jat|Merc Storia: Mukiryoku Shounen to Bin no Naka no Shoujo
 13768|4|en|Merc Storia: The Apathetic Boy and the Girl in a Bottle
-19521|2|en|Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat
+19521|4|en|Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat
 11556|2|en|Merci Merci Me
 4193|4|et|Meremaa lood
 4700|2|it|Meremanoid - La leggenda delle profondità marine
@@ -38025,7 +38031,7 @@
 6889|1|x-jat|Muku no Ki no Hanashi
 18254|1|x-jat|Mukuwarenakatta Murabito A, Kizoku ni Hirowarete Dekiai Sareru Ue ni, Jitsu wa Motteita Densetsu-kyuu no Kami Skill mo Kakusei Shita
 15815|1|x-jat|Mulan: Heng Kong Chu Shi
-19948|2|en|Multi-mind Mayhem
+19948|4|en|Multi-mind Mayhem
 14378|1|x-jat|Muma no Machi Cornelica
 19183|1|x-jat|Mumei no Jinsei
 1007|2|x-jat|Mumin
@@ -38567,7 +38573,7 @@
 19492|2|en|My Stepmother and Stepsisters Aren`t Wicked
 20444|2|en|My Sweet Marriage to My Ex-Nemesis
 13613|4|en|My Sweet Tyrant
-19839|2|en|My Sword Saint Master Is Too Cute to Live With!
+19839|4|en|My Sword Saint Master Is Too Cute to Live With!
 12912|2|en|My Teacher, Mr. T
 9310|4|fr|My Teen Romantic Comedy SNAFU
 9310|4|en|My Teen Romantic Comedy: SNAFU
@@ -40498,7 +40504,7 @@
 114|4|de|Now and Then, Here and There
 19858|2|en|Now That I Can Control Reality With A Mouse Cursor, I’m Gonna Click Away On The Girls!
 19858|2|en|Now That I Can Control the Real World With My Mouse Cursor, I Click On a Lot of Girls.
-19731|2|en|Now That We Draw
+19731|4|en|Now That We Draw
 8835|2|en|Now with Maki
 3672|2|pl|Nowe Przygody Calineczki
 3605|2|pl|Nowe Przygody Pinokia
@@ -41517,7 +41523,7 @@
 17576|4|en|One Punch Man (2025)
 19799|1|x-jat|One Punch Man (2027)
 19799|4|ja|ONE PUNCH MAN (2027)
-19799|2|en|One Punch Man (2027)
+19799|4|en|One Punch Man (2027)
 17576|2|x-other|One Punch Man 3
 12430|2|en|One Punch Man S2
 17576|2|en|one punch man s3
@@ -46572,9 +46578,9 @@
 17789|4|en|Reincarnated as a Sword II
 17789|2|en|Reincarnated as a Sword Season 2
 18437|2|en|Reincarnated as the Daughter of the Legendary Hero and the Queen of Spirits
+19943|4|en|Reincarnated in a World of Roleplaying Game Dan-Katsu: A Gamer Starts a New Game of "Advices to Progress Through the Dungeons"
 16057|2|en|Reincarnated into Demon King Evelogia`s World
 18624|2|en|Reincarnated Marquis
-19943|2|en|Reincarnation in the Game World Dan-Katsu: Game Addict Plays "Encouragement for Job Hunting in Dungeons" From a "New Game"
 18791|2|x-jat|Reincarnation no Hanabira
 18791|1|x-jat|Reincarnation no Kaben
 327|4|fr|Réincarnations - Please Save My Earth
@@ -50401,6 +50407,7 @@
 17693|2|x-jat|Shin no Nakama Season 2
 20209|1|x-jat|Shin no Seijo de Aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari Desu
 2585|1|x-jat|Shin Obake no Q-Tarou
+20405|4|en|Shin Oishinbo
 20405|1|x-jat|Shin Oishinbo
 4748|1|x-jat|Shin Onimusha: Dawn of Dreams the Story
 7095|1|x-jat|Shin Otokogi
@@ -52480,8 +52487,8 @@
 16329|2|en|Spirit Cage: Incarnation Special
 15674|2|en|Spirit Cage：Incarnation (2020)
 15875|2|en|Spirit Chronicles
+20521|4|en|Spirit Circle
 20521|1|x-jat|Spirit Circle
-20521|2|en|Spirit Circle
 7512|2|en|Spirit Girl Zakuro
 14161|2|en|Spirit Guardians
 15465|2|en|Spirit Guardians 2
@@ -54237,6 +54244,7 @@
 16796|4|ja|TALES OF LUMINARIA The Fateful Crossroad
 16796|4|en|Tales of Luminaria the Fateful Crossroad
 16796|1|x-jat|Tales of Luminaria: The Fateful Crossroad
+19627|4|en|Tales of Matsurika: The Girl Who Never Forgets
 790|2|en|Tales of Misbehavior
 1374|2|x-jat|Tales of Phantasia
 1374|2|en|Tales of Phantasia
@@ -55463,7 +55471,7 @@
 18967|4|en|The Casebook of Arne
 320|2|en|The Castle of Cagliostro
 19172|4|en|The Cat and the Dragon
-20404|2|en|The Cat and the Dragon (2027)
+20404|4|en|The Cat and the Dragon (2027)
 12882|4|en|The Cat Purr Dance
 679|4|en|The Cat Returns
 679|4|id|The Cat Returns
@@ -55632,7 +55640,7 @@
 8104|2|en|The Devil`s Virgins
 10507|2|en|The Devourer
 5580|2|en|The Diary of a Crazed Family
-20020|2|en|The Diary of a Middle-Aged Sage`s Carefree Life in Another World
+20020|4|en|The Diary of a Middle-Aged Sage`s Carefree Life in Another World
 2652|4|en|The Diary of Anne Frank
 18182|4|en|The Diary of Ochibi-san
 13299|2|en|The Diary of Our Days
@@ -55743,7 +55751,7 @@
 3606|2|en|The Era of the Great Dinosaurs
 5175|4|en|The Erotic Adventures of Tom Thumb
 2862|4|en|The Eternal Aseria
-19880|2|en|The Eternal Fool`s Words of Wisdom
+19880|4|en|The Eternal Fool`s Words of Wisdom: A Pawsitively Fantastic Adventure
 18950|2|en|The Eternal Realm
 18284|2|en|The Eternal Strife
 20217|4|en|The Eternal Supreme, Li Yunxiao
@@ -55784,7 +55792,7 @@
 19583|4|en|The Fated Magical Princess: Who Made Me a Princess
 11710|2|en|The Fight Between the Snipe and the Clam
 10442|4|es|The File of Young Kindaichi Returns
-19981|2|en|The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me
+19981|4|en|The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me
 16362|1|x-jat|The Fire G-Men
 15832|4|en|The Fire Hunter
 17916|4|en|The Fire Hunter (2024)
@@ -55805,7 +55813,7 @@
 730|4|en|The Five Star Stories
 18836|4|en|The Flame Imperial Guards
 16759|2|en|The Flavor
-20126|2|en|The Fledgling Demon Lord`s Starter Shop
+20126|4|en|The Fledgling Demon Lord`s Starter Shop
 4287|2|en|The Fleet of the Rising Sun
 6871|2|en|The Flower and the Butterfly
 1919|2|en|The Flower Angel
@@ -56150,7 +56158,7 @@
 5030|2|en|The Karma Saiyuki
 10288|4|en|The Kawai Complex Guide to Manors and Hostel Behavior
 1622|2|en|The Kawarazaki Household 2
-19160|2|en|The Kept Man of the Princess Knight
+19160|4|en|The Kept Man of the Princess Knight
 14558|2|en|The Kind Devil
 3471|2|en|The Kindly Lion
 16731|2|en|The King and His Subjects
@@ -56554,6 +56562,7 @@
 6692|2|en|The Plane Cabby`s Lucky Day
 4199|2|en|The Pokemon Ranger and the Prince of the Blue Waters Manaphy
 5718|2|en|The Pollinic Girls Attack! The Animation
+20570|2|en|The Portal of Awakening
 10087|2|en|The Portrait Studio
 7173|4|en|The Pot
 15720|2|en|The Power of the Saint Is All Around
@@ -56653,7 +56662,7 @@
 11745|4|en|The Reflection
 11745|4|ko|THE REFLECTION
 11745|2|en|The Reflection Wave One
-19726|2|en|The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend
+19726|4|en|The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend
 16030|2|en|The Reincarnated Sage`s Alternate World Life: I Got a Second Profession, and Became the Most Powerful in the World
 17159|4|en|The Reincarnation of the Strongest Exorcist in Another World
 17159|2|en|The Reincarnation of the Strongest Onmyoji
@@ -57030,7 +57039,6 @@
 9515|4|tl|The Tale of the Princess Kaguya
 9515|4|nl|The Tale of The Princess Kaguya
 9515|4|el|The Tale of The Princess Kaguya
-19627|2|en|The Tale of the Scholar-Official Matsurika
 18395|4|en|The Tale of The Spirit Stone
 18396|2|en|The Tale of The Spirit Stone 2
 18396|4|en|The Tale of The Spirit Stone Part 2
@@ -57250,7 +57258,7 @@
 12947|4|en|The World Yamizukan
 16055|2|en|The World`s Best Assassin, to Reincarnate in a Different World Aristocrat
 16055|4|en|The World`s Finest Assassin Gets Reincarnated in Another World as an Aristocrat
-18207|2|en|The World`s Finest Assassin Gets Reincarnated in Another World as an Aristocrat (2027)
+18207|4|en|The World`s Finest Assassin Gets Reincarnated in Another World as an Aristocrat (2027)
 7051|4|en|The World`s Greatest Fairy Tales
 19569|4|en|The World`s Strongest Rearguard: Labyrinth Country`s Novice Seeker
 20035|4|en|The World`s Strongest Witch
@@ -57364,7 +57372,7 @@
 80|4|en|Those Who Hunt Elves II
 15508|2|en|Those Years I Opened a Zoo
 19226|4|en|Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the Maiden Court
-20407|2|en|Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the Maiden Court (2027)
+20407|4|en|Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the Maiden Court (2027)
 16041|4|en|Thousand Autumns
 17364|4|en|Thousands of Worlds
 19797|4|en|Threads of Fate: A War Untold
@@ -61197,7 +61205,7 @@
 18995|2|en|Welcome to Demon School! Iruma-kun Season 4
 18995|4|de|Welcome to Demon School! Iruma-kun Staffel 4
 20420|2|en|Welcome to Demon School! Iruma-kun the Movie
-19878|2|en|Welcome to Demon School! Iruma-kun: IruMafia Edition
+19878|4|en|Welcome to Demon School! Iruma-kun: IruMafia Edition
 15428|2|en|Welcome to Demon School! Iruma-kun: Season 2
 14592|2|en|Welcome to Hinagiku Virgin Lost Club
 6677|4|en|Welcome to Irabu`s Office
@@ -61828,7 +61836,7 @@
 14405|2|x-jat|Wotaku ni Koi wa Muzukashii: Youth
 336|3|en|WotH
 14695|2|en|Would you love a pervert as long as she`s cute?
-20193|2|en|Wound & Bandage
+20193|4|en|Wound & Bandage
 4470|4|en|Wounded Man
 1949|4|en|Wowser
 891|3|x-jat|wp
@@ -80582,9 +80590,9 @@
 3103|5|ja|デジタル・デビル・ストーリー めがみてんせい
 3103|4|ja|デジタル・デビル物語[ストーリー] 女神転生
 2714|4|ja|デジタルジュース
-20237|4|ja|デジモン (2027)
 2390|2|ja|デジモン X-evolution
 561|2|ja|デジモン02
+20237|4|ja|デジモンアオノアカシ
 234|4|ja|デジモンアドベンチャー
 14240|4|ja|デジモンアドベンチャー LAST EVOLUTION 絆
 10764|4|ja|デジモンアドベンチャー tri.(トライ)
@@ -81092,6 +81100,7 @@
 865|4|ja|ドリームハザード -悪魔のプログラム-
 1522|2|ja|ドリームハンターレム
 1522|2|ja|ドリームハンター麗夢
+20611|4|ja|ドリームランド
 10818|4|ja|トリアージX
 11121|4|ja|トリアージX RECOLLECTION XOXO
 12508|4|ja|トリガーちゃん
@@ -85914,6 +85923,7 @@
 1262|4|ja|修羅之介斬魔劍 死鎌紋の男
 10323|4|ja|俺, ツインテールになります.
 16071|4|ja|俺, つしま
+20151|4|ja|俺が100日で王になる
 10729|4|ja|俺がお嬢様学校に「庶民サンプル」としてゲッツされた件
 13534|4|ja|俺が好きなのは妹だけど妹じゃない
 13763|2|ja|俺が姪(かのじょ)を○す理由(わけ)
@@ -85964,6 +85974,7 @@
 7258|4|ja|借りぐらしのアリエッティ
 7258|4|zh-Hans|借东西的小人阿丽埃蒂
 20571|4|zh-Hans|借命灯
+20571|2|zh-Hans|借命灯 AI漫剧版
 7258|4|zh-Hant|借物少女艾莉緹
 5452|4|ja|借金姉妹
 5452|4|zh|借金姐妹
@@ -89178,6 +89189,7 @@
 6609|4|ja|天元突破グレンラガン キラメキ☆ヨーコBOX~Pieces of sweet stars~
 14858|4|zh-Hans|天华百剑 ～欢迎来到铭治馆！～
 20570|4|zh-Hans|天启之门
+20570|2|zh-Hans|天启之门 AI漫剧版
 16757|4|zh-Hans|天启日
 19128|4|zh-Hans|天命大主宰
 19593|4|zh-Hans|天命大神皇
@@ -91955,6 +91967,7 @@
 18545|2|zh-Hans|我幸福的形式
 15508|4|zh-Hans|我开动物园那些年
 17547|4|zh-Hans|我心里危险的东西
+18890|4|zh-Hans|我心里危险的东西 剧场版
 18066|4|zh-Hans|我心里危险的东西 第二季
 19001|4|zh-Hans|我怎么可能成为你的恋人，不行不行！(※不是不可能！？)
 13363|4|zh-Hans|我想吃掉你的胰脏
@@ -94498,6 +94511,8 @@
 4909|4|ja|機神大戦 ギガンティック・フォーミュラ
 4300|4|ja|機関車先生
 1678|2|zh|機靈小和尚
+20613|4|zh|機鬥勇者 機甲英雄
+20614|4|zh|機鬥勇者 機甲英雄 第二季
 4986|4|zh-Hans|橡木实之家
 6403|4|ja|檀ふみのおはなしチャンネル
 7119|4|ja|櫻の杜
@@ -97340,6 +97355,7 @@
 19290|4|zh-Hans|穹庐下的魔女
 19290|4|zh-Hant|穹廬下的魔女
 20569|4|zh-Hans|穹顶之上
+20569|2|zh-Hans|穹顶之上 AI漫剧版
 10167|4|ja|空とぶうさぎの誘拐防止 ぼく いやだよ!
 4932|2|ja|空の境界
 5935|4|ja|空の桃太郎
@@ -101607,6 +101623,7 @@
 11481|4|zh-Hans|鬼牌游戏
 9183|2|ja|鬼物語
 20572|4|zh-Hans|鬼甲钟馗
+20572|2|zh-Hans|鬼甲钟馗 AI漫剧版
 10263|4|ja|鬼畜 ~母姉妹調教日記~
 19378|4|zh-Hant|鬼的新娘
 19378|4|zh-Hans|鬼的新娘
