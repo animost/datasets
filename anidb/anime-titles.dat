@@ -1,4 +1,4 @@
-# created: Wed Dec 16 03:00:02 2026
+# created: Thu Dec 17 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -37680,6 +37680,9 @@
 10743|4|ja|MOON PRIDE
 1015|2|en|Moon Princess
 1982|2|en|Moon Shimmer
+15795|2|en|Moon-led Journey Across Another World
+16786|2|en|Moon-led Journey Across Another World Second Act
+18710|2|en|Moon-led Journey Across Another World Third Act
 16130|2|en|Moon, Laika, and the Bloodsucking Princess
 16341|1|x-jat|Moonlight Adventure
 1088|4|en|Moonlight Lady
@@ -40932,6 +40935,7 @@
 14906|1|x-jat|Ochi Mono RPG Seikishi Luvilias
 18182|1|x-jat|Ochibi-san
 14798|3|x-jat|OchiFuru
+20616|1|x-jat|Ochikobore Eji Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.
 14798|1|x-jat|Ochikobore Fruit Tart
 7978|3|x-jat|ochinko
 20321|1|x-jat|Ochiru Part Tsuma: Toshishita Otoko to no Jouji ni Oboreta Hate ni...
@@ -45557,6 +45561,7 @@
 19016|1|x-zht|Qia Tongxue Shaonian
 17163|1|x-zht|Qian Cong Shou
 19606|1|x-zht|Qian Ting Zong Dong Yuan 5: Shi Guang Bao He
+20615|1|x-zht|Qian Ting Zong Dong Yuan: Xun Long
 14836|1|x-zht|Qiang Ling Ji Hua
 13609|1|x-zht|Qiang Niang
 14160|1|x-zht|Qiang Shen Ji
@@ -57243,6 +57248,8 @@
 9324|4|en|The World God Only Knows OVA: Tenri Arc
 9553|4|en|The World God Only Knows: Goddesses
 9825|2|en|The World God Only Knows: Magical Star Kanon 100%
+19849|4|ja|THE WORLD IS DANCING
+19849|1|x-jat|The World Is Dancing
 19849|4|en|The World Is Dancing
 19849|4|zh-Hant|THE WORLD IS DANCING 世界在起舞
 10395|4|en|The World Is Still Beautiful
@@ -58892,8 +58899,10 @@
 15795|3|x-jat|tsukimichi
 16786|3|x-jat|tsukimichi 2
 15795|4|en|Tsukimichi: Moonlit Fantasy
+16786|2|en|Tsukimichi: Moonlit Fantasy Act Two
 16786|4|en|Tsukimichi: Moonlit Fantasy Season 2
 18710|4|en|Tsukimichi: Moonlit Fantasy Season 3
+18710|2|en|Tsukimichi: Moonlit Fantasy Third Act
 10891|1|x-jat|Tsukimonogatari: Yotsugi Doll
 10891|4|en|Tsukimonogatari: Yotsugi Doll
 12578|3|x-jat|tsukipro
@@ -61761,7 +61770,6 @@
 10685|1|x-jat|World Fool News (2014)
 13071|1|x-jat|World Fool News Part II
 13071|4|en|World Fool News Part II
-19849|1|x-jat|World Is Dancing
 7137|2|en|World Masterpiece Theater Complete Edition: A Dog of Flanders
 7148|2|en|World Masterpiece Theater Complete Edition: A Little Princess Sara
 7142|2|en|World Masterpiece Theater Complete Edition: Anne of Green Gables
@@ -84539,7 +84547,7 @@
 189|4|ja|ワーズ・ワース
 1067|4|ja|ワーズ・ワース外伝
 11541|4|ja|わーなびっ.jk
-19849|4|ja|ワールド イズ ダンシング
+19849|2|ja|ワールド イズ ダンシング
 10633|4|ja|ワールド フールニュース
 10685|4|ja|ワールド フールニュース (2014)
 5920|4|ja|ワールド・デストラクション ~世界撲滅の六人~
@@ -93630,6 +93638,7 @@
 7594|4|ja|暗黒キャット
 16413|4|ja|暗黒家族 ワラビさん
 946|2|ja|暗黒神伝承 武神
+946|2|ja|暗黒神伝承 武神 ～十六夜情話～
 946|4|ja|暗黒神伝承 武神 Takegami
 2920|4|ja|暗黒神話
 11827|4|ja|暦物語
@@ -95306,6 +95315,7 @@
 14353|4|ja|潜水艦カシオペア
 1079|4|zh-Hans|潜艇代号707R
 14207|4|zh-Hant|潜艇总动员: 海底两万里
+20615|4|zh|潜艇总动员：寻龙
 19606|4|zh|潜艇总动员5：时光宝盒
 8719|4|zh-Hans|潜行吧! 奈亚子
 9459|4|zh-Hans|潜行吧! 奈亚子W
@@ -96970,6 +96980,7 @@
 12505|4|ja|神々の記
 17006|4|ja|神クズ☆アイドル
 9482|4|ja|神さまのいない日曜日
+9482|3|ja|神ない
 8490|4|ja|神のみぞ知るセカイ 4人とアイドル
 7568|4|ja|神のみぞ知るセカイ The World God Only Knows
 8167|4|ja|神のみぞ知るセカイ The World God Only Knows II
@@ -98680,6 +98691,7 @@
 8289|4|zh-Hans|萤火之森
 332|4|zh-Hans|萤火虫之墓
 19823|4|zh-Hans|萤火虫的出嫁
+20616|4|ja|落ちこぼれ衛士見習いの少年. (実は) 最強最悪の暗殺者.
 16758|4|zh-Hans|落凡尘
 19136|4|zh-Hans|落凡尘 (2024)
 19896|4|ja|落第賢者の学院無双 ~二度目の転生, Sランクチート魔術師冒険録~
