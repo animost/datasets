@@ -1,4 +1,4 @@
-# created: Thu Dec 17 03:00:01 2026
+# created: Fri Dec 18 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -1412,7 +1412,7 @@
 8720|2|en|Abnormalities: Experimental Slave
 20101|4|en|Above Myriads
 19388|2|en|Above the Divine Kingdom
-20569|2|en|Above the Dome
+20569|4|en|Above the Dome
 19388|2|en|Above the Kingdom of God
 7027|2|en|Absent Minded Penelope
 7035|2|en|Absent Minded Penelope (2009)
@@ -16948,6 +16948,7 @@
 11193|2|en|Fiancée is quartet of elder sisters
 15986|1|x-jat|Ficfyon7
 9060|1|x-jat|Field ni Soyogu Kaze
+20618|2|en|Fierce Sabre in the Snow
 2367|2|en|Fifteen Boys Adrift
 9629|2|x-jat|Fifteen Children Space Adventure
 5163|1|x-jat|Fight Da!! Pyuta
@@ -24199,6 +24200,7 @@
 7382|3|x-jat|HSOTDTV
 13276|3|x-jat|htr
 1173|2|x-unk|https://en.wikipedia.org/wiki/Bakus%C5%8D_Ky%C5%8Ddai_Let`s_&_Go!!
+15292|2|x-unk|https://myanimelist.net/anime/44177/Dajiao_Niu_Meng_Gongchang
 16357|2|x-unk|https://www.imdb.com/title/tt17079046/
 5133|2|x-unk|https://www.imdb.com/title/tt1804031/?ref_=fn_t_1
 16357|2|x-unk|https://www.themoviedb.org/movie/1507294
@@ -26113,7 +26115,7 @@
 8481|3|x-jat|Itsuten ova
 17211|3|x-jat|Ittoki
 11126|3|x-jat|ittoshura
-19553|1|x-kot|Ityeojin Hwangnyeoneun Pyeonghwaropge Salgo Sipeo (The forgotten Princess just wants Peace)
+19553|1|x-kot|Ityeojin Hwangnyeoneun Pyeonghwaropge Salgo Sipeo
 8995|4|ro|Iubită Misterioasă X: Misteriosul Festival de Vară
 4489|3|x-jat|iv
 15519|1|x-jat|Iwa Kakeru! Sport Climbing Girls
@@ -33967,6 +33969,7 @@
 1654|2|en|Madlax: Cyber Tokyo
 9006|1|x-jat|Mado
 16075|1|x-jat|Mado (2018)
+20617|1|x-jat|Mado (2027)
 531|2|en|Mado King Granzort
 2353|2|en|Mado King Granzort: Last Magical War
 16411|1|x-jat|Mado o Akete
@@ -45646,6 +45649,7 @@
 7573|3|x-jat|qtarou movie 1
 7574|3|x-jat|qtarou movie 2
 2585|3|x-jat|qtarou s2
+20619|1|x-zht|Qu Ni de Dao
 25|2|en|Quack Experimental Anime Excel Saga
 4563|2|it|Quaderno della Morte
 11846|1|x-jat|Qualidea Code
@@ -53874,6 +53878,7 @@
 17525|2|en|Sword Quest
 18471|2|en|Sword Saint of Heavenly Realm
 18471|4|en|Sword Saint of The Ten Realms
+20618|2|en|Sword Snow Stride
 6613|2|en|Sword Stories
 10858|4|it|SWORDGAI The Animation
 16947|3|x-jat|sxf
@@ -55834,6 +55839,7 @@
 6873|2|en|The Forest Concert
 2234|2|en|The Forest That Lives
 10922|2|en|The Forgotten Phantom Fox
+19553|2|en|The Forgotten Princess Wants to Live Peacefully
 1271|2|en|The Formators
 19954|4|en|The Forsaken Saintess and Her Foodie Roadtrip in Another World
 14162|2|en|The Founder of Demonic Path
@@ -56470,6 +56476,7 @@
 6707|2|en|The National Anthem Kimigayo
 12242|2|en|The Naughty Kid
 3105|2|en|The Naughty Professor
+20409|2|en|The Neighborhood Offering
 1672|4|en|The New Adventures of Gigantor
 3663|4|en|The New Adventures of Honeybee Maya
 3367|4|en|The New Adventures of Hutch the Honeybee
@@ -61010,6 +61017,7 @@
 17541|2|en|Warring States Of A Millenia
 4990|2|en|Warrior of Love Rainbowman
 11479|2|en|Warrior of the Colosseum: Another Story
+20618|4|en|Warriors Brisk in Snow
 275|2|en|Warriors of the Wind
 275|2|sv|Warriors of the Wind
 10438|3|x-jat|warubure
@@ -61466,6 +61474,7 @@
 2266|1|x-jat|Wind: A Breath of Heart OVA
 1220|1|x-jat|Windaria
 1220|2|en|Windaria: Legend of Fabulous Battle
+20617|4|en|Window Between Us
 5343|4|en|Winds of Change
 2147|3|x-jat|windtv
 13232|4|ja|Windy Kliro
@@ -62318,6 +62327,7 @@
 15972|1|x-zht|Xue Ying Lingzhu Di Er Ji
 16596|1|x-zht|Xue Ying Lingzhu Di San Ji
 17714|1|x-zht|Xue Yu Xin
+20618|1|x-zht|Xue Zhong Han Dao Xing
 17525|1|x-zht|Xun Jian
 16759|1|x-zht|Xunwei
 18662|1|x-zht|Xuwu Bianjing
@@ -75163,7 +75173,7 @@
 8482|2|ko|임신시켜 세이류군
 19397|4|ko|입학용병
 13632|2|ko|있지,... 하자
-19553|4|ja|잊혀진 황녀는 평화롭게 살고 싶어
+19553|4|ko|잊혀진 황녀는 평화롭게 살고 싶어
 1098|2|ko|자매 길들이기
 2031|2|ko|자위 도착
 15721|2|ko|자위할 때도 섹스할 때도
@@ -87644,6 +87654,7 @@
 14658|4|zh-Hans|厨神小当家
 11017|4|ja|厳格クールな先生がアヘボテオチ!
 18929|2|zh-Hans|去K歌吧！
+20619|4|zh-Hans|去你的岛
 18228|4|zh-Hant|去參加聯誼，卻發現完全沒有女生在場
 18929|4|zh-Hans|去唱卡拉OK吧！
 9924|4|ja|参乗合体 トランスフォーマーGo!
@@ -97426,6 +97437,7 @@
 16508|4|zh-Hant|突然降臨的埃及神 第二季
 9006|4|ja|窓
 16075|4|ja|窓 (2018)
+20617|4|ja|窓 (2027)
 16411|4|ja|窓を開けて
 9511|4|ja|窓視相愛 ~純愛メロウより~
 17922|4|zh-Hans|窗边的小豆豆
@@ -100979,6 +100991,7 @@
 14264|4|ja|雪の女王 (1978)
 12601|4|ja|雪の日のたより
 17226|4|ja|雪ほどきし二藍
+20618|4|zh-Hans|雪中悍刀行
 9063|4|zh-Hans|雪之国的王子
 2828|4|zh-Hans|雪之女王
 4404|2|zh-Hans|雪之少女
