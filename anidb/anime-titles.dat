@@ -1,4 +1,4 @@
-# created: Fri Dec 18 03:00:02 2026
+# created: Sat Dec 19 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -7222,6 +7222,7 @@
 18536|2|x-jat|BotsurakuKizoku
 2740|2|en|Bottle Bob
 1092|4|en|Bottle Fairy
+20622|1|x-jat|Bottle George
 15729|3|x-jat|bottleman
 17232|3|x-jat|bottleman s2
 9199|4|en|Bottom Biting Bug
@@ -9146,7 +9147,7 @@
 570|3|en|Chiyoko
 570|2|en|Chiyoko Millennial Actress
 16537|1|x-jat|Chiyu Mahou no Machigatta Tsukaikata
-18799|1|x-jat|Chiyu Mahou no Machigatta Tsukaikata 2
+18799|1|x-jat|Chiyu Mahou no Machigatta Tsukaikata Season 2
 16537|3|x-jat|chiyumahou
 13177|1|x-jat|Chizu no Nai Bouken
 16400|1|x-jat|Chizuru-chan Kaihatsu Nikki
@@ -16134,7 +16135,7 @@
 6391|2|en|Every Day Mom
 13316|2|en|Everyday High School Girl Project
 19268|1|x-jat|Everyday Host
-19748|1|x-jat|Everyday Host (Zokuhen)
+19748|1|x-jat|Everyday Host (2027)
 19268|2|en|Everyday Host Club
 936|4|en|Everyday Is Sunday
 8168|2|en|Everyday Life
@@ -24017,6 +24018,7 @@
 17663|1|x-jat|Hoshikuzu Telepath
 5849|3|x-jat|hoshikuzupsm
 18291|2|x-jat|HoshiNina
+20620|1|x-jat|Hoshitabi Shounen
 17663|3|x-jat|hoshitele
 8166|1|x-jat|Hoshizora e Kakaru Hashi
 4502|1|x-jat|Hoshizora Kiseki
@@ -24377,6 +24379,7 @@
 18011|1|x-zht|Huo Feng Liao Yuan
 19127|1|x-zht|Huo Feng Liao Yuan 2
 19127|2|x-zht|Huo Feng Liao Yuan 2nd Season
+19127|2|x-zht|Huo Feng Liao Yuan Er
 20591|1|x-zht|Huo Wang
 16726|1|x-zht|Huoli Shaonian Wang 3
 20356|1|x-zht|Huoli Shaonian Wang 3: Xuji
@@ -26723,6 +26726,7 @@
 788|2|en|Jo Jo`s Bizarre Adventures
 2852|4|pt|Joana e Sérgio: O Desafio dos Anjos
 3652|4|pt|Joaninha
+4293|4|pt-BR|João e o Pé de Feijão
 5303|2|lv|Jobi, Piecastes lapsa
 19854|1|x-jat|Jochum
 19855|1|x-jat|Jochum Season 2
@@ -40966,6 +40970,7 @@
 1655|4|pl|Oddziały sterowane
 3110|2|en|Ode to Judo
 19981|1|x-jat|Odebu Akujo ni Tensei Shitara, Nazeka Last Boss Ouji-sama ni Shuuchaku Sarete Imasu
+20410|3|x-jat|odeholo
 20410|1|x-jat|Odekake Hololive
 18044|1|x-jat|Odekake Kozame
 19929|1|x-jat|Odekake Kozame (2026)
@@ -52808,6 +52813,7 @@
 2342|2|en|Star of the Seine
 196|2|en|Star Quest
 6100|2|x-jat|Star Tanjou
+20620|2|en|Star Tripper
 14459|1|x-jat|Star Twinkle Precure
 14544|2|en|Star Twinkle Precure: Wish Upon a Celestial Ballad
 1753|2|en|Star Warriors
@@ -56658,6 +56664,8 @@
 4878|1|x-jat|The Rapeman Anime Version
 18011|2|en|The Ravages of Time
 19127|4|en|The Ravages of Time 2
+19127|2|en|The Ravages of Time 2nd Season
+19127|2|en|The Ravages of Time Ⅱ
 14527|2|en|The Reason Why My Wife Got Prettier
 17498|2|en|The Reason Why Raeliana Ended Up at the Duke`s Mansion
 6786|2|en|The Rebirth of Buddha
@@ -57277,8 +57285,7 @@
 19569|4|en|The World`s Strongest Rearguard: Labyrinth Country`s Novice Seeker
 20035|4|en|The World`s Strongest Witch
 16537|4|en|The Wrong Way to Use Healing Magic
-18799|4|en|The Wrong Way to Use Healing Magic 2
-18799|2|en|The Wrong Way to Use Healing Magic Season 2
+18799|4|en|The Wrong Way to Use Healing Magic Season 2
 3989|2|en|The X-treme Team!
 16611|4|en|The Yakuza`s Guide to Babysitting
 3664|2|en|The Yearling
@@ -58380,7 +58387,9 @@
 18615|4|en|Tougen Anki
 19795|2|x-jat|Tougen Anki - Nikko Kegon no Taki-hen
 19795|4|en|Tougen Anki: Nikko Kegon Falls Arc
+20621|4|en|Tougen Anki: Nikko Kegon Falls Arc (2027)
 19795|1|x-jat|Tougen Anki: Nikkou Kegon no Taki Hen
+20621|1|x-jat|Tougen Anki: Nikkou Kegon no Taki Hen (2027)
 1870|4|fr|Tough
 11096|1|x-jat|Tough Guy!
 11096|4|ja|tough guy!
@@ -77195,7 +77204,7 @@
 9415|2|ja|エフィカス この想いを君に...
 18513|4|ja|エフェメール
 19268|4|ja|えぶりでいホスト
-19748|4|ja|えぶりでいホスト (続編)
+19748|4|ja|えぶりでいホスト (2027)
 9360|4|ja|えほん寄席
 17094|2|ja|エムエフゴースト
 7622|4|ja|えむえむっ!
@@ -77358,6 +77367,7 @@
 15385|4|ja|おしえて北斎! -THE ANIMATION-
 13811|4|ja|おしえて魔法のペンデュラム ~リルリルフェアリル~
 19643|4|ja|おしかけ! 爆乳ギャルハーレム性活
+19643|2|ja|おしかけ！爆乳ギャルハーレム性活
 14087|5|ja|おしがぶどうかんいってくれたらしぬ
 18355|4|ja|おじさんで埋める穴 THE ANIMATION
 11322|4|ja|おじさんとマシュマロ
@@ -83096,6 +83106,7 @@
 19621|4|ja|ホテル・インヒューマンズ (2026)
 7919|4|ja|ボトムズファインダー
 2842|4|ja|ほとり~たださいわいを希う.~
+20622|4|ja|ボトルジョージ
 11329|4|ja|ホネホネロック
 515|5|ja|ほのおのらびりんす
 13992|2|ja|ポノック短編劇場
@@ -93240,6 +93251,7 @@
 223|4|zh-Hans|星方天使
 223|4|ja|星方天使エンジェルリンクス
 171|4|ja|星方武侠アウトロースター
+20620|4|ja|星旅少年
 782|4|zh-Hans|星星公主
 9004|4|zh-Hans|星星游乐园
 12462|4|zh-Hant|星期一的豐滿
@@ -94182,6 +94194,7 @@
 18615|4|ja|桃源暗鬼
 18615|4|zh-Hant|桃源暗鬼
 19795|4|ja|桃源暗鬼~日光・華厳の滝編~
+20621|4|ja|桃源暗鬼~日光・華厳の滝編~ (2027)
 11244|4|ja|桃色のクレヨン
 194|4|zh-Hans|桃色姐妹花
 12726|4|ja|桃色望遠鏡 Anime Edition
@@ -94936,7 +94949,7 @@
 16537|4|zh-Hans|治愈魔法的错误使用方法
 18528|2|zh-Hans|治疗师退队作为无照治疗师快乐过活
 16537|4|ja|治癒魔法の間違った使い方
-18799|4|ja|治癒魔法の間違った使い方 2
+18799|4|ja|治癒魔法の間違った使い方 Season2
 16537|2|zh-Hant|治癒魔法的錯誤使用法
 10899|4|ja|沼の大将
 10496|4|zh-Hans|法兰雀丝卡
@@ -95376,6 +95389,7 @@
 18243|4|ja|火事と子馬
 18011|4|zh-Hans|火凤燎原
 19127|4|zh-Hans|火凤燎原 第二季
+19127|2|zh-Hans|火凤燎原 贰
 16726|4|zh-Hans|火力少年王3
 20356|4|zh|火力少年王3续集
 20357|4|zh|火力少年王之传奇再现
