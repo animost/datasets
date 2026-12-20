@@ -1,4 +1,4 @@
-# created: Sat Dec 19 03:00:02 2026
+# created: Sun Dec 20 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -2155,6 +2155,7 @@
 6025|1|x-jat|Akaneiro ni Somaru Saka
 13956|3|x-jat|akanesasu
 13956|2|x-jat|Akanesasu Shoujo
+20623|2|en|Akari the Final Boss Girl
 6025|3|x-jat|akasaka
 17402|1|x-jat|Akashi
 11995|4|en|Akashic Records of Bastard Magic Instructor
@@ -3407,6 +3408,7 @@
 18702|4|id|Apokalips Dunia Lain Mynoghra ~Menaklukan Dunia Dimulai dari Peradaban Kehancuran~
 8870|3|x-jat|apollon
 19444|2|en|Apothecary Diaries S3
+19671|2|en|Apothecary Diaries S4
 19444|2|en|Apothecary Diaries Season 3
 13910|2|fr|Apothéoses d’après-cours
 17708|4|en|Apotheosis
@@ -14540,7 +14542,6 @@
 13103|1|x-jat|Dreaming Pupa: Yumemiru Bokura
 17252|4|ja|DREAMLAND
 17252|1|x-jat|Dreamland
-20611|1|en|Dreamland (2026)
 6551|4|ja|DreamNote
 6551|1|x-jat|DreamNote
 11360|1|x-jat|Dreams
@@ -18890,6 +18891,7 @@
 5352|1|x-jat|Gekijouban Bleach: The DiamondDust Rebellion Mou Hitotsu no Hyourinmaru
 8375|1|x-jat|Gekijouban Blood-C: The Last Dark
 17955|1|x-jat|Gekijouban Blue Lock: Episode Nagi
+20624|1|x-jat|Gekijouban Boku no Hero Academia
 18890|1|x-jat|Gekijouban Boku no Kokoro no Yabai Yatsu
 18068|1|x-jat|Gekijouban Boku to Roboco
 6959|1|x-jat|Gekijouban Bungaku Shoujo
@@ -31602,6 +31604,7 @@
 1934|3|x-jat|Laserion
 1934|4|es|Laserion: Juegos de guerra electrónicos
 2289|3|x-jat|Lassie
+20623|1|x-jat|Last Boss Shoujo Akari: Watashi Yori Tsuyoi Yatsu ni Ai ni Gendai ni Iku
 581|4|pt|Last Exile
 581|4|sv|Last Exile
 581|1|x-jat|Last Exile
@@ -38398,6 +38401,7 @@
 18921|2|en|My Hero Academia Season 8
 17931|4|de|My Hero Academia Staffel 7
 18921|4|de|My Hero Academia Staffel 8
+20624|2|en|My Hero Academia the Movie
 13633|2|en|My Hero Academia the Movie: The Two Heroes
 13633|2|fr|My Hero Academia The Movie: Two Heroes
 18150|4|pt-BR|My Hero Academia: Agora é a Sua Vez
@@ -43821,7 +43825,6 @@
 17226|3|en|PM ONA: Hisuian Snow
 16599|3|x-jat|pm ona: pokemon evolutions
 12409|3|x-jat|pm ona: pokemon generations
-15626|3|x-jat|pm ona: poketoon
 3491|3|x-jat|pm ova 1
 3492|3|x-jat|pm ova 2
 9871|3|x-jat|pm ova 3
@@ -53299,6 +53302,7 @@
 2300|2|it|Sui monti con Annette
 14864|1|x-zht|Sui Tang Ying Xiong Zhuan
 18098|4|en|Suicide Squad Isekai
+20625|1|x-jat|Suieibu Kanojo ha Kashidashicyuu
 20601|1|x-jat|Suieibu Kanojo ha Kashidashicyuu.
 2145|1|x-jat|Suika
 2402|4|en|Suikoden Demon Century
@@ -81128,7 +81132,6 @@
 865|4|ja|ドリームハザード -悪魔のプログラム-
 1522|2|ja|ドリームハンターレム
 1522|2|ja|ドリームハンター麗夢
-20611|4|ja|ドリームランド
 10818|4|ja|トリアージX
 11121|4|ja|トリアージX RECOLLECTION XOXO
 12508|4|ja|トリガーちゃん
@@ -84131,6 +84134,7 @@
 3442|2|ja|ラストオーダー -ファイナルファンタジーVII-
 13779|2|ja|ラストピリオド -終わりなき螺旋の物語-
 13779|3|ja|ラスピリ
+20623|4|ja|ラスボス少女アカリ~ワタシより強いやつに会いに現代に行く~
 17688|3|ja|ラス為
 19420|3|ja|ラス為2
 4932|3|ja|らっきょ
@@ -87158,6 +87162,7 @@
 13612|4|zh-Hant|劇場版 來自深淵 深沉靈魂的黎明
 20162|4|ja|劇場版 俺だけレベルアップな件 -Beyond the System-
 18068|4|ja|劇場版 僕とロボコ
+20624|4|ja|劇場版 僕のヒーローアカデミア
 18890|4|ja|劇場版 僕の心のヤバイやつ
 12962|4|zh-Hant|劇場版 吹響吧！上低音號～想傳達的旋律～
 13207|4|zh-Hant|劇場版 吹響吧！上低音號～誓言的終章～
@@ -94832,6 +94837,7 @@
 14988|4|zh-Hans|水果篮子 第二季
 14490|4|zh-Hans|水果篮子(2019)
 5154|4|ja|水棲 [すいせい]
+20625|4|ja|水泳部カノジョは貸出中
 20601|4|ja|水泳部カノジョは貸出中。
 8|4|zh-Hans|水瓶新世纪
 6189|4|ja|水着彼女~THE ANIMATION~
