@@ -1,4 +1,4 @@
-# created: Sun Dec 20 03:00:02 2026
+# created: Mon Dec 21 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -3258,6 +3258,7 @@
 16358|4|fr|Ao Ashi - Playmaker
 19318|2|x-jat|Ao Ashi S2
 19318|1|x-jat|Ao Ashi Season 2
+20626|1|x-jat|Ao Ashi Season 2 (2027)
 20576|2|x-zht|Ao Feng
 826|2|vi|Áo Giáp Vàng
 10385|1|x-jat|Ao Haru Ride
@@ -3299,6 +3300,7 @@
 16358|2|x-jat|Aoashi
 16358|4|de|Aoashi
 19318|4|en|Aoashi Season 2
+20626|4|en|Aoashi Season 2 (2027)
 13900|3|x-jat|aobuta
 14397|3|x-jat|aobuta movie
 17640|3|x-jat|aobuta movie 2
@@ -11051,6 +11053,7 @@
 19584|1|x-jat|Dan Da Dan (2027)
 19584|2|en|Dan Da Dan (2027)
 19060|2|en|Dan Da Dan Season 2
+20627|2|en|Dan Da Dan the Movie
 18920|1|x-zht|Dan Dao Zhizun
 18042|1|x-zht|Dan Dao Zongshi
 1653|4|ja|DAN DOH!!
@@ -18904,6 +18907,7 @@
 4402|1|x-jat|Gekijouban Clannad
 14938|1|x-jat|Gekijouban Collar x Malice: Deep Cover
 16271|1|x-jat|Gekijouban Dakaretai Otoko 1-i ni Odosarete Imasu. Spain Hen
+20627|1|x-jat|Gekijouban Dan Da Dan
 9265|2|x-jat|Gekijouban Danball Senki: Inazuma Eleven GO vs Danball Senki W
 10688|1|x-jat|Gekijouban Date a Live: Mayuri Judgement
 15270|1|x-jat|Gekijouban Deemo: Sakura no Oto - Anata no Kanadeta Oto ga, Ima mo Hibiku
@@ -19097,7 +19101,6 @@
 13941|1|x-jat|Gekijouban Soushuuhen Made in Abyss
 16952|1|x-jat|Gekijouban Soushuuhen Mazica Party
 12439|1|x-jat|Gekijouban Soushuuhen Overlord
-20536|1|x-jat|Gekijouban Spy x Family
 17785|1|x-jat|Gekijouban Spy x Family Code: White
 18564|1|x-jat|Gekijouban SutoPuri: Hajimari no Monogatari - Strawberry School Festival!!!
 17705|1|x-jat|Gekijouban Sword Art Online: Integral Domain
@@ -20742,6 +20745,7 @@
 322|4|en|Green Legend Ran
 3156|2|en|Green Makibao, The Incredible Race Horse
 1055|3|en|Green Wood
+19167|2|en|Green Yuri
 1055|3|x-jat|Greenwood
 14324|1|x-jat|Gregorio
 2235|1|x-jat|Gregory Horror Show
@@ -28174,6 +28178,7 @@
 18419|1|x-jat|Kateikyoushi x ****** 2 The Animation
 18419|2|x-jat|Kateikyoushi x Saimin 2 The Animation
 4747|1|x-jat|Katekyou Hitman Reborn!
+20628|1|x-jat|Katekyou Hitman Reborn! (Shin Project)
 12135|4|de|Kater Tom und die fliegenden Zaubernüsse
 11950|2|tr|Katil B
 679|4|lt|Katino grįžimas
@@ -38332,6 +38337,7 @@
 7051|2|en|My Favorite Fairy Tales (2)
 18948|2|en|My Female Disciples Are Big Cheeses
 12554|4|en|My First Girlfriend Is a Gal
+12554|4|de|My First Girlfriend Is a Gal
 15387|2|en|My Former Delinquent Stepsister is A Nursing Mother
 10322|2|en|My Friend Bernard
 16026|4|en|My Friend`s Little Sister Has It In for Me!
@@ -52643,7 +52649,8 @@
 20535|2|en|Spy x Family Season 4
 18677|4|de|SPY x FAMILY Staffel 3
 18677|2|it|Spy x Family Stagione 3
-20536|2|en|Spy x Family the Movie
+20536|2|en|Spy x Family the Movie 2
+20536|1|x-jat|Spy x Family the Movie 2
 16947|4|th|SPY x FAMILY ซีซั่น 2
 18933|4|en|Spy x Sect
 19740|4|en|Spy x Sect (2025)
@@ -52656,6 +52663,7 @@
 17061|2|en|SPY×FAMILY Part 2
 17784|2|en|SPY×FAMILY Season 2
 17784|2|ja|SPY×FAMILY Season 2
+20536|4|ja|SPY×FAMILY THE MOVIE 2
 17061|4|zh-Hant|SPY×FAMILY 間諜家家酒
 17785|4|zh-Hant|SPY×FAMILY 間諜家家酒 CODE: White
 18677|4|zh-Hant|SPY×FAMILY 間諜家家酒 Season 3
@@ -54410,7 +54418,10 @@
 3112|3|x-jat|TANK
 19952|4|ja|TANK CHAIR
 19952|1|x-jat|Tank Chair
+20630|1|x-jat|Tank Chair Season 2
+20630|4|ja|TANK CHAIR SEASON2
 19952|6|ja|TANK CHAIR-戦車椅子-
+20630|6|ja|TANK CHAIR-戦車椅子- SEASON2
 643|2|en|Tank Knights Portriss
 786|2|en|Tank Police
 3112|2|en|Tank Police Team TANK S.W.A.T. 01
@@ -76253,6 +76264,7 @@
 8110|2|ja|アオーク
 16358|4|ja|アオアシ
 19318|4|ja|アオアシ Season2
+20626|4|ja|アオアシ Season2 (2027)
 12322|4|ja|あおおに ~じ・あにめぇしょん~
 7938|4|ja|アオス
 17401|4|ja|アオゾラ
@@ -87080,7 +87092,6 @@
 16180|4|ja|劇場版 Re:cycle of the PENGUINDRUM
 11197|4|ja|劇場版 selector destructed WIXOSS
 12797|4|ja|劇場版 SERVAMP -Alice in the Garden-
-20536|4|ja|劇場版 SPY×FAMILY
 17785|4|ja|劇場版 SPY×FAMILY CODE: White
 8805|4|ja|劇場版 TIGER & BUNNY
 2189|4|ja|劇場版 XXX HOLiC 真夏ノ夜ノ夢
@@ -87293,6 +87304,7 @@
 17310|4|ja|劇場版シティーハンター 天使の涙
 18564|4|ja|劇場版すとぷり はじまりの物語~Strawberry School Festival!!!~
 349|4|ja|劇場版スレイヤーズ
+20627|4|ja|劇場版ダンダダン
 18324|4|ja|劇場版チェンソーマン レゼ篇
 10688|4|ja|劇場版デート・ア・ライブ 万由里ジャッジメント
 8374|4|ja|劇場版テニスの王子様 英国式庭球城決戦!
@@ -89924,6 +89936,7 @@
 274|4|zh-Hans|婆娑罗
 19625|4|zh-Hans|婚姻剧毒
 19625|4|zh-Hant|婚姻劇毒
+18559|4|zh-Hant|婚戒物語 第二季
 17826|4|zh-Hans|婚戒物语
 18559|4|zh-Hans|婚戒物语 第二季
 17592|4|ja|婚約破棄された令嬢を拾った俺が, イケナイことを教え込む
@@ -90253,6 +90266,7 @@
 5070|4|ja|家庭教師のおねえさん THE ANIMATION~Hの偏差値あげちゃいます~
 7849|2|ja|家庭教師のおねえさん2 THE ANIMATION
 7849|4|ja|家庭教師のおねえさん2 THE ANIMATION~Hの偏差値あげちゃいます~
+20628|4|ja|家庭教師ヒットマンREBORN! (新プロジェクト)
 17042|4|ja|家族のはなし
 2302|4|ja|家族ロビンソン漂流記ふしぎな島のフローネ
 14213|4|zh-Hans|家有女友
