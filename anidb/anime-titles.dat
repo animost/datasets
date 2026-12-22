@@ -1,4 +1,4 @@
-# created: Mon Dec 21 03:00:02 2026
+# created: Tue Dec 22 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -184,6 +184,7 @@
 19003|4|ja|「1分間だけ触れてもいいよ...」シェアハウスの秘密ルール.
 17490|4|ja|「2.43　清陰高校男子バレー部」ミニアニメ　バレーボール講座編
 8149|4|zh-Hans|「C」
+20632|4|ja|「Fate/Grand Order」11th Anniversary Movie -Cosmos in the Lostbelt-
 9043|4|zh-Hans|「K」
 13066|4|ja|「Magical Music Train 」
 20497|4|ja|「アニメガタリ」×「攻殻機動隊 新劇場版」コラボ映像
@@ -5438,6 +5439,7 @@
 15147|2|en|Battle Through The Heavens 3
 16179|2|en|Battle Through The Heavens 4
 17052|2|en|Battle Through The Heavens 5
+20564|2|en|Battle Through the Heavens Movie Duel of the Two Dou Emperors
 20564|2|en|Battle Through the Heavens Movie: Battle of the Two Emperors
 14874|2|en|Battle Through the Heavens Special II - Song of Desert
 16566|2|en|Battle Through The Heavens Three Year Agreement
@@ -16676,6 +16678,7 @@
 14238|4|ja|Fate/Grand Order -絶対魔獣戦線バビロニア-
 18092|4|ja|Fate/Grand Order -絶対魔獣戦線バビロニア- 総集編
 15461|4|zh-Hans|Fate/Grand Order -终局特异点 冠位时间神殿所罗门-
+20632|1|x-jat|Fate/Grand Order 11th Anniversary Movie: Cosmos in the Lostbelt
 14238|4|en|Fate/Grand Order Absolute Demonic Front: Babylonia
 13644|1|x-jat|Fate/Grand Order x Himuro no Tenchi: 7-nin no Saikyou Ijin Hen
 13644|2|en|Fate/Grand Order x Ice Chamber of Heaven and Earth: 7 Strongest Men
@@ -37098,6 +37101,7 @@
 14941|2|fr|Mob Psycho 100: La première excursion du bureau ~ Le voyage apaisant ~
 14941|4|en|Mob Psycho 100: Spirits and Such Company Trip - A Journey That Mends the Heart and Heals the Soul
 14941|2|en|Mob Psycho 100: The Spirits and Such Consultation Office`s First Company Outing - A Healing Trip That Warms the Heart
+20631|1|x-jat|Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita no ni Doushite Kou Natta
 61|2|en|Mobile Armored Riot Police
 61|2|en|Mobile Armoured Riot Police
 247|2|en|Mobile Armoured Riot Police Stand Alone Complex
@@ -43037,6 +43041,10 @@
 12636|2|fr|Péchés & captivité : liens brisées de jeunes filles princières
 7337|1|x-jat|Pecola
 7337|4|hu|Pecola
+16866|2|en|Peculiar Kin
+16867|2|en|Peculiar Kin 2
+16868|2|en|Peculiar Kin 3
+16869|2|en|Peculiar Kin 4
 2686|3|en|PEDF
 9457|2|en|Peephole
 15114|2|en|Peeping Girl
@@ -58548,7 +58556,7 @@
 17878|4|de|Tränke sind mein Lebenselixier!
 19784|4|en|Transcend Evolution
 13802|2|en|Transcend the Gods
-18370|2|en|Transcending the Nine Heavens
+18370|4|en|Transcending the Nine Heavens
 20266|2|en|Transcending time and space to become an immortal emperor, the system is 80,000 years late
 9558|1|x-jat|Transfer
 9558|4|ja|Transfer
@@ -63573,6 +63581,10 @@
 7036|3|en|yugiohmovie2
 10963|3|en|yugiohmovie3
 2061|3|x-jat|yugiou
+16866|2|en|Yugo Lala
+16867|2|en|Yugo Lala 2
+16868|2|en|Yugo Lala 3
+16869|2|en|Yugo Lala 4
 1429|2|en|Yugo Negotiator
 1429|4|en|Yugo The Negotiator
 2766|3|x-jat|yugx
@@ -83851,6 +83863,7 @@
 14941|4|ja|モブサイコ100 第一回霊とか相談所慰安旅行~ココロ満たす癒やしの旅~
 17796|3|ja|モブせか2
 17996|4|ja|モブ皇帝
+20631|4|ja|モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～
 2500|4|ja|もみじ
 18600|4|ja|もめんたりー・リリィ
 194|4|ja|ももいろシスターズ
