@@ -1,4 +1,4 @@
-# created: Tue Dec 22 03:00:01 2026
+# created: Wed Dec 23 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -10224,6 +10224,7 @@
 17237|3|en|cote s3
 11130|2|pt|Cotidiano com Garotas Monstro
 11926|2|pt|Cotidiano com Garotas Monstro OVA
+16971|3|en|COTN
 1|3|en|CotS
 14221|3|x-jat|CotS
 16554|1|x-jat|Cotton Candy Ei-Ei-Oh!
@@ -13656,6 +13657,7 @@
 1119|4|en|Dororo
 8770|1|x-jat|Dororo
 13946|4|it|Dororo
+13946|4|fr|Dororo
 1119|2|x-jat|Dororo (1969)
 13946|1|x-jat|Dororo (2019)
 13946|4|en|Dororo (2019)
@@ -25364,6 +25366,7 @@
 17741|2|en|In the end, the Witch and that Customer
 16966|4|en|In the Heart of Kunoichi Tsubaki
 16069|4|en|In the Land of Leadale
+16069|4|fr|In the Land of Leadale
 16069|4|de|In the Land of Leadale
 19502|4|en|In the Name of Ying Tai
 14233|4|en|In This Corner (and Other Corners) of the World
@@ -31769,7 +31772,7 @@
 9749|4|fr|Le Fruit de la Grisaia
 9235|4|fr|Le garçon d`à côté
 10967|4|fr|Le garçon et la bête
-13545|4|fr|Le Garçon et le Héron
+13545|4|fr|Le garçon et le héron
 17318|2|fr|Le gigolo attitré de l’Académie pour filles Seika
 14990|2|fr|Le grand escroc
 18001|4|fr|Le Grand Magasin
@@ -38051,6 +38054,7 @@
 9325|1|x-jat|Mukougaoka Chisato wa Tada Mitsumeteita no Datta
 9325|2|en|Mukougaoka Chisato Was Only Gazing
 6889|1|x-jat|Muku no Ki no Hanashi
+20633|1|x-jat|Mukuchi de Bakunyuu na Neko-kei Osananajimi ga Ura de wa Hatsujou Dosukebe Mode de Ore ni Natsuite Kurunda ga!?
 18254|1|x-jat|Mukuwarenakatta Murabito A, Kizoku ni Hirowarete Dekiai Sareru Ue ni, Jitsu wa Motteita Densetsu-kyuu no Kami Skill mo Kakusei Shita
 15815|1|x-jat|Mulan: Heng Kong Chu Shi
 19948|4|en|Multi-mind Mayhem
@@ -43243,6 +43247,7 @@
 13947|1|x-jat|Pet
 13947|4|ja|pet
 13947|4|en|Pet
+13947|4|fr|Pet
 8296|1|x-jat|Pet Life
 209|1|x-jat|Pet Shop of Horrors
 209|4|fr|Pet Shop of Horrors
@@ -60500,6 +60505,7 @@
 13945|4|tr|VINLAND SAGA
 13945|1|x-jat|Vinland Saga
 13945|4|en|Vinland Saga
+13945|4|fr|Vinland Saga
 16426|1|x-jat|Vinland Saga Season 2
 16426|4|en|Vinland Saga Season 2
 13945|4|vi|VINLAND SAGA: Bản hùng ca Viking
@@ -95616,6 +95622,7 @@
 926|4|ja|無人島物語XX
 1122|4|ja|無人惑星サヴァイヴ
 19362|4|ja|無人駅 The Animation
+20633|4|ja|無口で爆乳な猫系幼馴染が裏では発情ドスケベモードで俺に懐いてくるんだが!?
 19183|4|ja|無名の人生
 19637|2|zh|無尾熊繪日記
 11500|4|ja|無彩限のファントム・ワールド
