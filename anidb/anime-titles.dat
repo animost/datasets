@@ -1,4 +1,4 @@
-# created: Wed Dec 23 03:00:01 2026
+# created: Thu Dec 24 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -1187,6 +1187,7 @@
 20606|2|en|A Reincarnated Witch Spells Doom
 17944|4|en|A Returner`s Magic Should Be Special
 18345|4|en|A Returner`s Magic Should Be Special (2026)
+20635|2|en|A Returner`s Magic Should Be Special 3
 18345|2|en|A Returner`s Magic Should be Special Season 2
 3|4|pt|A Revolta dos Humanos - 3x3 Olhos
 17583|4|hu|A romantikus gyilkos
@@ -25130,6 +25131,7 @@
 4870|2|x-jat|Ikkitousen 2
 5749|2|x-jat|Ikkitousen 3
 7219|2|x-jat|Ikkitousen 4
+20634|1|x-jat|Ikkitousen: Archetype Advent
 4870|1|x-jat|Ikkitousen: Dragon Destiny
 10812|1|x-jat|Ikkitousen: Extravaganza Epoch
 5749|1|x-jat|Ikkitousen: Great Guardians
@@ -28854,6 +28856,7 @@
 17944|3|x-jat|kikansha (2023)
 17944|1|x-jat|Kikansha no Mahou wa Tokubetsu Desu
 18345|1|x-jat|Kikansha no Mahou wa Tokubetsu Desu (2026)
+20635|1|x-jat|Kikansha no Mahou wa Tokubetsu Desu 3
 7456|1|x-jat|Kikansha Yaemon
 2219|1|x-jat|Kikansha Yaemon: D51 no Daibouken
 2219|2|x-jat|Kikanshaemon D51 no Dai Boken
@@ -46612,6 +46615,7 @@
 18760|4|en|Reincarnated as a Neglected Noble: Raising My Baby Brother with Memories from My Past Life
 16785|4|en|Reincarnated as a Sword
 17789|4|en|Reincarnated as a Sword II
+20636|2|en|Reincarnated as a Sword III
 17789|2|en|Reincarnated as a Sword Season 2
 18437|2|en|Reincarnated as the Daughter of the Legendary Hero and the Queen of Spirits
 19943|4|en|Reincarnated in a World of Roleplaying Game Dan-Katsu: A Gamer Starts a New Game of "Advices to Progress Through the Dungeons"
@@ -55018,6 +55022,7 @@
 19217|1|x-jat|Tensei Shitara Dragon no Tamago Datta: Saikyou Igai Mezasanee
 16785|1|x-jat|Tensei Shitara Ken Deshita
 17789|1|x-jat|Tensei Shitara Ken Deshita II
+20636|1|x-jat|Tensei Shitara Ken Deshita III
 17789|2|x-jat|Tensei shitara Ken deshita S2
 13871|1|x-jat|Tensei Shitara Slime Datta Ken
 14526|1|x-jat|Tensei Shitara Slime Datta Ken (2019)
@@ -55031,6 +55036,7 @@
 20052|2|x-jat|Tensei Shitara Slime Datta Ken 4th Season Part 2
 18884|1|x-jat|Tensei Shitara Slime Datta Ken Dai 4 Ki
 20052|1|x-jat|Tensei Shitara Slime Datta Ken Dai 4 Ki (2027)
+20638|1|x-jat|Tensei Shitara Slime Datta Ken Dai 4 Ki (2028)
 20052|2|x-jat|Tensei Shitara Slime Datta Ken Dai 4 Ki Dai 3 Cour
 18885|2|x-jat|Tensei shitara Slime Datta Ken Movie 2 - Soukai no Namida-hen
 14526|2|x-jat|Tensei Shitara Slime Datta Ken OAD
@@ -55275,6 +55281,7 @@
 17709|4|en|That Time I Got Reincarnated as a Slime (2024)
 18884|4|en|That Time I Got Reincarnated as a Slime (2026)
 20052|4|en|That Time I Got Reincarnated as a Slime (2027)
+20638|2|en|That Time I Got Reincarnated as a Slime (2028)
 14767|2|en|That Time I Got Reincarnated as a Slime 2nd Season
 16776|4|es|That Time I Got Reincarnated as a Slime la película: El vínculo escarlata
 18885|4|es|That Time I Got Reincarnated as a Slime La Película: Lágrimas del mar celeste
@@ -56250,6 +56257,7 @@
 19154|2|en|The Laid Off Demon King
 19881|4|en|The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life
 19881|4|de|The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life
+20637|2|en|The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Thug Arc
 158|2|en|The Lament of an Otherwise Healthy Girl
 19017|2|en|The Land of Anger
 17534|4|en|The Land of Miracles
@@ -58917,6 +58925,7 @@
 5568|1|x-jat|Tsuide ni Tonchinkan
 18782|3|x-jat|Tsuihou Hakuma Doushi
 19881|1|x-jat|Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life o Ouka Suru. Ore wa Buki dake Janaku, Arayuru Mono ni "Kyouka Point" o Fuyo Dekirushi, Ore no Ishi de Itsu demo Kouka o Kaijo Dekiru Kedo, Nokotta Hitotachi Daijoubu?
+20637|1|x-jat|Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life o Ouka Suru. Ore wa Buki dake Janaku, Arayuru Mono ni "Kyouka Point" o Fuyo Dekirushi, Ore no Ishi de Itsu demo Kouka o Kaijo Dekiru Kedo, Nokotta Hitotachi Daijoubu? Hangure Hen
 20234|1|x-jat|Tsuihou Sareta Shounin wa Kin no Chikara de Sekai o Sukuu
 18854|1|x-jat|Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru
 18854|2|x-jat|Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru
@@ -84831,6 +84840,7 @@
 10273|4|zh-Hant|一週的朋友。
 10273|4|ja|一週間フレンズ.
 618|4|ja|一騎当千
+20634|4|ja|一騎当千 Archetype Advent
 4870|4|ja|一騎当千 Dragon Destiny
 10812|4|ja|一騎当千 Extravaganza Epoch
 5749|4|ja|一騎当千 Great Guardians
@@ -90929,6 +90939,7 @@
 9857|4|ja|帰宅部活動記録
 17944|4|ja|帰還者の魔法は特別です
 18345|4|ja|帰還者の魔法は特別です (2026)
+20635|4|ja|帰還者の魔法は特別です 3
 13004|4|zh-Hant|帶著智慧型手機闖蕩異世界。
 18814|2|zh-Hant|常軌脫離creative
 18814|4|zh-Hans|常轨脱离
@@ -99785,10 +99796,12 @@
 17873|4|ja|転生したらスライムだった件 コリウスの夢
 18884|4|ja|転生したらスライムだった件 第4期
 20052|4|ja|転生したらスライムだった件 第4期 (2027)
+20638|4|ja|転生したらスライムだった件 第4期 (2028)
 20052|2|ja|転生したらスライムだった件 第4期 第3クール
 15457|4|ja|転生したらスライムだった件 転スラ日記
 19217|4|ja|転生したらドラゴンの卵だった~最強以外目指さねぇ~
 16785|4|ja|転生したら剣でした
+20636|4|ja|転生したら剣でした III
 17789|4|ja|転生したら剣でしたII
 17702|4|ja|転生したら第七王子だったので, 気ままに魔術を極めます
 18694|4|ja|転生したら第七王子だったので, 気ままに魔術を極めます 第2期
@@ -99993,6 +100006,7 @@
 7229|4|zh-Hans|迷途猫OVER RUN
 7229|2|zh-Hans|迷途猫Overrun!
 19881|4|ja|追放されたチート付与魔術師は気ままなセカンドライフを謳歌する. ~俺は武器だけじゃなく, あらゆるものに『強化ポイント』を付与できるし, 俺の意思でいつでも効果を解除できるけど, 残った人たち大丈夫?~
+20637|4|ja|追放されたチート付与魔術師は気ままなセカンドライフを謳歌する. ~俺は武器だけじゃなく, あらゆるものに『強化ポイント』を付与できるし, 俺の意思でいつでも効果を解除できるけど, 残った人たち大丈夫?~ 半グレ編
 20234|4|ja|追放された商人は金の力で世界を救う
 18854|4|ja|追放された転生重騎士はゲーム知識で無双する
 18782|3|ja|追放白魔導師
