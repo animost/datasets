@@ -1,4 +1,4 @@
-# created: Fri Dec 25 03:00:01 2026
+# created: Sat Dec 26 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -943,7 +943,7 @@
 6460|4|en|A Certain Scientific Railgun
 6460|4|pl|A Certain Scientific Railgun
 14441|2|en|A Certain Scientific Railgun 3
-19161|2|en|A Certain Scientific Railgun 4
+19161|2|en|A Certain Scientific Railgun F
 7975|2|en|A Certain Scientific Railgun OVA
 9484|4|en|A Certain Scientific Railgun S
 9484|4|pl|A Certain Scientific Railgun S
@@ -4142,6 +4142,7 @@
 4607|2|en|Atagoal is Cat`s Forest
 4607|1|x-jat|Atagoal wa Neko no Mori
 9541|4|pl|Atak Tytanów
+10944|4|pl|Atak Tytanów Sezon 2
 1210|1|x-jat|Atama Yama
 1210|2|pl|Atama yama: Góra głowa
 9541|4|es|Ataque a los Titanes
@@ -10874,11 +10875,15 @@
 16541|1|x-zht|Da Zhu Zai
 18028|1|x-zht|Da Zhu Zai Nian Fan
 19893|1|x-zht|Da Zhu Zai Nian Fan 2
+20639|1|x-zht|Da Zhu Zai Nian Fan 3
 19893|2|en|Da Zhuzai (2023) 2nd Season
+20639|2|x-zht|Da Zhuzai (2023) 3rd Season
 18028|2|x-zht|Da Zhuzai 3D
 19893|2|en|Da Zhuzai 3D 2nd Season
+20639|2|en|Da Zhuzai 3D 3rd Season
 18028|2|x-zht|Da Zhuzai: Nian Fan
 19893|2|x-zht|Da Zhuzai: Nian Fan 2
+20639|2|x-zht|Da Zhuzai: Nian Fan 3
 16703|1|x-zht|Da Zuiba Dudu
 561|3|x-jat|DA02
 351|1|x-jat|Daa! Daa! Daa!
@@ -17143,6 +17148,7 @@
 17771|2|en|Firefighter! Daigo of Fire Company M: The Orange of National Salvation
 9641|2|en|Fireflies
 19823|4|en|Firefly Wedding
+20641|2|en|Firefly Wedding (2027)
 637|1|x-jat|Firestorm
 637|4|ja|FIRESTORM ファイアーストーム
 12605|4|es|Fireworks
@@ -23130,6 +23136,7 @@
 17441|2|x-jat|Hibike! Euphonium: Ensemble Contest-hen
 14935|2|x-jat|Hibike! Euphonium: Kumiko 3 Nensei Hen
 10101|1|x-jat|Hibike! Wadaiko
+20640|1|x-jat|Hibiku Kokoro no Yume
 19083|3|x-jat|hibimeshi
 17139|1|x-jat|Hidamari no Ie
 1508|1|x-jat|Hidamari no Ki
@@ -24055,6 +24062,7 @@
 332|1|x-jat|Hotaru no Haka
 9641|1|x-jat|Hotaru no Mure
 19823|1|x-jat|Hotaru no Yomeiri
+20641|1|x-jat|Hotaru no Yomeiri (2027)
 8289|1|x-jat|Hotarubi no Mori e
 8289|2|x-jat|Hotarubi no Mori he
 2450|4|de|Hotaruko
@@ -35091,6 +35099,7 @@
 16102|3|x-jat|maogaku s3
 16894|1|x-zht|Maomao De Gushi
 18562|3|x-unk|maomao2
+19444|2|x-unk|Maomao3
 19398|3|x-jat|maomusu
 14391|3|x-jat|maorito
 18167|2|x-jat|Maorito 2
@@ -55255,6 +55264,7 @@
 642|3|x-jat|TGQ
 18028|3|en|TGR
 19893|3|en|TGR 2
+20639|3|en|TGR 3
 4151|3|en|TGWLTT
 414|3|x-jat|th
 2404|3|x-jat|th rmm
@@ -56005,9 +56015,12 @@
 16541|2|en|The Great Ruler
 18028|2|en|The Great Ruler (2023)
 19893|4|en|The Great Ruler 2
+20639|4|en|The Great Ruler 3
 18028|2|en|The Great Ruler 3D
 19893|2|en|The Great Ruler 3D 2nd Season
+20639|2|en|The Great Ruler 3rd Season
 19893|2|en|The Great Ruler S2
+20639|2|en|The Great Ruler S3
 19994|2|en|The Great Sage Riddle`s Time Reversal
 19994|4|en|The Great Sage Ryddel and the Hands of Time
 2228|2|en|The Great Space War: Dangard Ace
@@ -57852,7 +57865,7 @@
 6460|1|x-jat|Toaru Kagaku no Railgun
 14441|2|x-jat|Toaru Kagaku no Railgun (2020)
 14441|2|x-jat|Toaru Kagaku no Railgun 3
-19161|1|x-jat|Toaru Kagaku no Railgun 4
+19161|1|x-jat|Toaru Kagaku no Railgun F
 7975|2|x-jat|Toaru Kagaku no Railgun OVA
 9484|1|x-jat|Toaru Kagaku no Railgun S
 10453|2|x-jat|Toaru Kagaku no Railgun S OVA
@@ -80858,7 +80871,6 @@
 5975|5|ja|とあるまじゅつのインデックス
 19159|4|ja|とある暗部の少女共棲
 14440|4|ja|とある科学の一方通行
-19161|4|ja|とある科学の超電磁砲 4
 6460|4|ja|とある科学の超電磁砲[レールガン]
 7975|2|ja|とある科学の超電磁砲[レールガン] OVA
 7975|4|ja|とある科学の超電磁砲[レールガン] 御坂さんはいま注目の的ですから
@@ -80867,6 +80879,7 @@
 10453|2|ja|とある科学の超電磁砲[レールガン]S OVA
 10453|4|ja|とある科学の超電磁砲[レールガン]S 大事なことはぜんぶ銭湯に教わった
 14441|4|ja|とある科学の超電磁砲[レールガン]T
+19161|4|ja|とある科学の超電磁砲F
 9484|2|ja|とある科学の超電磁砲S
 9888|4|ja|とある飛空士への恋歌
 7478|4|ja|とある飛空士への追憶
@@ -83128,6 +83141,7 @@
 9913|4|ja|ホタルかがやく
 17367|4|ja|ほたるこい
 19823|4|ja|ホタルの嫁入り
+20641|4|ja|ホタルの嫁入り (2027)
 9641|4|ja|ほたるの群れ
 13514|4|ja|ポチっと発明 ピカちんキット
 13182|4|ja|ぽちはな
@@ -89038,11 +89052,15 @@
 16699|4|zh-Hans|大世界
 16541|4|zh-Hans|大主宰
 18028|2|zh-Hans|大主宰 年番1
-19893|2|x-zht|大主宰 年番2
+19893|2|zh-Hans|大主宰 年番2
+20639|2|zh-Hans|大主宰 年番3
+20639|2|zh-Hans|大主宰 第三季
 19893|2|zh-Hans|大主宰 第二季
-19893|2|x-zht|大主宰2
+19893|2|zh-Hans|大主宰2
+20639|2|zh-Hans|大主宰3
 18028|4|zh-Hans|大主宰年番
 19893|4|zh-Hans|大主宰年番2
+20639|4|zh-Hans|大主宰年番3
 15697|4|ja|大人にゃ恋の仕方がわからねぇ!
 9559|4|ja|大人女子のアニメタイム 2
 8208|4|ja|大人女子のアニメタイム「川面を滑る風」
@@ -101354,6 +101372,7 @@
 1165|4|ja|音響生命体ノイズマン
 19038|4|zh-Hant|章魚嗶的原罪
 19038|4|zh-Hans|章鱼哔的原罪
+20640|4|ja|響く心の夢
 10889|4|ja|響け! ユーフォニアム
 11746|4|ja|響け! ユーフォニアム 2
 14935|2|ja|響け! ユーフォニアム 久美子3年生編
