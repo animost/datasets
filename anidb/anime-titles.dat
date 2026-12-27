@@ -1,4 +1,4 @@
-# created: Sat Dec 26 03:00:02 2026
+# created: Sun Dec 27 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -1239,6 +1239,7 @@
 702|4|en|A Tail of Two Sisters
 5612|2|en|A Tale of Seven Cities - the Arctic Front
 19201|4|en|A Tale of the Secret Saint
+20645|2|en|A Tale of the Secret Saint 2
 14045|1|x-zht|A Tang Qiyu
 335|4|hu|A Tenger Zúgása
 18321|4|en|A Terrified Teacher at Ghoul School!
@@ -6280,6 +6281,8 @@
 12665|1|x-jat|Black Clover (2017)
 12665|2|x-unk|Black Clover (TV)
 19433|1|x-jat|Black Clover 2nd Season
+20644|1|x-jat|Black Clover Final Season
+20644|2|en|Black Clover Final Season
 19433|2|en|Black Clover S2
 19433|4|en|Black Clover Second Season
 19433|4|de|Black Clover Staffel 2
@@ -21000,6 +21003,7 @@
 19533|1|x-jat|Guilty Hole
 19533|4|en|Guilty Hole ~ Room of Guilty Pleasure
 19357|1|x-zht|Guimi Zhi Zhu
+20642|1|x-zht|Guimi Zhi Zhu: Wu Mian Ren Pian
 19357|2|x-zht|Guimi Zhi Zhu: Xiaochou Pian
 6331|1|x-jat|Guin Saga
 6331|4|en|Guin Saga
@@ -32827,6 +32831,7 @@
 1235|2|en|Lord of Lords Ryu Knight: Adeu`s Legend II
 19357|4|en|Lord of Mysteries
 19357|4|de|Lord of Mysteries
+20642|4|en|Lord of Mysteries Season 2
 17126|2|en|Lord of Planet
 18999|2|en|Lord of Planet 2
 18999|2|en|Lord of Planet 2nd Season
@@ -39652,6 +39657,8 @@
 12819|4|en|New Game!!
 12819|4|zh-Hans|NEW GAME!!
 1838|4|en|New Getter Robo
+20643|1|x-jat|New Glass: The Movie
+20643|4|ja|New Glass: The Movie
 16309|4|en|New Gods: Nezha Reborn
 17136|2|en|New Gods: Yang Jian
 1751|2|en|New Grimm Masterpiece Playhouse
@@ -55030,6 +55037,7 @@
 20606|1|x-jat|Tensei Majo wa Horobi o Tsugeru
 17569|1|x-jat|Tensei Oujo to Tensai Reijou no Mahou Kakumei
 19201|1|x-jat|Tensei Shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu
+20645|1|x-jat|Tensei Shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu 2
 17702|2|x-jat|Tensei Shitara Dai Nana Ōji Datta no de, Kimama ni Majutsu o Kiwamemasu
 17702|1|x-jat|Tensei Shitara Dai Nana Ouji Datta no de, Kimama ni Majutsu o Kiwamemasu
 18694|1|x-jat|Tensei Shitara Dai Nana Ouji Datta no de, Kimama ni Majutsu o Kiwamemasu Dai 2 Ki
@@ -82681,6 +82689,7 @@
 12351|4|ja|ブラッククローバー
 12665|4|ja|ブラッククローバー (2017)
 19433|4|ja|ブラッククローバー 2nd Season
+20644|4|ja|ブラッククローバー Final Season
 2544|4|ja|ブラックジャック
 2389|4|ja|ブラックジャック (2004)
 2672|2|ja|ブラックジャック スペシャル ~命をめぐる4つの奇跡~
@@ -99830,6 +99839,7 @@
 17702|4|ja|転生したら第七王子だったので, 気ままに魔術を極めます
 18694|4|ja|転生したら第七王子だったので, 気ままに魔術を極めます 第2期
 19201|4|ja|転生した大聖女は, 聖女であることをひた隠す
+20645|4|ja|転生した大聖女は, 聖女であることをひた隠す 2
 12934|4|ja|転生剣奴の子づくり闘技場[ハーレムコロッセオ]
 12934|2|ja|転生剣奴の子作り闘技場
 12934|2|ja|転生剣奴の子作り闘技場(ハーレムコロッセオ)
