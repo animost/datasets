@@ -1,4 +1,4 @@
-# created: Sun Dec 27 03:00:01 2026
+# created: Mon Dec 28 03:00:01 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -1428,6 +1428,7 @@
 10745|4|fr|Absolute Duo
 10745|4|en|Absolute Duo
 2840|2|en|Absolute Justice Love Pheromone
+20646|4|en|Absolute Resonance
 9346|2|en|Absolute Whiteness: Magical Girl
 4486|2|en|Absolutely Invincible Raijin-Oh
 5674|2|en|Absolutely Lovely Children
@@ -3283,6 +3284,7 @@
 8148|2|x-jat|Ao no Futsumashi
 18278|1|x-jat|Ao no Hako
 19249|1|x-jat|Ao no Hako (2026)
+20647|1|x-jat|Ao no Hako Season 3
 10934|1|x-jat|Ao no Kanata no Four Rhythm
 18193|1|x-jat|Ao no Miburo
 19258|2|x-jat|Ao no Miburo S2
@@ -6701,6 +6703,7 @@
 18278|4|my|Blue Box
 19249|4|en|Blue Box (2026)
 19249|2|en|Blue Box Season 2
+20647|2|en|Blue Box Season 3
 3515|1|x-jat|Blue Butterfly Fish
 15069|4|en|Blue Cat
 2154|2|en|Blue Comet SPT Layzner
@@ -9242,6 +9245,7 @@
 19649|1|x-jat|Chou Jun! Choujou-senpai
 14308|4|es-419|Chou Kadou Girl - Súper Chica Móvil 1/6
 14308|1|x-jat|Chou Kadou Girl 1/6
+20648|1|x-jat|Chou Kaguya Meshi!
 19701|1|x-jat|Chou Kaguya-hime!
 2577|1|x-jat|Chou Kidou Densetsu DinaGiga
 11676|1|x-jat|Chou Kidou Gaiku: Kashiwa-no-Ha
@@ -48562,6 +48566,7 @@
 16635|1|x-zht|San San Di Shenghuo Guoran You Wenti
 18842|1|x-zht|San Shaonu
 17778|1|x-zht|San Ti
+20649|1|x-zht|San Ti Duanpian Ji: Pingxing Zhi Jing
 19759|2|x-zht|San Xian Lun Hui
 18585|2|x-zht|San Xiu Zhi Wang
 18585|1|x-zht|San Xiuzhi Wang
@@ -50602,7 +50607,6 @@
 5084|1|x-jat|Shining Tears X Wind
 5084|4|en|Shining Tears X Wind
 15840|1|x-jat|Shinizokonai Kakarichou
-19822|2|ja|Shinja Zero
 19822|1|x-jat|Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku
 2665|2|x-jat|Shinjin Tour Conductor
 2665|1|x-jat|Shinjin Tour Conductor Rina
@@ -60997,6 +61001,7 @@
 18127|1|x-zht|Wan Sheng Jie 4
 2202|1|x-jat|Wan Wan Chuushingura
 4124|2|x-jat|Wan Wan Serepuu Sore Yuke! Tetsunoshin
+20646|1|x-zht|Wan Xiang Zhi Wang
 17126|1|x-zht|Wan Yu Feng Shen
 18999|1|x-zht|Wan Yu Feng Shen 2
 18999|2|x-zht|Wan Yu Feng Shen 2nd Season
@@ -61323,6 +61328,7 @@
 19054|4|en|Welcome to the Outcast`s Restaurant!
 7231|4|de|Welcome to the Space Show
 7231|4|en|Welcome to the Space Show
+20463|2|fr|Welcome to Yu-hachi`s House!
 8988|2|en|Welcome, Aliens
 14241|2|en|Welcome, Chitose-chan
 13550|2|en|Welcome! to the Forest of Lewd Elves
@@ -76324,6 +76330,7 @@
 17401|4|ja|アオゾラ
 18278|4|ja|アオのハコ
 19249|4|ja|アオのハコ (2026)
+20647|4|ja|アオのハコ Season3
 10385|4|ja|アオハライド
 10626|4|ja|アオハライド OAD
 17574|4|ja|アオハルスナッチ
@@ -84993,6 +85000,7 @@
 20476|4|zh-Hans|万界至尊
 20477|2|zh-Hans|万界至尊 第三季
 20477|4|zh-Hans|万界至尊 第二季
+20646|4|zh-Hans|万相之王
 15576|4|ja|万聖街
 19302|4|zh-Hans|万能恋爱杂货店
 167|4|ja|万能文化猫娘
@@ -85010,6 +85018,7 @@
 11589|4|zh|三个和尚
 8830|4|zh-Hans|三人行必有我妹
 17778|4|zh-Hans|三体
+20649|4|zh-Hans|三体短篇集：平行之境
 6693|4|ja|三公と蛸~百万両珍騒動~
 15613|4|zh-Hans|三剑豪之半面人
 11880|4|ja|三匹の小熊さん
@@ -87997,6 +88006,7 @@
 2328|4|zh-Hant|名偵探柯南：銀翼的奇術師
 13605|4|zh-Hant|名偵探柯南：零的執行人
 16842|4|zh-Hant|名偵探柯南：零的日常
+19551|4|zh-Hant|名偵探柯南：高速公路的墮天使
 17334|4|zh-Hant|名偵探柯南：黑鐵的魚影
 10132|4|ja|名前... それは燃えるいのち
 14849|4|ja|名探偵ゴードン
@@ -99565,6 +99575,7 @@
 11953|4|zh-Hans|超·少年侦探团NEO
 4099|4|ja|超·時·空·ロ·マ·ネ·ス·ク Samy MISSING・99
 475|4|ja|超GALS! 寿蘭
+20648|4|ja|超かぐやメシ!
 19701|4|ja|超かぐや姫!
 2140|4|ja|超くせになりそう
 5248|4|ja|超スーパーカー ガッタイガー
