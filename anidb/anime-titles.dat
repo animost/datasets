@@ -1,4 +1,4 @@
-# created: Tue Dec 29 03:00:01 2026
+# created: Wed Dec 30 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -11965,6 +11965,7 @@
 6284|2|lt|Demonų Valdovai
 4776|4|hu|Démonvadászok - Devil May Cry
 19751|2|x-jat|Demonzu Kuresto
+20651|1|x-jat|DemVAMPS
 17026|4|da|Den imaginære
 17026|4|no|Den imaginære
 4345|4|en|Den-noh Coil
@@ -37369,6 +37370,7 @@
 3651|3|en|mohs
 922|2|fr|Moi et mon ange gardien
 13871|4|fr|Moi, quand je me réincarne en Slime
+17873|4|fr|Moi, quand je me réincarne en Slime : Le rêve de Coléus
 14767|4|fr|Moi, quand je me réincarne en Slime (2021)
 14526|4|fr|Moi, quand je me réincarne en Slime OAD
 18285|4|hr|Moj demon
@@ -80671,6 +80673,7 @@
 11273|2|ja|テイルズオブ20thアニバーサリーアニメーション
 17227|4|ja|ディレクト・アニメーション
 12912|4|ja|てぃ先生
+20651|4|ja|デヴァンプス
 10221|2|ja|デカくてHな俺の姉
 10221|4|ja|デカくてエッチな俺の姉
 14994|4|ja|デカダンス
