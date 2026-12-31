@@ -1,4 +1,4 @@
-# created: Wed Dec 30 03:00:02 2026
+# created: Thu Dec 31 03:00:02 2026
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -97612,7 +97612,8 @@
 6747|4|zh-Hans|笨蛋、测验、召唤兽
 14203|4|ja|第501統合戦闘航空団 ストライクウィッチーズ ROAD to BERLIN
 18255|4|zh-Hans|第一序列
-19264|4|zh-Hans|第一序列 第二季
+19264|4|zh-Hans|第一序列 2
+19264|2|zh-Hans|第一序列 第二季
 13248|4|zh-Hans|第一次的Gal OAD
 12554|4|zh-Hans|第一次的辣妹
 129|4|zh-Hans|第一神拳
