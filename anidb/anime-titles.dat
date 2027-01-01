@@ -1,4 +1,4 @@
-# created: Thu Dec 31 03:00:02 2026
+# created: Fri Jan  1 03:00:01 2027
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -5280,6 +5280,7 @@
 17673|4|en|Bartender: Glass of God
 17673|4|de|Bartender: Glass of God
 17673|1|x-jat|Bartender: Kami no Glass
+17753|4|pl|Barwy dźwięków
 11630|1|x-jat|Bary-san no Imabari-ben Kouza
 13530|1|x-jat|Bary-san x Gospe Rats: Tonde Bari Bari Story
 627|4|lt|Basakojis Genas
@@ -32003,6 +32004,7 @@
 1307|4|en|Legend of the Galactic Heroes: My Conquest Is the Sea of Stars
 1308|4|en|Legend of the Galactic Heroes: Overture to a New War
 11495|2|en|Legend of the Galactic Heroes: The New Thesis - Encounter
+20652|2|en|Legend of the Heroes and Immortals of Min Capital: Jinggu
 14775|2|en|Legend of the Jade Sword
 1519|2|en|Legend of the Last Labyrinth
 2734|2|en|Legend of the Magical Beans Pandalian
@@ -32042,6 +32044,7 @@
 4193|4|da|Legenden om Jordhavet
 4193|4|sv|Legender Från Övärlden
 19570|1|en|Legends of Dawn: The Sacred Stone
+20652|2|en|Legends of Mindu`s Heroes and Immortals: Jinggu
 5802|4|en|Legends of the Dark King: A Fist of the North Star Story
 1750|3|x-jat|Legendz
 1750|4|zh-Hans|LEGENDZ 苏生龙王传说
@@ -36693,6 +36696,7 @@
 333|4|da|Minder fra i går
 1834|2|x-jat|Mindgame
 8466|2|en|Minding My Own Business
+20652|1|x-zht|Mindu Xiaxian Zhuan: Jinggu
 370|4|no|Mine naboer Yamada
 370|4|da|Mine naboer Yamadaerne
 16061|1|x-jat|Minegishi-san wa Otsu-kun ni Tabesasetai
@@ -52856,6 +52860,7 @@
 8740|2|en|Star Fleet
 12090|1|x-jat|Star Fox Zero: The Battle Begins
 12090|4|ja|Star Fox Zero: The Battle Begins
+20653|4|en|Star Gate
 162|2|en|Star Gunman Bismarck
 8837|1|x-jat|Star Jewel
 1033|2|en|Star Knight Tekkaman Blade
@@ -56232,6 +56237,7 @@
 10896|2|en|The Japan Animator Expo
 6977|2|en|The Japanese Illustrated Story Agenda: History of Animation
 6569|2|en|The Japanese Tom Thumb
+20652|2|en|The Jinggu Story from the Legends of Min Capital’s Heroes and Immortals
 15514|2|en|The Journal of Dali Temple
 17853|2|en|The Journal of Dali Temple 2
 20478|2|en|The Journal of Dali Temple 3
@@ -56343,6 +56349,7 @@
 16112|4|en|The Legend of Heroes: Trails of Cold Steel - Northern War
 14676|2|en|The Legend of Huainanzi
 14677|2|en|The Legend of Huainanzi 2nd Season
+20652|2|en|The Legend of Jinggu, the Immortal Heroine of Mindu
 19539|1|en|The Legend of Korra
 16778|2|en|The Legend of Liu Yi
 20516|2|en|The Legend of Luoxiaohei Preschool Arc
@@ -62283,6 +62290,7 @@
 13014|1|x-zht|Xing Ji
 13015|1|x-jat|Xing Ji (Movie)
 20492|1|x-zht|Xing Mao Li Xian Ji Shu Fa Pian
+20653|1|x-zht|Xing Men
 16745|1|x-zht|Xing Wu Shen Jue
 18155|1|x-zht|Xing Wu Shen Jue Di Er Ji
 16745|2|x-zht|Xing Wushen Jue
@@ -83308,6 +83316,7 @@
 1834|2|ja|マインドゲーム
 450|4|ja|マウス
 19858|4|ja|マウスカーソルで現実を操作できるようになったので, 女の子をいっぱいクリックしまーす
+19858|2|ja|マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす
 15956|4|ja|マウスマン~愛の塊~
 4259|4|ja|まえがみ太郎
 14996|4|ja|まえせつ! -opening act-
@@ -87923,7 +87932,9 @@
 16812|4|ja|吉田勝子のヤバイわ! SDGs ~荒ぶる! トラブル! サステナブル!~
 7473|4|ja|吉野の姫
 7529|4|zh-Hans|吊带袜天使
-19927|4|ja|同じゼミの染谷さんがセクシー女優だった話。
+19927|2|ja|同じゼミの染谷さんがAV女優だった話。
+19927|4|ja|同じゼミの染谷さんがセクシー女優だった話.
+19927|2|ja|同じゼミの染谷さんがセクシー女優だった話。
 5071|4|zh-Hans|同人WORK
 5071|2|zh-Hans|同人工坊
 5140|4|zh|同学的妈妈
@@ -93413,6 +93424,7 @@
 13014|4|zh-Hant|星迹
 13015|4|ja|星迹 (Movie)
 162|4|ja|星銃士 ビスマルク
+20653|4|zh-Hans|星门
 16739|4|zh-Hans|星际侠探
 7570|4|zh-Hans|星际宝贝！～一直最高的朋友～
 18297|2|zh-Hans|星际庄的恋爱日记
@@ -100345,6 +100357,7 @@
 14391|4|zh-Hans|重来吧，魔王大人！
 18167|4|zh-Hans|重来吧、魔王大人！R
 17944|4|zh-Hant|重生者的魔法一定要特別
+18345|4|zh-Hans|重生者的魔法一定要特別 第二季
 18345|4|zh-Hant|重生者的魔法一定要特別 第二季
 17944|4|zh-Hans|重生者的魔法一定要特别
 12252|4|ja|重神機パンドーラ
@@ -100368,6 +100381,7 @@
 18831|4|ja|野生のラスボスが現れた!
 19777|4|ja|野生のラスボスが現れた! (2026)
 18831|4|zh-Hans|野生的大魔王出现了！
+19777|2|zh-Hans|野生的大魔王出现了！ 第二季
 18831|4|zh-Hant|野生的大魔王出現了！
 19777|2|zh-Hant|野生的大魔王出現了！第2季
 13210|4|ja|野良スコ
@@ -100917,6 +100931,7 @@
 17061|4|zh-Hans|间谍过家家 第2部分
 18677|4|zh-Hans|间谍过家家 第三季
 17784|4|zh-Hans|间谍过家家 第二季
+20652|4|zh-Hans|闽都侠仙传之靖姑
 17026|4|zh-Hans|阁楼的拉杰
 19231|4|zh-Hans|队友太弱所以贯彻辅助的宫廷魔法师，惨遭流放目标却是最强
 13655|4|zh-Hans|队长小翼
@@ -102457,6 +102472,7 @@
 10201|4|zh-Hans|黑之栖 CHRONUS
 8725|4|zh-Hans|黑兽
 19442|4|zh-Hans|黑化吧！圣女大人
+20433|4|zh-Hans|黑化吧！圣女大人 第二季
 19442|4|zh-Hant|黑化吧！聖女大人
 20433|4|zh-Hant|黑化吧！聖女大人 第二季
 6048|4|zh-Hant|黑執事
