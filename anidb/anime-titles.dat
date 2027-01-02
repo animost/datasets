@@ -1,4 +1,4 @@
-# created: Fri Jan  1 03:00:01 2027
+# created: Sat Jan  2 03:00:01 2027
 # <aid>|<type>|<language>|<title>
 # type: 1=primary title (one per anime), 2=synonyms (multiple per anime), 3=shorttitles (multiple per anime), 4=official title (one per language), 5=kana reading, 6=title card
 4598|2|x-jat|_summer
@@ -4165,6 +4165,7 @@
 3608|2|en|Atashinchi Movie
 18633|1|x-jat|Atashinchi Next
 19895|1|x-jat|Atashinchi Next (2025)
+20654|1|x-jat|Atashinchi Next (2026)
 8890|2|x-jat|Atchi Kotchi
 18554|2|x-jat|AteKuse
 10241|2|en|Atelier Escha & Logy - Alchemists of the Dusk Sky
@@ -7411,7 +7412,7 @@
 3496|4|en|Bride of Deimos
 3496|2|en|Bride of Deimos: The Orchid Smile
 3496|2|en|Bride of Deimos: The Orchid Suite
-19531|2|en|Bride of the Barrier Master
+19531|4|en|Bride of the Barrier Master
 18511|4|ja|BRIDGE -My Little Friends-
 18511|1|x-jat|Bridge: My Little Friends
 830|2|pt-BR|Brigadão
@@ -8065,8 +8066,8 @@
 818|3|x-jat|candy movie 3
 17416|1|x-jat|Candy no Yume
 1913|4|pt|Candy, Candy
-16123|4|ja|Candy.zip
 16123|1|en|Candy.zip
+16123|4|ja|Candy.zip
 17597|1|x-zht|Cang Lan Jue
 19482|1|x-zht|Cang Lan Jue 2
 18078|1|x-zht|Cang Yuan Tu
@@ -10514,8 +10515,8 @@
 1018|4|pl|Crying Freeman
 1018|4|ja|Crying フリーマン
 5723|1|x-jat|Crystal Blaze
-16405|4|ja|CRYSTAL CLEAR
 16405|1|en|Crystal Clear
+16405|4|ja|CRYSTAL CLEAR
 14524|4|en|Crystal Sky of Yesterday
 1467|4|en|Crystal Triangle
 1467|2|en|Crystal Triangle: The Forbidden Message
@@ -15955,6 +15956,7 @@
 15630|2|en|Eternity: Late Night Wet Love Channel
 15630|1|x-jat|Eternity: Shin`ya no Nurekoi Channel
 15630|4|en|Eternity: Sweet Love Story
+14236|4|fr|Étincelles de demain
 3398|2|x-jat|Eto Ranger
 3398|2|x-jat|Eto Rangers
 2342|2|fr|Étoile de la Seine
@@ -20029,8 +20031,8 @@
 4265|1|x-jat|Glass no Kantai
 4265|4|fr|Glass no Kantai - La légende du vent de l`univers
 2849|1|x-jat|Glass no Usagi
-16463|4|ja|Glass The Movie
 16463|1|en|Glass The Movie
+16463|4|ja|Glass The Movie
 4265|2|en|Glass`s Armada
 4265|2|en|Glass`s Fleet
 4265|2|en|Glass`s Naval Fleet
@@ -23505,7 +23507,7 @@
 11655|2|x-jat|Hirake! Ponkikki
 17775|1|x-jat|Hirano to Kagiura
 19491|1|x-jat|Hirayasumi
-19491|2|en|Hirayasumi
+19491|4|en|Hirayasumi
 17742|1|x-jat|Hirogaru Sky! Precure
 17742|3|x-jat|hiropre
 2011|4|es|Hiroshima 2
@@ -35570,8 +35572,8 @@
 283|4|fr|Max et compagnie - OAV
 2765|3|x-jat|Max Heart
 2237|2|es|Maxinger X
-16001|4|ja|May
 16001|1|x-jat|May
+16001|4|ja|May
 18868|4|en|May I Ask for One Final Thing?
 6100|4|en|May`s Hot Night
 1351|4|nl|Maya de Bij
@@ -76479,6 +76481,7 @@
 325|4|ja|あたしンち
 18633|4|ja|あたしンちNEXT
 19895|4|ja|あたしンちNEXT (2025)
+20654|4|ja|あたしンちNEXT (2026)
 4719|4|ja|あたし天使あなた悪魔
 2852|2|ja|アタッカー・ユウ!
 2852|4|ja|アタッカーYOU!
@@ -85205,8 +85208,8 @@
 8747|4|ja|世にも恐ろしいグリム童話
 8748|4|ja|世にも恐ろしい日本昔話
 10592|4|zh-Hans|世嘉硬件女孩
-20244|4|zh-Hans|世外
 20243|4|zh|世外
+20244|4|zh-Hans|世外
 9794|4|ja|世界でいちばん強くなりたい!
 8851|4|ja|世界の光 親鸞聖人
 7662|4|ja|世界の王者 キングコング大会
